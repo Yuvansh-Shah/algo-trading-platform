@@ -1,7 +1,7 @@
 {
   "strategy": "tv_rating_scalper",
   "initial": 50000.0,
-  "cash": 33316.07194377501,
+  "cash": 2861.165380415012,
   "positions": {
     "NSE:HDFCBANK": {
       "qty": 18,
@@ -10,11 +10,27 @@
       "tp": 879.348,
       "trail_pct": null,
       "opened": "2026-11-30T04:00:45+00:00"
+    },
+    "NSE:KOTAKBANK": {
+      "qty": 31,
+      "avg": 510.20202,
+      "sl": 506.0192,
+      "tp": 518.2616,
+      "trail_pct": null,
+      "opened": "2026-11-30T04:15:38+00:00"
+    },
+    "NSE:ICICIBANK": {
+      "qty": 9,
+      "avg": 1624.8249,
+      "sl": 1611.504,
+      "tp": 1650.492,
+      "trail_pct": null,
+      "opened": "2026-11-30T04:15:38+00:00"
     }
   },
   "realized": 949.3867500000722,
-  "fees": 2051.1990062249997,
-  "trades": 261,
+  "fees": 2066.418849585,
+  "trades": 263,
   "wins": 52,
   "losses": 78,
   "memory": {}
