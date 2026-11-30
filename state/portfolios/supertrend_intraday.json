@@ -1,29 +1,12 @@
 {
   "strategy": "supertrend_intraday",
   "initial": 50000.0,
-  "cash": 18956.053252690028,
-  "positions": {
-    "NSE:ICICIBANK": {
-      "qty": 9,
-      "avg": 1622.22438,
-      "sl": 1595.3523742259736,
-      "tp": 1674.9952515480531,
-      "trail_pct": null,
-      "opened": "2026-11-30T04:15:37+00:00"
-    },
-    "NSE:INFY": {
-      "qty": 13,
-      "avg": 1171.03416,
-      "sl": 1149.8709545815616,
-      "tp": 1212.0580908368765,
-      "trail_pct": null,
-      "opened": "2026-11-30T04:15:37+00:00"
-    }
-  },
-  "realized": -312.7347199999481,
-  "fees": 907.7485273099999,
-  "trades": 116,
-  "wins": 21,
+  "cash": 49111.93237039003,
+  "positions": {},
+  "realized": 34.766380000055506,
+  "fees": 922.83400961,
+  "trades": 118,
+  "wins": 23,
   "losses": 36,
   "memory": {}
 }
