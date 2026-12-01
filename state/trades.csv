@@ -968,3 +968,4 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-01T05:15:44+00:00,tv_rating_scalper,NSE:SBIN,SELL,14,1135.2729,7.95,-147.33,0,close,stop-loss,
 2026-12-01T07:15:33+00:00,tv_rating_scalper,NSE:LT,SELL,3,4159.168,6.24,-71.24,0,close,15m rating faded (+0.00),
 2026-12-01T08:45:38+00:00,tv_rating_scalper,NSE:ICICIBANK,SELL,9,1642.8714,7.39,2.89,0,close,15m rating faded (-0.05),
+2026-12-01T09:45:32+00:00,supertrend_intraday,NSE:AXISBANK,SELL,11,1414.3171,7.78,-9.6,0,close,intraday square-off,
