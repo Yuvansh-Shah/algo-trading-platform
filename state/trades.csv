@@ -966,3 +966,4 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-01T04:15:40+00:00,supertrend_intraday,NSE:AXISBANK,BUY,11,1414.4828,7.78,-7.78,11,open,Supertrend flipped up,
 2026-12-01T05:15:44+00:00,ema_crossover,NSE:AXISBANK,SELL,11,1398.2203,7.69,-186.58,0,close,stop-loss,
 2026-12-01T05:15:44+00:00,tv_rating_scalper,NSE:SBIN,SELL,14,1135.2729,7.95,-147.33,0,close,stop-loss,
+2026-12-01T07:15:33+00:00,tv_rating_scalper,NSE:LT,SELL,3,4159.168,6.24,-71.24,0,close,15m rating faded (+0.00),

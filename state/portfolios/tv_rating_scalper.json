@@ -1,16 +1,8 @@
 {
   "strategy": "tv_rating_scalper",
   "initial": 50000.0,
-  "cash": 21694.552521145008,
+  "cash": 34165.81776914501,
   "positions": {
-    "NSE:LT": {
-      "qty": 3,
-      "avg": 4180.836,
-      "sl": 4146.56,
-      "tp": 4246.88,
-      "trail_pct": null,
-      "opened": "2026-12-01T03:55:40+00:00"
-    },
     "NSE:ICICIBANK": {
       "qty": 9,
       "avg": 1641.72828,
@@ -20,10 +12,10 @@
       "opened": "2026-12-01T04:00:50+00:00"
     }
   },
-  "realized": 1131.8282500000726,
-  "fees": 2119.213208855,
-  "trades": 270,
+  "realized": 1066.8242500000708,
+  "fees": 2125.4519608550004,
+  "trades": 271,
   "wins": 55,
-  "losses": 79,
+  "losses": 80,
   "memory": {}
 }
