@@ -1,21 +1,12 @@
 {
   "strategy": "ema_crossover",
   "initial": 50000.0,
-  "cash": 34112.737205460035,
-  "positions": {
-    "NSE:AXISBANK": {
-      "qty": 11,
-      "avg": 1414.4828400000001,
-      "sl": 1402.087520074169,
-      "tp": 1436.3249598516618,
-      "trail_pct": null,
-      "opened": "2026-12-01T04:15:37+00:00"
-    }
-  },
-  "realized": 916.2365600000596,
-  "fees": 1244.188114540001,
-  "trades": 159,
+  "cash": 49485.47029381003,
+  "positions": {},
+  "realized": 737.3486200000577,
+  "fees": 1251.878326190001,
+  "trades": 160,
   "wins": 33,
-  "losses": 46,
+  "losses": 47,
   "memory": {}
 }
