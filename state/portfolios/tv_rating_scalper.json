@@ -1,7 +1,7 @@
 {
   "strategy": "tv_rating_scalper",
   "initial": 50000.0,
-  "cash": 20591.62112870501,
+  "cash": 5808.67883144501,
   "positions": {
     "NSE:SBIN": {
       "qty": 14,
@@ -18,11 +18,19 @@
       "tp": 4246.88,
       "trail_pct": null,
       "opened": "2026-12-01T03:55:40+00:00"
+    },
+    "NSE:ICICIBANK": {
+      "qty": 9,
+      "avg": 1641.72828,
+      "sl": 1628.2688,
+      "tp": 1667.6624000000002,
+      "trail_pct": null,
+      "opened": "2026-12-01T04:00:50+00:00"
     }
   },
   "realized": 1271.213650000074,
-  "fees": 2103.878521295,
-  "trades": 268,
+  "fees": 2111.266298555,
+  "trades": 269,
   "wins": 55,
   "losses": 78,
   "memory": {}
