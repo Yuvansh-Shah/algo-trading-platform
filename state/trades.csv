@@ -962,3 +962,5 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-01T03:55:40+00:00,tv_rating_scalper,NSE:SBIN,BUY,14,1145.229,8.02,-8.02,14,open,TV 15m +0.60 / 1h +0.56,
 2026-12-01T03:55:40+00:00,tv_rating_scalper,NSE:LT,BUY,3,4180.836,6.27,-6.27,3,open,TV 15m +0.60 / 1h +0.56,
 2026-12-01T04:00:50+00:00,tv_rating_scalper,NSE:ICICIBANK,BUY,9,1641.7283,7.39,-7.39,9,open,TV 15m +0.65 / 1h +0.42,
+2026-12-01T04:15:37+00:00,ema_crossover,NSE:AXISBANK,BUY,11,1414.4828,7.78,-7.78,11,open,"EMA9>21, RSI 63",
+2026-12-01T04:15:40+00:00,supertrend_intraday,NSE:AXISBANK,BUY,11,1414.4828,7.78,-7.78,11,open,Supertrend flipped up,

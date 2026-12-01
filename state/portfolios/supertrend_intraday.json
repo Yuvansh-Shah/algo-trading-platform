@@ -1,11 +1,20 @@
 {
   "strategy": "supertrend_intraday",
   "initial": 50000.0,
-  "cash": 49111.93237039003,
-  "positions": {},
+  "cash": 33544.84147477003,
+  "positions": {
+    "NSE:AXISBANK": {
+      "qty": 11,
+      "avg": 1414.4828400000001,
+      "sl": 1379.691802704096,
+      "tp": 1481.1163945918079,
+      "trail_pct": null,
+      "opened": "2026-12-01T04:15:40+00:00"
+    }
+  },
   "realized": 34.766380000055506,
-  "fees": 922.83400961,
-  "trades": 118,
+  "fees": 930.6136652299999,
+  "trades": 119,
   "wins": 23,
   "losses": 36,
   "memory": {}
