@@ -1,17 +1,17 @@
 # Bot leaderboard
 
-_Updated 01 Dec 2026 13:40 IST · paper trading · every bot started with ₹50,000 (crypto in USDT)_
+_Updated 01 Dec 2026 13:45 IST · paper trading · every bot started with ₹50,000 (crypto in USDT)_
 
 | # | Bot | Style | Return | P&L | Today | vs NIFTY | Trades | Win % | Profit factor | Max DD | Open | Health |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| 1 | **dual_momentum** | positional 1D | +16.62% | +8,312 | +281 | +1.68% | 0 | – | – | -3.6% | 1 | ok |
+| 1 | **dual_momentum** | positional 1D | +16.56% | +8,282 | +251 | +1.62% | 0 | – | – | -3.6% | 1 | ok |
 | 2 | **nifty_buy_hold** | benchmark 1D | +14.94% | +7,471 | -88 | +0.00% | 0 | – | – | -3.0% | 1 | ok |
-| 3 | **momentum_rotation** | positional 1D | +11.91% | +5,953 | +270 | -3.04% | 3 | 100 | ∞ | -4.4% | 3 | ok |
-| 4 | **tv_rating_swing** | swing 1D | +11.17% | +5,583 | +99 | -3.78% | 2 | 50 | 1.86 | -3.1% | 3 | ok |
+| 3 | **momentum_rotation** | positional 1D | +11.90% | +5,952 | +269 | -3.04% | 3 | 100 | ∞ | -4.4% | 3 | ok |
+| 4 | **tv_rating_swing** | swing 1D | +11.22% | +5,612 | +128 | -3.72% | 2 | 50 | 1.86 | -3.1% | 3 | ok |
 | 5 | **bb_reversion_daily** | swing 1D | +0.47% | +236 | +0 | -14.47% | 1 | 100 | ∞ | -1.5% | 0 | ok |
 | 6 | **external_signals** | claude 15m | +0.00% | +0 | +0 | -14.94% | 0 | – | – | 0.0% | 0 | ok |
 | 7 | **ema_crossover** | intraday 15m | -1.03% | -515 | -194 | -15.97% | 80 | 41 | 1.02 | -4.4% | 0 | ok |
-| 8 | **supertrend_intraday** | intraday 15m | -1.77% | -885 | +3 | -16.71% | 59 | 39 | 0.89 | -4.7% | 1 | ok |
+| 8 | **supertrend_intraday** | intraday 15m | -1.77% | -884 | +5 | -16.71% | 59 | 39 | 0.89 | -4.7% | 1 | ok |
 | 9 | **tv_rating_scalper** | intraday 15m | -2.00% | -1,002 | -164 | -16.95% | 135 | 41 | 1.00 | -5.8% | 1 | ok |
 | 10 | **hourly_macd_swing** | swing 1h | +2.23% | +1,115 | +0 | -12.71% | 5 | 60 | 4.63 | -0.9% | 0 | retired |
 | 11 | **gap_and_go** | intraday 15m | +1.40% | +701 | +0 | -13.54% | 10 | 80 | 2.36 | -1.2% | 0 | retired |
