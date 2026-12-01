@@ -1,11 +1,28 @@
 {
   "strategy": "tv_rating_scalper",
   "initial": 50000.0,
-  "cash": 49181.62298570501,
-  "positions": {},
+  "cash": 20591.62112870501,
+  "positions": {
+    "NSE:SBIN": {
+      "qty": 14,
+      "avg": 1145.229,
+      "sl": 1135.84,
+      "tp": 1163.32,
+      "trail_pct": null,
+      "opened": "2026-12-01T03:55:40+00:00"
+    },
+    "NSE:LT": {
+      "qty": 3,
+      "avg": 4180.836,
+      "sl": 4146.56,
+      "tp": 4246.88,
+      "trail_pct": null,
+      "opened": "2026-12-01T03:55:40+00:00"
+    }
+  },
   "realized": 1271.213650000074,
-  "fees": 2089.590664295,
-  "trades": 266,
+  "fees": 2103.878521295,
+  "trades": 268,
   "wins": 55,
   "losses": 78,
   "memory": {}
