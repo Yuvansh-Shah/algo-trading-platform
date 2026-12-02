@@ -1,21 +1,12 @@
 {
   "strategy": "tv_rating_scalper",
   "initial": 50000.0,
-  "cash": 33452.76467427502,
-  "positions": {
-    "NSE:SUNPHARMA": {
-      "qty": 8,
-      "avg": 1918.3836,
-      "sl": 1902.656,
-      "tp": 1948.688,
-      "trail_pct": null,
-      "opened": "2026-12-02T03:55:35+00:00"
-    }
-  },
-  "realized": 971.2519500000756,
-  "fees": 2171.4184757250005,
-  "trades": 277,
+  "cash": 48702.88364035502,
+  "positions": {},
+  "realized": 881.9309900000765,
+  "fees": 2179.0473496450004,
+  "trades": 278,
   "wins": 56,
-  "losses": 82,
+  "losses": 83,
   "memory": {}
 }
