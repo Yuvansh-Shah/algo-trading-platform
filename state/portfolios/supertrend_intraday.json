@@ -1,11 +1,20 @@
 {
   "strategy": "supertrend_intraday",
   "initial": 50000.0,
-  "cash": 49094.55061083003,
-  "positions": {},
+  "cash": 33567.687859230035,
+  "positions": {
+    "NSE:HDFCBANK": {
+      "qty": 18,
+      "avg": 862.1723999999999,
+      "sl": 864.2607800138694,
+      "tp": 893.4784399722612,
+      "trail_pct": null,
+      "opened": "2026-12-02T03:55:35+00:00"
+    }
+  },
   "realized": 32.9430200000545,
-  "fees": 938.39240917,
-  "trades": 120,
+  "fees": 946.15196077,
+  "trades": 121,
   "wins": 23,
   "losses": 37,
   "memory": {}

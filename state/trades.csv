@@ -969,3 +969,7 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-01T07:15:33+00:00,tv_rating_scalper,NSE:LT,SELL,3,4159.168,6.24,-71.24,0,close,15m rating faded (+0.00),
 2026-12-01T08:45:38+00:00,tv_rating_scalper,NSE:ICICIBANK,SELL,9,1642.8714,7.39,2.89,0,close,15m rating faded (-0.05),
 2026-12-01T09:45:32+00:00,supertrend_intraday,NSE:AXISBANK,SELL,11,1414.3171,7.78,-9.6,0,close,intraday square-off,
+2026-12-02T03:55:35+00:00,supertrend_intraday,NSE:HDFCBANK,BUY,18,862.1724,7.76,-7.76,18,open,Supertrend flipped up,
+2026-12-02T03:55:35+00:00,tv_rating_scalper,NSE:HDFCBANK,BUY,18,862.1724,7.76,-7.76,18,open,TV 15m +0.60 / 1h +0.47,
+2026-12-02T03:55:35+00:00,tv_rating_scalper,NSE:AXISBANK,BUY,11,1403.0806,7.72,-7.72,11,open,TV 15m +0.56 / 1h +0.49,
+2026-12-02T03:55:35+00:00,tv_rating_scalper,NSE:SUNPHARMA,BUY,8,1918.3836,7.67,-7.67,8,open,TV 15m +0.56 / 1h +0.42,

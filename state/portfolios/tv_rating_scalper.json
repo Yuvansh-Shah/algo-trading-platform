@@ -1,11 +1,36 @@
 {
   "strategy": "tv_rating_scalper",
   "initial": 50000.0,
-  "cash": 48944.267088025015,
-  "positions": {},
+  "cash": 2621.058898945017,
+  "positions": {
+    "NSE:HDFCBANK": {
+      "qty": 18,
+      "avg": 862.1723999999999,
+      "sl": 855.104,
+      "tp": 875.792,
+      "trail_pct": null,
+      "opened": "2026-12-02T03:55:35+00:00"
+    },
+    "NSE:AXISBANK": {
+      "qty": 11,
+      "avg": 1403.0805599999999,
+      "sl": 1391.5775999999998,
+      "tp": 1425.2448,
+      "trail_pct": null,
+      "opened": "2026-12-02T03:55:35+00:00"
+    },
+    "NSE:SUNPHARMA": {
+      "qty": 8,
+      "avg": 1918.3836,
+      "sl": 1902.656,
+      "tp": 1948.688,
+      "trail_pct": null,
+      "opened": "2026-12-02T03:55:35+00:00"
+    }
+  },
   "realized": 1077.1119700000713,
-  "fees": 2132.8448819750006,
-  "trades": 272,
+  "fees": 2155.9949110550006,
+  "trades": 275,
   "wins": 56,
   "losses": 80,
   "memory": {}
