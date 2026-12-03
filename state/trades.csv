@@ -984,3 +984,7 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-03T04:00:51+00:00,tv_rating_scalper,NSE:INFY,BUY,13,1170.8341,7.61,-7.61,13,open,TV 15m +0.60 / 1h +0.47,
 2026-12-03T04:00:51+00:00,tv_rating_scalper,NSE:AXISBANK,BUY,11,1416.9833,7.79,-7.79,11,open,TV 15m +0.60 / 1h +0.47,
 2026-12-03T04:00:51+00:00,tv_rating_scalper,NSE:HDFCBANK,BUY,18,868.4236,7.82,-7.82,18,open,TV 15m +0.56 / 1h +0.47,
+2026-12-03T04:15:33+00:00,ema_crossover,NSE:HDFCBANK,BUY,18,868.9738,7.82,-7.82,18,open,"EMA9>21, RSI 71",
+2026-12-03T04:15:39+00:00,supertrend_intraday,NSE:RELIANCE,BUY,11,1358.7717,7.47,-7.47,11,open,Supertrend flipped up,
+2026-12-03T04:15:39+00:00,supertrend_intraday,NSE:HDFCBANK,BUY,18,868.9738,7.82,-7.82,18,open,Supertrend flipped up,
+2026-12-03T04:15:39+00:00,supertrend_intraday,NSE:ICICIBANK,BUY,9,1660.132,7.47,-7.47,9,open,Supertrend flipped up,

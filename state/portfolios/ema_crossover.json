@@ -1,11 +1,20 @@
 {
   "strategy": "ema_crossover",
   "initial": 50000.0,
-  "cash": 49485.47029381003,
-  "positions": {},
+  "cash": 33836.12184997003,
+  "positions": {
+    "NSE:HDFCBANK": {
+      "qty": 18,
+      "avg": 868.97376,
+      "sl": 863.3266396296514,
+      "tp": 879.4467207406975,
+      "trail_pct": null,
+      "opened": "2026-12-03T04:15:33+00:00"
+    }
+  },
   "realized": 737.3486200000577,
-  "fees": 1251.878326190001,
-  "trades": 160,
+  "fees": 1259.699090030001,
+  "trades": 161,
   "wins": 33,
   "losses": 47,
   "memory": {}
