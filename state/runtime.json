@@ -79,13 +79,13 @@
     "style": "intraday",
     "description": "EMA 9/21 cross + RSI + VWAP, with the NIFTY trend, entries before 11:00; 1.5/3 ATR",
     "started": true,
-    "last_bar": "1995859",
-    "last_run": "2026-12-03T04:45:29+00:00",
+    "last_bar": "1995860",
+    "last_run": "2026-12-03T05:00:55+00:00",
     "day": {
       "date": "2026-12-03",
       "start_equity": 49485.47
     },
-    "equity": 49396.22
+    "equity": 49388.12
   },
   "ema_trend_swing": {
     "market": "NSE",
@@ -108,8 +108,8 @@
     "style": "claude",
     "description": "Executes signals Claude writes using the TradingView MCP (claude/mcp_strategies)",
     "started": true,
-    "last_bar": "1995859",
-    "last_run": "2026-12-03T04:45:29+00:00",
+    "last_bar": "1995860",
+    "last_run": "2026-12-03T05:00:55+00:00",
     "day": {
       "date": "2026-12-03",
       "start_equity": 50000.0
@@ -170,7 +170,7 @@
       "date": "2026-12-03",
       "start_equity": 55670.11
     },
-    "equity": 55508.76,
+    "equity": 55532.16,
     "started": true,
     "last_bar": "2026-12-02",
     "last_run": "2026-12-02T09:40:32+00:00"
@@ -184,7 +184,7 @@
       "date": "2026-12-03",
       "start_equity": 56908.24
     },
-    "equity": 56879.44,
+    "equity": 56877.52,
     "started": true,
     "last_bar": "2026-12-03",
     "last_run": "2026-12-03T04:15:32+00:00"
@@ -225,13 +225,13 @@
     "style": "intraday",
     "description": "Supertrend 10/3 flips on 15m with the NIFTY trend, entries before 11:00; 2R",
     "started": true,
-    "last_bar": "1995859",
-    "last_run": "2026-12-03T04:45:29+00:00",
+    "last_bar": "1995860",
+    "last_run": "2026-12-03T05:00:55+00:00",
     "day": {
       "date": "2026-12-03",
       "start_equity": 48950.45
     },
-    "equity": 48546.08
+    "equity": 48544.48
   },
   "tv_rating_scalper": {
     "market": "NSE",
@@ -239,13 +239,13 @@
     "style": "intraday",
     "description": "TradingView 15m STRONG BUY/SELL + 1h agreement, with the NIFTY trend, entries before 11:00",
     "started": true,
-    "last_bar": "1995859",
-    "last_run": "2026-12-03T04:45:29+00:00",
+    "last_bar": "1995860",
+    "last_run": "2026-12-03T05:00:55+00:00",
     "day": {
       "date": "2026-12-03",
       "start_equity": 48702.88
     },
-    "equity": 48387.73
+    "equity": 48392.83
   },
   "tv_rating_swing": {
     "market": "NSE",
@@ -256,7 +256,7 @@
       "date": "2026-12-03",
       "start_equity": 55714.32
     },
-    "equity": 55647.32,
+    "equity": 55662.52,
     "started": true,
     "last_bar": "2026-12-02",
     "last_run": "2026-12-02T09:35:26+00:00"
@@ -292,7 +292,7 @@
     "retired": true
   },
   "_meta": {
-    "last_engine_run": "2026-12-03T04:55:32+00:00",
+    "last_engine_run": "2026-12-03T05:00:55+00:00",
     "last_summary": "2026-12-02"
   },
   "dual_momentum": {
@@ -304,7 +304,7 @@
       "date": "2026-12-03",
       "start_equity": 57629.91
     },
-    "equity": 57588.63,
+    "equity": 57546.49,
     "started": true,
     "last_bar": "2026-12-02",
     "last_run": "2026-12-02T09:40:32+00:00"
