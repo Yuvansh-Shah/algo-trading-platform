@@ -1,16 +1,8 @@
 {
   "strategy": "supertrend_intraday",
   "initial": 50000.0,
-  "cash": 3398.477038740044,
+  "cash": 18092.985149220043,
   "positions": {
-    "NSE:RELIANCE": {
-      "qty": 11,
-      "avg": 1358.7717,
-      "sl": 1339.421323930047,
-      "tp": 1395.757352139906,
-      "trail_pct": null,
-      "opened": "2026-12-03T04:15:39+00:00"
-    },
     "NSE:HDFCBANK": {
       "qty": 18,
       "avg": 868.97376,
@@ -28,10 +20,10 @@
       "opened": "2026-12-03T04:15:39+00:00"
     }
   },
-  "realized": -80.22981999994317,
-  "fees": 992.08912126,
-  "trades": 127,
+  "realized": -324.85947999994437,
+  "fees": 999.44005078,
+  "trades": 128,
   "wins": 23,
-  "losses": 39,
+  "losses": 40,
   "memory": {}
 }
