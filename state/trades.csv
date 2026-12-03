@@ -993,3 +993,4 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-03T05:30:40+00:00,tv_rating_scalper,NSE:HDFCBANK,SELL,18,860.6278,7.75,-148.07,0,close,stop-loss,
 2026-12-03T06:20:31+00:00,supertrend_intraday,NSE:RELIANCE,SELL,11,1336.5326,7.35,-251.98,0,close,stop-loss,
 2026-12-03T06:45:40+00:00,supertrend_intraday,NSE:ICICIBANK,SELL,9,1639.0721,7.38,-196.91,0,close,stop-loss,
+2026-12-03T07:01:01+00:00,tv_rating_scalper,NSE:AXISBANK,SELL,11,1405.3189,7.73,-136.04,0,close,15m rating faded (-0.27),

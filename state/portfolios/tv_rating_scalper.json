@@ -1,21 +1,12 @@
 {
   "strategy": "tv_rating_scalper",
   "initial": 50000.0,
-  "cash": 32786.88352414503,
-  "positions": {
-    "NSE:AXISBANK": {
-      "qty": 11,
-      "avg": 1416.98334,
-      "sl": 1405.3664,
-      "tp": 1439.3672000000001,
-      "trail_pct": null,
-      "opened": "2026-12-03T04:00:51+00:00"
-    }
-  },
-  "realized": 591.2481500000774,
-  "fees": 2217.547885855,
-  "trades": 283,
+  "cash": 48237.66195030503,
+  "positions": {},
+  "realized": 462.93909000007784,
+  "fees": 2225.277139695,
+  "trades": 284,
   "wins": 56,
-  "losses": 85,
+  "losses": 86,
   "memory": {}
 }
