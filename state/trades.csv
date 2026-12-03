@@ -981,3 +981,6 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-02T04:15:37+00:00,tv_rating_scalper,NSE:SUNPHARMA,SELL,8,1907.2185,7.63,-96.95,0,close,15m rating faded (-0.38),
 2026-12-02T09:40:39+00:00,momentum_rotation,NSE:DRREDDY,SELL,12,1360.6278,17.96,-73.7,0,close,dropped out of top 10 momentum,
 2026-12-02T09:40:39+00:00,momentum_rotation,NSE:BSE,BUY,4,3967.3933,17.46,-17.46,4,open,3M perf +24.0%,
+2026-12-03T04:00:51+00:00,tv_rating_scalper,NSE:INFY,BUY,13,1170.8341,7.61,-7.61,13,open,TV 15m +0.60 / 1h +0.47,
+2026-12-03T04:00:51+00:00,tv_rating_scalper,NSE:AXISBANK,BUY,11,1416.9833,7.79,-7.79,11,open,TV 15m +0.60 / 1h +0.47,
+2026-12-03T04:00:51+00:00,tv_rating_scalper,NSE:HDFCBANK,BUY,18,868.4236,7.82,-7.82,18,open,TV 15m +0.56 / 1h +0.47,
