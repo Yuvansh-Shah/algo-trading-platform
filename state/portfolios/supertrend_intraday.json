@@ -1,7 +1,7 @@
 {
   "strategy": "supertrend_intraday",
   "initial": 50000.0,
-  "cash": 18092.985149220043,
+  "cash": 32837.25840468005,
   "positions": {
     "NSE:HDFCBANK": {
       "qty": 18,
@@ -10,20 +10,12 @@
       "tp": 895.1057238697917,
       "trail_pct": null,
       "opened": "2026-12-03T04:15:39+00:00"
-    },
-    "NSE:ICICIBANK": {
-      "qty": 9,
-      "avg": 1660.13196,
-      "sl": 1642.2752348281283,
-      "tp": 1690.0495303437435,
-      "trail_pct": null,
-      "opened": "2026-12-03T04:15:39+00:00"
     }
   },
-  "realized": -324.85947999994437,
-  "fees": 999.44005078,
-  "trades": 128,
+  "realized": -514.3980399999434,
+  "fees": 1006.81587532,
+  "trades": 129,
   "wins": 23,
-  "losses": 40,
+  "losses": 41,
   "memory": {}
 }
