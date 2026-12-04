@@ -1,7 +1,7 @@
 {
   "strategy": "tv_rating_scalper",
   "initial": 50000.0,
-  "cash": 32820.56112183503,
+  "cash": 3445.9103164250337,
   "positions": {
     "NSE:INFY": {
       "qty": 13,
@@ -10,11 +10,27 @@
       "tp": 1192.1744,
       "trail_pct": null,
       "opened": "2026-12-04T04:00:47+00:00"
+    },
+    "NSE:ICICIBANK": {
+      "qty": 9,
+      "avg": 1656.23118,
+      "sl": 1642.6528,
+      "tp": 1682.3944000000001,
+      "trail_pct": null,
+      "opened": "2026-12-04T05:00:51+00:00"
+    },
+    "NSE:AXISBANK": {
+      "qty": 10,
+      "avg": 1445.3890199999998,
+      "sl": 1433.5392,
+      "tp": 1468.2215999999999,
+      "trail_pct": null,
+      "opened": "2026-12-04T05:00:51+00:00"
     }
   },
   "realized": 326.23299000007773,
-  "fees": 2248.421028165,
-  "trades": 287,
+  "fees": 2263.101013575,
+  "trades": 289,
   "wins": 56,
   "losses": 87,
   "memory": {}
