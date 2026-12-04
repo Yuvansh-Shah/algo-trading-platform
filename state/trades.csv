@@ -1010,3 +1010,4 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-04T05:15:27+00:00,ema_crossover,NSE:ICICIBANK,BUY,9,1656.5312,7.45,-7.45,9,open,"EMA9>21, RSI 66",
 2026-12-04T06:10:40+00:00,ema_crossover,NSE:INFY,SELL,13,1162.7674,7.56,-160.53,0,close,stop-loss,
 2026-12-04T06:10:40+00:00,tv_rating_scalper,NSE:INFY,SELL,13,1162.7674,7.56,-148.83,0,close,stop-loss,
+2026-12-04T06:45:34+00:00,supertrend_intraday,NSE:SUNPHARMA,SELL,8,1889.3221,7.56,-168.04,0,close,Supertrend reversed,
