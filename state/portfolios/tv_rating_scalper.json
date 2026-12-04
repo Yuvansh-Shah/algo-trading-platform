@@ -1,29 +1,12 @@
 {
   "strategy": "tv_rating_scalper",
   "initial": 50000.0,
-  "cash": 18554.328528325033,
-  "positions": {
-    "NSE:ICICIBANK": {
-      "qty": 9,
-      "avg": 1656.23118,
-      "sl": 1642.6528,
-      "tp": 1682.3944000000001,
-      "trail_pct": null,
-      "opened": "2026-12-04T05:00:51+00:00"
-    },
-    "NSE:AXISBANK": {
-      "qty": 10,
-      "avg": 1445.3890199999998,
-      "sl": 1433.5392,
-      "tp": 1468.2215999999999,
-      "trail_pct": null,
-      "opened": "2026-12-04T05:00:51+00:00"
-    }
-  },
-  "realized": 184.9583500000756,
-  "fees": 2270.6590016749997,
-  "trades": 290,
-  "wins": 56,
-  "losses": 88,
+  "cash": 47914.16518636503,
+  "positions": {},
+  "realized": 199.51145000007614,
+  "fees": 2285.3462636349996,
+  "trades": 292,
+  "wins": 57,
+  "losses": 89,
   "memory": {}
 }
