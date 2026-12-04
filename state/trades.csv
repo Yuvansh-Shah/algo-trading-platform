@@ -995,3 +995,7 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-03T06:45:40+00:00,supertrend_intraday,NSE:ICICIBANK,SELL,9,1639.0721,7.38,-196.91,0,close,stop-loss,
 2026-12-03T07:01:01+00:00,tv_rating_scalper,NSE:AXISBANK,SELL,11,1405.3189,7.73,-136.04,0,close,15m rating faded (-0.27),
 2026-12-03T09:45:31+00:00,supertrend_intraday,NSE:HDFCBANK,SELL,18,861.6276,7.75,-139.98,0,close,intraday square-off,
+2026-12-04T03:55:25+00:00,ema_crossover,NSE:KOTAKBANK,BUY,31,519.4539,8.05,-8.05,31,open,"EMA9>21, RSI 54",
+2026-12-04T03:55:25+00:00,ema_crossover,NSE:BHARTIARTL,BUY,7,2054.1107,7.19,-7.19,7,open,"EMA9>21, RSI 61",
+2026-12-04T03:55:26+00:00,supertrend_intraday,NSE:SUNPHARMA,BUY,8,1909.3818,7.64,-7.64,8,open,Supertrend flipped up,
+2026-12-04T03:55:27+00:00,tv_rating_scalper,NSE:KOTAKBANK,BUY,30,519.4539,7.79,-7.79,30,open,TV 15m +0.60 / 1h +0.38,

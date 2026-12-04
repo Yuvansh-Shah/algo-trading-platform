@@ -1,11 +1,20 @@
 {
   "strategy": "tv_rating_scalper",
   "initial": 50000.0,
-  "cash": 48237.66195030503,
-  "positions": {},
+  "cash": 32646.25404225503,
+  "positions": {
+    "NSE:KOTAKBANK": {
+      "qty": 30,
+      "avg": 519.45387,
+      "sl": 515.1952,
+      "tp": 527.6596000000001,
+      "trail_pct": null,
+      "opened": "2026-12-04T03:55:27+00:00"
+    }
+  },
   "realized": 462.93909000007784,
-  "fees": 2225.277139695,
-  "trades": 284,
+  "fees": 2233.068947745,
+  "trades": 285,
   "wins": 56,
   "losses": 86,
   "memory": {}
