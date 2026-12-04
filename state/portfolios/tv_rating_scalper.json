@@ -1,7 +1,7 @@
 {
   "strategy": "tv_rating_scalper",
   "initial": 50000.0,
-  "cash": 32646.25404225503,
+  "cash": 17381.374576835027,
   "positions": {
     "NSE:KOTAKBANK": {
       "qty": 30,
@@ -10,11 +10,19 @@
       "tp": 527.6596000000001,
       "trail_pct": null,
       "opened": "2026-12-04T03:55:27+00:00"
+    },
+    "NSE:INFY": {
+      "qty": 13,
+      "avg": 1173.6346800000001,
+      "sl": 1164.0128,
+      "tp": 1192.1744,
+      "trail_pct": null,
+      "opened": "2026-12-04T04:00:47+00:00"
     }
   },
   "realized": 462.93909000007784,
-  "fees": 2233.068947745,
-  "trades": 285,
+  "fees": 2240.697573165,
+  "trades": 286,
   "wins": 56,
   "losses": 86,
   "memory": {}

@@ -999,3 +999,4 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-04T03:55:25+00:00,ema_crossover,NSE:BHARTIARTL,BUY,7,2054.1107,7.19,-7.19,7,open,"EMA9>21, RSI 61",
 2026-12-04T03:55:26+00:00,supertrend_intraday,NSE:SUNPHARMA,BUY,8,1909.3818,7.64,-7.64,8,open,Supertrend flipped up,
 2026-12-04T03:55:27+00:00,tv_rating_scalper,NSE:KOTAKBANK,BUY,30,519.4539,7.79,-7.79,30,open,TV 15m +0.60 / 1h +0.38,
+2026-12-04T04:00:47+00:00,tv_rating_scalper,NSE:INFY,BUY,13,1173.6347,7.63,-7.63,13,open,TV 15m +0.60 / 1h +0.47,
