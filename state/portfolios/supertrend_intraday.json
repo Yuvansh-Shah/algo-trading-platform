@@ -1,11 +1,20 @@
 {
   "strategy": "supertrend_intraday",
   "initial": 50000.0,
-  "cash": 48068.644775300054,
-  "positions": {},
+  "cash": 32817.97525130006,
+  "positions": {
+    "NSE:SUNPHARMA": {
+      "qty": 8,
+      "avg": 1905.3809999999999,
+      "sl": 1877.7686547173787,
+      "tp": 1959.1626905652429,
+      "trail_pct": null,
+      "opened": "2026-12-07T04:15:33+00:00"
+    }
+  },
   "realized": -871.1014799999414,
-  "fees": 1060.2537447,
-  "trades": 136,
+  "fees": 1067.8752686999999,
+  "trades": 137,
   "wins": 24,
   "losses": 44,
   "memory": {}
