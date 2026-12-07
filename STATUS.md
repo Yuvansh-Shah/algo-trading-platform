@@ -1,18 +1,18 @@
 # Bot leaderboard
 
-_Updated 07 Dec 2026 13:45 IST · paper trading · every bot started with ₹50,000 (crypto in USDT)_
+_Updated 07 Dec 2026 13:50 IST · paper trading · every bot started with ₹50,000 (crypto in USDT)_
 
 | # | Bot | Style | Return | P&L | Today | vs NIFTY | Trades | Win % | Profit factor | Max DD | Open | Health |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| 1 | **dual_momentum** | positional 1D | +15.97% | +7,987 | -271 | +1.64% | 0 | – | – | -3.6% | 1 | ok |
+| 1 | **dual_momentum** | positional 1D | +16.04% | +8,020 | -237 | +1.71% | 0 | – | – | -3.6% | 1 | ok |
 | 2 | **nifty_buy_hold** | benchmark 1D | +14.33% | +7,166 | +10 | +0.00% | 0 | – | – | -3.0% | 1 | ok |
 | 3 | **tv_rating_swing** | swing 1D | +12.73% | +6,365 | +421 | -1.60% | 2 | 50 | 1.86 | -3.1% | 3 | ok |
-| 4 | **momentum_rotation** | positional 1D | +11.64% | +5,822 | -670 | -2.69% | 4 | 75 | 31.83 | -4.4% | 3 | ok |
+| 4 | **momentum_rotation** | positional 1D | +11.77% | +5,884 | -609 | -2.56% | 4 | 75 | 31.83 | -4.4% | 3 | ok |
 | 5 | **bb_reversion_daily** | swing 1D | +0.47% | +236 | +0 | -13.86% | 1 | 100 | ∞ | -1.5% | 0 | ok |
 | 6 | **external_signals** | claude 15m | +0.00% | +0 | +0 | -14.33% | 0 | – | – | 0.0% | 0 | ok |
-| 7 | **ema_crossover** | intraday 15m | -1.55% | -773 | -26 | -15.88% | 85 | 41 | 0.98 | -4.4% | 1 | ok |
-| 8 | **tv_rating_scalper** | intraday 15m | -2.82% | -1,410 | +697 | -17.15% | 149 | 40 | 0.96 | -6.4% | 2 | ok |
-| 9 | **supertrend_intraday** | intraday 15m | -4.08% | -2,042 | -111 | -18.42% | 68 | 35 | 0.72 | -6.3% | 2 | ok |
+| 7 | **ema_crossover** | intraday 15m | -1.55% | -774 | -28 | -15.88% | 85 | 41 | 0.98 | -4.4% | 1 | ok |
+| 8 | **tv_rating_scalper** | intraday 15m | -2.80% | -1,400 | +708 | -17.13% | 149 | 40 | 0.96 | -6.4% | 2 | ok |
+| 9 | **supertrend_intraday** | intraday 15m | -4.09% | -2,047 | -116 | -18.43% | 68 | 35 | 0.72 | -6.3% | 2 | ok |
 | 10 | **hourly_macd_swing** | swing 1h | +2.23% | +1,115 | +0 | -12.10% | 5 | 60 | 4.63 | -0.9% | 0 | retired |
 | 11 | **gap_and_go** | intraday 15m | +1.40% | +701 | +0 | -12.93% | 10 | 80 | 2.36 | -1.2% | 0 | retired |
 | 12 | **vwap_pullback** | intraday 15m | +0.98% | +491 | +0 | -13.35% | 41 | 51 | 1.48 | -1.7% | 0 | retired |
