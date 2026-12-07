@@ -1,7 +1,7 @@
 {
   "strategy": "supertrend_intraday",
   "initial": 50000.0,
-  "cash": 32817.97525130006,
+  "cash": 18081.965788730056,
   "positions": {
     "NSE:SUNPHARMA": {
       "qty": 8,
@@ -10,11 +10,19 @@
       "tp": 1959.1626905652429,
       "trail_pct": null,
       "opened": "2026-12-07T04:15:33+00:00"
+    },
+    "NSE:RELIANCE": {
+      "qty": 11,
+      "avg": 1338.96774,
+      "sl": 1310.6666431856784,
+      "tp": 1395.6667136286433,
+      "trail_pct": null,
+      "opened": "2026-12-07T05:15:35+00:00"
     }
   },
   "realized": -871.1014799999414,
-  "fees": 1067.8752686999999,
-  "trades": 137,
+  "fees": 1075.23959127,
+  "trades": 138,
   "wins": 24,
   "losses": 44,
   "memory": {}
