@@ -1,11 +1,28 @@
 {
   "strategy": "tv_rating_scalper",
   "initial": 50000.0,
-  "cash": 47914.16518636503,
-  "positions": {},
+  "cash": 16775.980594725035,
+  "positions": {
+    "NSE:INFY": {
+      "qty": 13,
+      "avg": 1183.2366,
+      "sl": 1173.536,
+      "tp": 1201.928,
+      "trail_pct": null,
+      "opened": "2026-12-07T03:55:30+00:00"
+    },
+    "NSE:SBIN": {
+      "qty": 14,
+      "avg": 1124.3248199999998,
+      "sl": 1115.1072,
+      "tp": 1142.0855999999999,
+      "trail_pct": null,
+      "opened": "2026-12-07T03:55:30+00:00"
+    }
+  },
   "realized": 199.51145000007614,
-  "fees": 2285.3462636349996,
-  "trades": 292,
+  "fees": 2300.9075752749995,
+  "trades": 294,
   "wins": 57,
   "losses": 89,
   "memory": {}
