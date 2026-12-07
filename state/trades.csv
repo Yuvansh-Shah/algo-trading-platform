@@ -1019,3 +1019,4 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-04T09:45:31+00:00,tv_rating_scalper,NSE:AXISBANK,SELL,10,1445.0109,7.23,-11.01,0,close,intraday square-off,
 2026-12-07T03:55:30+00:00,tv_rating_scalper,NSE:INFY,BUY,13,1183.2366,7.69,-7.69,13,open,TV 15m +0.65 / 1h +0.60,
 2026-12-07T03:55:30+00:00,tv_rating_scalper,NSE:SBIN,BUY,14,1124.3248,7.87,-7.87,14,open,TV 15m +0.54 / 1h +0.36,
+2026-12-07T04:00:46+00:00,tv_rating_scalper,NSE:TCS,BUY,6,2579.2157,7.74,-7.74,6,open,TV 15m +0.60 / 1h +0.56,
