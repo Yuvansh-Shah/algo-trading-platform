@@ -1024,3 +1024,5 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-07T04:15:26+00:00,tv_rating_scalper,NSE:INFY,SELL,13,1205.9588,7.84,287.55,0,close,target,
 2026-12-07T04:15:33+00:00,tv_rating_scalper,NSE:SBIN,SELL,14,1125.7748,7.88,12.42,0,close,15m rating faded (-0.42),
 2026-12-07T04:15:33+00:00,tv_rating_scalper,NSE:INFY,BUY,13,1206.4412,7.84,-7.84,13,open,TV 15m +0.51 / 1h +0.65,
+2026-12-07T04:30:45+00:00,ema_crossover,NSE:SUNPHARMA,BUY,8,1909.7819,7.64,-7.64,8,open,"EMA9>21, RSI 67",
+2026-12-07T04:30:45+00:00,tv_rating_scalper,NSE:SUNPHARMA,BUY,8,1909.7819,7.64,-7.64,8,open,TV 15m +0.51 / 1h +0.56,

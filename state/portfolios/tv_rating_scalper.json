@@ -1,7 +1,7 @@
 {
   "strategy": "tv_rating_scalper",
   "initial": 50000.0,
-  "cash": 17023.96244390503,
+  "cash": 1738.068276385031,
   "positions": {
     "NSE:TCS": {
       "qty": 6,
@@ -18,11 +18,19 @@
       "tp": 1225.4992,
       "trail_pct": null,
       "opened": "2026-12-07T04:15:33+00:00"
+    },
+    "NSE:SUNPHARMA": {
+      "qty": 8,
+      "avg": 1909.78188,
+      "sl": 1894.1248,
+      "tp": 1939.9504000000002,
+      "trail_pct": null,
+      "opened": "2026-12-07T04:30:45+00:00"
     }
   },
   "realized": 515.1992500000779,
-  "fees": 2332.206246094999,
-  "trades": 298,
+  "fees": 2339.845373614999,
+  "trades": 299,
   "wins": 59,
   "losses": 89,
   "memory": {}
