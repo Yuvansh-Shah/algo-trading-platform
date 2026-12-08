@@ -309,7 +309,8 @@ def score_option(c: dict, posted: datetime) -> dict:
             break
         ph, pl = (model(b.high), model(b.low)) if sgn > 0 else (model(b.low), model(b.high))
         if c["entry_mode"] == "above" and ph >= hi:
-            fill_t, fill = t, hi
+            po = model(b.open)
+            fill_t, fill = t, max(hi, po if po == po else hi)  # already above the trigger -> buy at market
             break
         if c["entry_mode"] in ("at", "range") and pl <= hi:
             fill_t, fill = t, min(hi, max(pl, lo * 0.97))
@@ -320,6 +321,8 @@ def score_option(c: dict, posted: datetime) -> dict:
     if fill is None:
         return {**base, "status": "not_triggered"}
     sl, t1 = c.get("sl"), (c["targets"][0] if c["targets"] else None)
+    if fill > hi * 1.05 or (t1 and fill >= t1):
+        return {**base, "status": "late_skip", "fill_would_be": round(fill, 2)}
     exit_px, why, exit_t = None, "time", None
     for t, b in path[path.index > fill_t].iterrows():
         if t.time() > dtime(15, 15):
