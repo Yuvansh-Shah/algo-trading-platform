@@ -10,3 +10,5 @@ analyst/runs/
 TELEGRAM.md
 state/telegram/leaderboard.json
 analyst/decisions/
+private/
+config.private.yaml

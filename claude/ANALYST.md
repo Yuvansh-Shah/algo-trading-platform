@@ -50,4 +50,4 @@ loses to costs (each round trip costs about 0.25% for delivery trades), so:
 `action` is `buy` or `close` only (long only). Never more than 4 holdings after your changes.
 
 Write only those two files. Do not edit code, config or state, and do not run git: the job validates
-your files with `python -m engine.analyst check` and commits them.
+your files with `python -m engine.analyst check`; nothing is committed or published.

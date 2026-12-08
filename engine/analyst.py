@@ -20,6 +20,9 @@ from .bots import NIFTY50
 from .loader import ROOT
 
 BOT = "claude_analyst"
+PRIVATE = __import__("os").environ.get("ENGINE_PRIVATE") == "1"  # spare PC: keep picks out of the public repo
+BASE = ROOT / "private" if PRIVATE else ROOT
+SIG_PREFIX = "private/" if PRIVATE else ""
 IST = ZoneInfo("Asia/Kolkata")
 ADIR = ROOT / "analyst"
 RUN_FILE = ADIR / "current_run.json"
@@ -46,7 +49,7 @@ def _news_lines(sym: str, n: int, days: int = 5) -> list[str]:
 
 
 def _portfolio() -> dict:
-    p = ROOT / "state" / "portfolios" / f"{BOT}.json"
+    p = BASE / "state" / "portfolios" / f"{BOT}.json"
     if p.exists():
         return json.loads(p.read_text(encoding="utf-8"))
     return {"initial": 50000.0, "cash": 50000.0, "positions": {}}
@@ -116,12 +119,12 @@ def snapshot() -> int:
     L += ["", "## Headlines for the top 6 candidates"]
     for sym in cands.symbol.head(6):
         L += [f"- {sym}", *_news_lines(sym, 3)]
-    L += ["", f"Run id: {run_id}. Write signals to signals/inbox/analyst-{run_id}.json and the decision log to "
+    L += ["", f"Run id: {run_id}. Write signals to {SIG_PREFIX}signals/inbox/analyst-{run_id}.json and the decision log to "
               f"analyst/decisions/{run_id}.md."]
     (ADIR / "snapshot.md").write_text("\n".join(L) + "\n", encoding="utf-8")
     RUN_FILE.write_text(json.dumps({
         "run_id": run_id, "created": now.isoformat(),
-        "signals": f"signals/inbox/analyst-{run_id}.json", "log": f"analyst/decisions/{run_id}.md",
+        "signals": f"{SIG_PREFIX}signals/inbox/analyst-{run_id}.json", "log": f"analyst/decisions/{run_id}.md",
         "held": held, "market_open_today": markets.in_hours("NSE") and markets.is_open("NSE"),
     }, indent=2), encoding="utf-8")
     print(f"snapshot written: analyst/snapshot.md (run {run_id}, {len(held)} held, {len(cands)} candidates)")

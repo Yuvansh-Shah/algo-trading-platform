@@ -18,6 +18,13 @@ _CACHE: dict = {}
 
 
 def followed(verdicts=("follow",)) -> list[str]:
+    priv = ROOT / "config.private.yaml"  # spare PC: channel lists set privately, no scores file needed
+    if priv.exists():
+        import yaml
+        c = yaml.safe_load(priv.read_text(encoding="utf-8")) or {}
+        lists = {"follow": c.get("telegram_follow") or [], "watch": c.get("telegram_watch") or []}
+        if any(lists.values()):
+            return [ch for v in verdicts for ch in lists.get(v, [])]
     p = ROOT / "data" / "telegram" / "leaderboard.json"  # private scores, present only on private machines
     if not p.exists():
         return []

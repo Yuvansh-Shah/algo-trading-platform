@@ -8,6 +8,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import os
 import shutil
 import traceback
 from datetime import datetime, timezone
@@ -21,9 +22,13 @@ from .broker import LiveForwarder, PaperBroker, Portfolio, fee_pct_for
 from .loader import ROOT, load_strategies
 from .strategy import INTERVAL_MIN, Context, Strategy
 
-STATE = ROOT / "state"
-INBOX = ROOT / "signals" / "inbox"
-PROCESSED = ROOT / "signals" / "processed"
+# ENGINE_PRIVATE=1 (spare PC): private bots (Telegram desk, Claude analyst) keep their books in the gitignored
+# private/ folder, read config.private.yaml on top of config.yaml, and never write the public report.
+PRIVATE = os.environ.get("ENGINE_PRIVATE") == "1"
+BASE = ROOT / "private" if PRIVATE else ROOT
+STATE = BASE / "state"
+INBOX = BASE / "signals" / "inbox"
+PROCESSED = BASE / "signals" / "processed"
 TRADE_FIELDS = ["time", "strategy", "symbol", "side", "qty", "price", "fee", "pnl",
                 "position_after", "kind", "reason", "live"]
 
@@ -41,7 +46,13 @@ def save_json(path: Path, data):
 
 
 def load_config() -> dict:
-    return yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8")) or {}
+    cfg = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8")) or {}
+    priv = ROOT / "config.private.yaml"
+    if PRIVATE and priv.exists():
+        extra = yaml.safe_load(priv.read_text(encoding="utf-8")) or {}
+        cfg.setdefault("strategies", {}).update(extra.pop("strategies", {}) or {})
+        cfg.update(extra)
+    return cfg
 
 
 def market_for(s: Strategy) -> str:
@@ -310,7 +321,8 @@ def main(argv=None):
         print("watch check failed:", e)
 
     save_json(STATE / "runtime.json", runtime)
-    report.build(STATE, ROOT)
+    if not PRIVATE:
+        report.build(STATE, ROOT)
     print(f"done: {len(strategies)} bots, {len(all_trades)} trades")
 
 

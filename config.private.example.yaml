@@ -1,0 +1,11 @@
+# Private bots for the spare PC. setup.ps1 copies this to config.private.yaml (gitignored) on first run.
+# They run with ENGINE_PRIVATE=1: books in private/, nothing pushed, nothing on the public pages.
+
+# Telegram channels to paper-follow (from the private backtest in data/telegram/TELEGRAM.md, 9 Dec 2026).
+telegram_follow: [systematixgroup]
+telegram_watch: [TradeWithKarol_Prateek]
+
+strategies:
+  tg_systematixgroup: {enabled: true}
+  tg_vetted:          {enabled: true}
+  claude_analyst:     {enabled: true}
