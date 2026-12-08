@@ -1048,3 +1048,5 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-08T05:45:30+00:00,ema_crossover,NSE:RELIANCE,SELL,12,1330.9338,7.99,-118.8,0,close,stop-loss,
 2026-12-08T06:40:30+00:00,ema_crossover,NSE:KOTAKBANK,SELL,31,520.046,8.06,-127.68,0,close,stop-loss,
 2026-12-08T06:55:26+00:00,supertrend_intraday,NSE:KOTAKBANK,SELL,30,518.6463,7.78,-209.04,0,close,stop-loss,
+2026-12-08T07:00:51+00:00,supertrend_intraday,NSE:AXISBANK,SELL,10,1435.3129,7.18,-151.95,0,close,Supertrend reversed,
+2026-12-08T07:00:51+00:00,tv_rating_scalper,NSE:SBIN,SELL,14,1129.1741,7.9,-84.24,0,close,15m rating faded (-0.02),
