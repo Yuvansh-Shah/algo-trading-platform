@@ -1036,3 +1036,5 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-08T03:55:36+00:00,ema_crossover,NSE:SBIN,BUY,14,1131.3262,7.92,-7.92,14,open,"EMA9>21, RSI 58",
 2026-12-08T03:55:38+00:00,ema_crossover,NSE:ITC,BUY,53,303.0606,8.03,-8.03,53,open,"EMA9>21, RSI 59",
 2026-12-08T03:55:40+00:00,tv_rating_scalper,NSE:HDFCBANK,BUY,18,868.0736,7.81,-7.81,18,open,TV 15m +0.60 / 1h +0.60,
+2026-12-08T04:00:51+00:00,tv_rating_scalper,NSE:SBIN,BUY,14,1134.6269,7.94,-7.94,14,open,TV 15m +0.65 / 1h +0.56,
+2026-12-08T04:00:51+00:00,tv_rating_scalper,NSE:LT,BUY,3,4154.8308,6.23,-6.23,3,open,TV 15m +0.60 / 1h +0.60,
