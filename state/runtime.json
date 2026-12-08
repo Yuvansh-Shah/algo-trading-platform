@@ -170,7 +170,7 @@
       "date": "2026-12-08",
       "start_equity": 56050.51
     },
-    "equity": 55960.76,
+    "equity": 55964.96,
     "started": true,
     "last_bar": "2026-12-07",
     "last_run": "2026-12-07T09:40:38+00:00"
@@ -184,7 +184,7 @@
       "date": "2026-12-08",
       "start_equity": 57378.64
     },
-    "equity": 57724.24,
+    "equity": 57728.08,
     "started": true,
     "last_bar": "2026-12-08",
     "last_run": "2026-12-08T04:15:28+00:00"
@@ -231,7 +231,7 @@
       "date": "2026-12-08",
       "start_equity": 48023.79
     },
-    "equity": 47640.79
+    "equity": 47644.39
   },
   "tv_rating_scalper": {
     "market": "NSE",
@@ -245,7 +245,7 @@
       "date": "2026-12-08",
       "start_equity": 48600.5
     },
-    "equity": 48620.19
+    "equity": 48651.39
   },
   "tv_rating_swing": {
     "market": "NSE",
@@ -256,7 +256,7 @@
       "date": "2026-12-08",
       "start_equity": 56675.52
     },
-    "equity": 56872.52,
+    "equity": 56877.32,
     "started": true,
     "last_bar": "2026-12-07",
     "last_run": "2026-12-07T09:35:28+00:00"
@@ -292,7 +292,7 @@
     "retired": true
   },
   "_meta": {
-    "last_engine_run": "2026-12-08T08:20:27+00:00",
+    "last_engine_run": "2026-12-08T08:25:27+00:00",
     "last_summary": "2026-12-07"
   },
   "dual_momentum": {
@@ -304,7 +304,7 @@
       "date": "2026-12-08",
       "start_equity": 58091.73
     },
-    "equity": 58237.07,
+    "equity": 58274.91,
     "started": true,
     "last_bar": "2026-12-07",
     "last_run": "2026-12-07T09:40:38+00:00"
