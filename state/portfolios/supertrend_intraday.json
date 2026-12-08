@@ -1,21 +1,12 @@
 {
   "strategy": "supertrend_intraday",
   "initial": 50000.0,
-  "cash": 32665.69354446005,
-  "positions": {
-    "NSE:ICICIBANK": {
-      "qty": 9,
-      "avg": 1663.8327,
-      "sl": 1651.102191808139,
-      "tp": 1689.195616383722,
-      "trail_pct": null,
-      "opened": "2026-12-08T04:15:34+00:00"
-    }
-  },
-  "realized": -1232.0213799999412,
-  "fees": 1127.7907755400001,
-  "trades": 145,
+  "cash": 47622.21814116005,
+  "positions": {},
+  "realized": -1242.5090799999402,
+  "fees": 1135.2727788400002,
+  "trades": 146,
   "wins": 25,
-  "losses": 47,
+  "losses": 48,
   "memory": {}
 }

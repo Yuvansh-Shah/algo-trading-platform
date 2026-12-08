@@ -1050,3 +1050,4 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-08T06:55:26+00:00,supertrend_intraday,NSE:KOTAKBANK,SELL,30,518.6463,7.78,-209.04,0,close,stop-loss,
 2026-12-08T07:00:51+00:00,supertrend_intraday,NSE:AXISBANK,SELL,10,1435.3129,7.18,-151.95,0,close,Supertrend reversed,
 2026-12-08T07:00:51+00:00,tv_rating_scalper,NSE:SBIN,SELL,14,1129.1741,7.9,-84.24,0,close,15m rating faded (-0.02),
+2026-12-08T08:45:35+00:00,supertrend_intraday,NSE:ICICIBANK,SELL,9,1662.6674,7.48,-17.97,0,close,Supertrend reversed,
