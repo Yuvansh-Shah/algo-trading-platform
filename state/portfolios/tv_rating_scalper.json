@@ -1,29 +1,12 @@
 {
   "strategy": "tv_rating_scalper",
   "initial": 50000.0,
-  "cash": 20415.391631585033,
-  "positions": {
-    "NSE:HDFCBANK": {
-      "qty": 18,
-      "avg": 868.07358,
-      "sl": 860.9567999999999,
-      "tp": 881.7864,
-      "trail_pct": null,
-      "opened": "2026-12-08T03:55:40+00:00"
-    },
-    "NSE:LT": {
-      "qty": 3,
-      "avg": 4154.8308,
-      "sl": 4120.768,
-      "tp": 4220.464,
-      "trail_pct": null,
-      "opened": "2026-12-08T04:00:51+00:00"
-    }
-  },
-  "realized": 898.3937700000824,
-  "fees": 2393.1852984149996,
-  "trades": 306,
-  "wins": 61,
+  "cash": 48602.84941230503,
+  "positions": {},
+  "realized": 1010.1354900000856,
+  "fees": 2407.2860776949997,
+  "trades": 308,
+  "wins": 63,
   "losses": 91,
   "memory": {}
 }
