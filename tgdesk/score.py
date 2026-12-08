@@ -60,7 +60,7 @@ def _norm(s: str) -> str:
 def equity_symbols() -> set[str]:
     global _EQ
     if _EQ is None:
-        p = DATA / "nse_equity_list.csv"
+        p = ROOT / "state" / "reference" / "nse_equity_list.csv"  # committed copy, so the cloud engine needs no download
         if not p.exists():
             r = requests.get("https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv", headers=NSE_H, timeout=30)
             p.parent.mkdir(parents=True, exist_ok=True)
