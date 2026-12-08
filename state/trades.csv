@@ -1033,3 +1033,6 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-07T09:45:39+00:00,supertrend_intraday,NSE:RELIANCE,SELL,11,1334.533,7.34,-56.12,0,close,intraday square-off,
 2026-12-07T09:45:40+00:00,tv_rating_scalper,NSE:INFY,SELL,13,1221.5556,7.94,188.55,0,close,intraday square-off,
 2026-12-07T09:45:40+00:00,tv_rating_scalper,NSE:SUNPHARMA,SELL,8,1909.618,7.64,-8.95,0,close,intraday square-off,
+2026-12-08T03:55:36+00:00,ema_crossover,NSE:SBIN,BUY,14,1131.3262,7.92,-7.92,14,open,"EMA9>21, RSI 58",
+2026-12-08T03:55:38+00:00,ema_crossover,NSE:ITC,BUY,53,303.0606,8.03,-8.03,53,open,"EMA9>21, RSI 59",
+2026-12-08T03:55:40+00:00,tv_rating_scalper,NSE:HDFCBANK,BUY,18,868.0736,7.81,-7.81,18,open,TV 15m +0.60 / 1h +0.60,
