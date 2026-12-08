@@ -26,15 +26,18 @@ python -m pip install -q -r requirements.txt
 $action = New-ScheduledTaskAction -Execute "powershell.exe" -Argument "-NoProfile -ExecutionPolicy Bypass -File `"$Dir\scripts\spare-pc\run_analyst.ps1`""
 $settings = New-ScheduledTaskSettingsSet -WakeToRun -StartWhenAvailable -ExecutionTimeLimit (New-TimeSpan -Minutes 30) -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries
 $days = "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"
-foreach ($t in @(@("Algo analyst morning", "08:50"), @("Algo analyst afternoon", "14:45"))) {
+# The Claude analyst is off by default (trading-company review: no evidence of edge, and its picks must not be
+# published in the public repo). Pass -EnableAnalyst only once it runs against a private repo.
+if ($EnableAnalyst) { foreach ($t in @(@("Algo analyst morning", "08:50"), @("Algo analyst afternoon", "14:45"))) {
     $trigger = New-ScheduledTaskTrigger -Weekly -DaysOfWeek $days -At $t[1]
     Register-ScheduledTask -TaskName $t[0] -Action $action -Trigger $trigger -Settings $settings -Force | Out-Null
     Write-Host "Scheduled '$($t[0])' at $($t[1]) on weekdays"
-}
+} }
 
 Write-Host ""
 Write-Host "Two one-time steps left (they need you):"
-Write-Host "  1. gh auth login      (sign in as Yuvansh-Shah, choose HTTPS, then run: gh auth setup-git)"
+Write-Host "  1. Create a fine-grained GitHub token (this repo only, Contents: read and write, with an expiry date), then:"
+Write-Host "     gh auth login --with-token   and paste it. Do not use a full-access login on a PC that reads tip channels."
 Write-Host "  2. claude             (sign in to your Claude account once, then type /exit)"
 Write-Host "Then test a run now:   Start-ScheduledTask 'Algo analyst morning'   and check $Dir\analyst\runs\"
 Write-Host "Keep the PC on and signed in during market days (Windows Settings > System > Power: Sleep = Never)."

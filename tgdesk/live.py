@@ -13,12 +13,12 @@ from pathlib import Path
 from . import collect, parse as P
 
 ROOT = Path(__file__).resolve().parent.parent
-STATE = ROOT / "state" / "telegram"
+STATE = ROOT / "data" / "telegram" / "live"  # private (public repo): cursor + call log
 _CACHE: dict = {}
 
 
 def followed(verdicts=("follow",)) -> list[str]:
-    p = STATE / "leaderboard.json"
+    p = ROOT / "data" / "telegram" / "leaderboard.json"  # private scores, present only on private machines
     if not p.exists():
         return []
     return [r["channel"] for r in json.loads(p.read_text(encoding="utf-8"))["channels"] if r["verdict"] in verdicts]

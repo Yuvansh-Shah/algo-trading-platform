@@ -16,7 +16,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from . import markets, notify, report
+from . import corp_actions, markets, notify, report, tv
 from .broker import LiveForwarder, PaperBroker, Portfolio, fee_pct_for
 from .loader import ROOT, load_strategies
 from .strategy import INTERVAL_MIN, Context, Strategy
@@ -126,6 +126,15 @@ def fmt_trade(t: dict) -> str:
     return f"{t['side']} {t['qty']:g} {t['symbol']} @ {t['price']:,.2f}{pnl} ({t['reason']})"
 
 
+def local_day(market: str) -> str:
+    return markets.local_now(market).date().isoformat()
+
+
+def corporate_actions_check(pf, today, stamp):
+    fetch = lambda sym, adj, bars: corp_actions.to_ist_dates(tv.ohlcv(sym, "1D", bars, adjustment=adj))
+    return corp_actions.daily_guard(pf, today, fetch, stamp)
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", help="comma-separated bot names to run")
@@ -171,8 +180,9 @@ def main(argv=None):
               else Portfolio(s.name, float(s.capital), float(s.capital)))
         trades: list[dict] = []
         live = LiveForwarder(cfg.get("live")) if (s.live and cfg.get("live", {}).get("enabled")) else None
+        sched = cfg.get("fee_schedule") if market in ("NSE", "BSE") else None  # e.g. "zerodha"
         broker = PaperBroker(pf, fee_pct_for(s, market, cfg), cfg.get("slippage_pct", 0.02),
-                             s.allow_short, trades, live)
+                             s.allow_short, trades, live, fee_schedule=sched, intraday=bool(s.intraday))
         ctx = Context(s, broker, market, signals=signals.get(s.name, []),
                       notifier=lambda m, t: notify.send(m, t))
 
@@ -185,11 +195,28 @@ def main(argv=None):
                 rt["note"] = "intraday positions pending square-off at next open"
             save_json(pf_path, pf.to_json())
             continue
+        broker.max_order_value = (cfg.get("risk") or {}).get("max_order_value_x_capital", 1.2) * float(s.capital)
         try:
             when = stamp
+            # 0) corporate actions + bad-data halts (NSE/BSE only)
+            if pf.positions and market in ("NSE", "BSE"):
+                today = markets.local_now(market).date()
+                if rt.get("ca_checked") != today.isoformat():
+                    alerts, prev = corporate_actions_check(pf, today, stamp)
+                    rt["ca_checked"], rt["prev_raw_close"] = today.isoformat(), prev
+                    messages += [("Corporate action", a) for a in alerts]
+                meta_q = corp_actions.quote_meta(list(pf.positions))
+                broker.blocked = corp_actions.halts(pf, meta_q, rt.get("prev_raw_close") or {}, now, is_open)
+                for sym, why in broker.blocked.items():
+                    if rt.setdefault("halt_alerted", {}).get(sym) != local_day(market):
+                        messages.append((f"{s.name}: {sym} halted", why))
+                        rt["halt_alerted"][sym] = local_day(market)
+                    if "corporate action" in why:
+                        rt.pop("ca_checked", None)  # TradingView may publish the adjustment later today
             # 1) stops / targets / trailing stops
             if pf.positions:
-                broker.check_exits(ctx.prices(list(pf.positions)), when)
+                px = ctx.prices(list(pf.positions))
+                broker.check_exits({k: (None if k in broker.blocked else v) for k, v in px.items()}, when)
             # 2) intraday square-off (near close, or stale positions from a previous day)
             local_today = markets.local_now(market).date().isoformat()
             stale = any(p.get("opened", "")[:10] < (now.date().isoformat())
@@ -228,6 +255,8 @@ def main(argv=None):
             rt["last_error"] = {"time": stamp, "msg": str(e), "trace": tb[-1500:]}
             if first_today:
                 messages.append((f"{s.name} crashed", str(e)[:300]))
+        for r in broker.rejected:
+            messages.append((f"{s.name}: order blocked", r))
         save_json(pf_path, pf.to_json())
         if trades:
             print(f"[{s.name}] " + "\n".join(fmt_trade(t) for t in trades))
@@ -270,6 +299,15 @@ def main(argv=None):
 
     for title, msg in messages:
         notify.send(msg, title, tags="warning", priority="high")
+
+    try:  # feed-stale and analyst-missing alerts (engine/watch.py)
+        from . import watch
+        for a in watch.engine_checks(runtime, datetime.now(timezone.utc), ROOT,
+                                     lambda m, t: notify.send(m, t, tags="warning", priority="high"),
+                                     analyst_since=(cfg.get("watch") or {}).get("analyst_since")):
+            print("watch alert:", a)
+    except Exception as e:
+        print("watch check failed:", e)
 
     save_json(STATE / "runtime.json", runtime)
     report.build(STATE, ROOT)

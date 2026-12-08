@@ -18,7 +18,7 @@ import time
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
-from . import markets
+from . import markets, watch
 
 IST = ZoneInfo("Asia/Kolkata")
 EVERY_MIN = 5
@@ -83,9 +83,12 @@ def main():
         if not holiday_checked and hm >= (9, 50):
             holiday_checked = True
             if not markets.is_open("NSE"):
-                print("NSE has no bars today - holiday. Exiting.")
-                run_engine(final=True)
-                return
+                if watch.day_kind(now.date()) == "trading":
+                    print("no NIFTY bar but today is not an NSE holiday: feed stale, staying up", flush=True)
+                else:
+                    print("NSE has no bars today - holiday. Exiting.")
+                    run_engine(final=True)
+                    return
         run_engine()
         if datetime.now(IST) - started > JOB_BUDGET:
             dispatch_successor()

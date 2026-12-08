@@ -1,5 +1,8 @@
 # Algo Trading Platform
 
+Personal research and paper trading only. Nothing here is a recommendation; no signals are offered or sold.
+
+
 Runs your trading bots in the cloud **for free**. Your computer can be off.
 
 ```

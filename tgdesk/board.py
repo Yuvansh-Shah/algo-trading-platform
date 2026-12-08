@@ -10,7 +10,7 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 SCORED = ROOT / "data" / "telegram" / "scored"
-OUT = ROOT / "state" / "telegram"
+OUT = ROOT / "data" / "telegram"  # private: never committed (public repo)
 
 
 def verdict(s: dict) -> str:
@@ -73,7 +73,7 @@ def build() -> list[dict]:
         L.append(f"| {r['rank']} | {r['channel']} | {r['verdict']} | {r['closed']} | {fmt(r['win_rate'], 0)} | "
                  f"{fmt(r['avg_ret_pct'], 2, '%')} | {fmt(r['sim_return_pct'], 1, '%')} | {fmt(r['sim_max_dd_pct'], 1)}% | "
                  f"{fmt(r['late_pct'], 0)}% | {r['flags']} |")
-    (ROOT / "TELEGRAM.md").write_text("\n".join(L) + "\n", encoding="utf-8")
+    (OUT / "TELEGRAM.md").write_text("\n".join(L) + "\n", encoding="utf-8")
     return rows
 
 

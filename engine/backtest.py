@@ -4,8 +4,12 @@
     python -m engine.backtest ema_crossover --days 180
     python -m engine.backtest --all                     # every bot, same period -> backtests/LEADERBOARD.md
 
-Orders placed on a bar's close fill at the NEXT bar's open (no look-ahead). Stops/targets
-are checked against each bar's high/low. Results -> backtests/<bot>_trades.csv + _equity.csv
+Intraday and hourly bots: orders placed on a bar's close fill at the NEXT bar's open (no look-ahead).
+Daily+ bots (fill_at="auto" -> "close"): orders fill at the close of the bar the decision was made on,
+matching live, where daily bots run at 15:10 IST and fill at the quote then. TradingView's daily open
+for NSE is the pre-open auction print, which the live engine never trades at. fill_at="next_open"
+restores the old behaviour, "next_close" is a one-day-late variant. Stops/targets are checked against
+each bar's high/low. Results -> backtests/<bot>_trades.csv + _equity.csv
 """
 from __future__ import annotations
 
@@ -66,9 +70,13 @@ class BacktestData:
 
 
 def run(name: str, days: int = 120, capital: float | None = None, fees_pct=None, slippage_pct=0.02,
-        quiet=True, overrides: dict | None = None, start=None, end=None, keep_trades=False) -> dict:
+        quiet=True, overrides: dict | None = None, start=None, end=None, keep_trades=False,
+        fee_schedule: str | None = None, fill_at: str = "auto", tax: bool = True) -> dict:
     """overrides: attributes to set on the bot for this test (e.g. {"allow_short": False}).
-    start/end: evaluate only this window (warm-up data before `start` is still used)."""
+    start/end: evaluate only this window (warm-up data before `start` is still used).
+    fee_schedule: None = flat fees_pct per side (old model); "zerodha" = itemised Zerodha charges.
+    fill_at: "auto" | "next_open" | "close" | "next_close" (see module docstring).
+    tax: add after-tax return (engine.tax) to the stats."""
     strategies, errors = load_strategies([name])
     if not strategies:
         raise SystemExit(f"bot {name!r} not found. {errors}")
@@ -90,7 +98,9 @@ def run(name: str, days: int = 120, capital: float | None = None, fees_pct=None,
     pf = Portfolio(s.name, capital or s.capital, capital or s.capital)
     trades: list[dict] = []
     broker = PaperBroker(pf, fees_pct if fees_pct is not None else fee_pct_for(s, market), slippage_pct,
-                         s.allow_short, trades)
+                         s.allow_short, trades, fee_schedule=fee_schedule, intraday=bool(s.intraday))
+    daily = INTERVAL_MIN[s.interval] >= 1440
+    mode = ("close" if daily else "next_open") if fill_at == "auto" else fill_at
     pending: list[tuple] = []
     curve = []
 
@@ -106,16 +116,23 @@ def run(name: str, days: int = 120, capital: float | None = None, fees_pct=None,
             t = timeline[i]
             when = t.isoformat()
             row = {sym: df.loc[t] for sym, df in frames.items() if t in df.index}
-            for sym, delta, reason, sl, tp, trail in pending:  # fill last bar's orders at this open
-                px = row[sym].open if sym in row else data.price(sym, t)
-                if delta < 0 and broker.position(sym) <= 0 and not s.allow_short:
-                    continue
-                broker.order(sym, delta, float(px), when, reason, sl, tp, trail)
-            pending.clear()
+
+            def fill_pending(field):
+                for sym, delta, reason, sl, tp, trail in pending:
+                    px = getattr(row[sym], field) if sym in row else data.price(sym, t)
+                    if delta < 0 and broker.position(sym) <= 0 and not s.allow_short:
+                        continue
+                    broker.order(sym, delta, float(px), when, reason, sl, tp, trail)
+                pending.clear()
+
+            if mode == "next_open":
+                fill_pending("open")  # last bar's orders at this bar's open
             if pf.positions:
                 broker.check_exits({k: float(v.open) for k, v in row.items()}, when,
                                    {k: float(v.high) for k, v in row.items()},
                                    {k: float(v.low) for k, v in row.items()})
+            if mode == "next_close":
+                fill_pending("close")  # last bar's orders at this bar's close (after its stops)
             ctx._clock = (t + step).to_pydatetime()
             if s.intraday and not markets.SESSIONS[market].always_open and \
                     markets.minutes_to_close(market, ctx._clock) <= s.square_off_minutes:
@@ -124,6 +141,8 @@ def run(name: str, days: int = 120, capital: float | None = None, fees_pct=None,
                     broker.order(sym, -p["qty"], px, when, "intraday square-off")
             else:
                 s.on_bar(ctx)
+            if mode == "close":
+                fill_pending("close")  # this bar's decisions at this bar's close
             curve.append((t, pf.equity({k: float(v.close) for k, v in row.items()})))
     except NotAvailableInBacktest as e:
         return {**base, "status": f"live-only ({e})"}
@@ -144,7 +163,19 @@ def run(name: str, days: int = 120, capital: float | None = None, fees_pct=None,
         "profit_factor": round(sum(wins) / sum(losses), 2) if losses and sum(losses) else None,
         "avg_trade": round(sum(closes) / len(closes)) if closes else None,
         "fees_paid": round(pf.fees),
+        "fee_schedule": fee_schedule or f"flat {broker.fees * 100:.2f}%", "fill_at": mode,
+        "gap_stop_fills": broker.gap_stop_fills,
     }
+    if tax:
+        from . import tax as taxmod
+        last_px = {k: float(v.close) for k, v in row.items()} if curve else {}
+        gains = taxmod.realised_gains(trades, pf.positions, last_px, timeline[last - 1])
+        due, by_fy = taxmod.tax_due(gains)
+        due_gold, _ = taxmod.tax_due(gains, gold_rules=True)
+        stats["tax"] = round(due)
+        stats["tax_by_fy"] = by_fy
+        stats["after_tax_return_pct"] = round(((eq.iloc[-1] - due) / pf.initial - 1) * 100, 2)
+        stats["after_tax_return_gold_rules_pct"] = round(((eq.iloc[-1] - due_gold) / pf.initial - 1) * 100, 2)
     if keep_trades:
         stats["trades"] = trades
     out = ROOT / "backtests"

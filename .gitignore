@@ -7,3 +7,6 @@ data/
 analyst/snapshot.md
 analyst/current_run.json
 analyst/runs/
+TELEGRAM.md
+state/telegram/leaderboard.json
+analyst/decisions/

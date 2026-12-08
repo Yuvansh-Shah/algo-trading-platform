@@ -193,20 +193,21 @@ _OHLCV_CACHE: dict = {}
 
 
 def ohlcv(symbol: str, interval: str = "1D", bars: int = 300, tries: int = 3,
-          use_cache: bool = True) -> pd.DataFrame:
+          use_cache: bool = True, adjustment: str = "splits") -> pd.DataFrame:
     """Historical bars (like MCP get_ohlcv). Index = bar open time (UTC, tz-aware).
     Cached for the rest of the process, so 20 bots on the same symbols fetch once."""
-    key = (symbol, interval)
+    key = (symbol, interval) if adjustment == "splits" else (symbol, interval, adjustment)
     if use_cache and key in _OHLCV_CACHE and len(_OHLCV_CACHE[key]) >= bars:
         return _OHLCV_CACHE[key].tail(bars)
     disk = os.environ.get("TV_CACHE_DIR")  # optional on-disk cache for repeated backtests
-    path = os.path.join(disk, re.sub(r"[^A-Za-z0-9]+", "_", f"{symbol}_{interval}") + ".pkl") if disk else None
+    tag = f"{symbol}_{interval}" + ("" if adjustment == "splits" else f"_{adjustment}")
+    path = os.path.join(disk, re.sub(r"[^A-Za-z0-9]+", "_", tag) + ".pkl") if disk else None
     if use_cache and path and os.path.exists(path):
         df = pd.read_pickle(path)
         if len(df) >= bars:
             _OHLCV_CACHE[key] = df
             return df.tail(bars)
-    df = _fetch_ohlcv(symbol, interval, max(bars, 500), tries)
+    df = _fetch_ohlcv(symbol, interval, max(bars, 500), tries, adjustment)
     _OHLCV_CACHE[key] = df
     if path:
         os.makedirs(disk, exist_ok=True)
@@ -214,7 +215,8 @@ def ohlcv(symbol: str, interval: str = "1D", bars: int = 300, tries: int = 3,
     return df.tail(bars)
 
 
-def _fetch_ohlcv(symbol: str, interval: str, bars: int, tries: int) -> pd.DataFrame:
+def _fetch_ohlcv(symbol: str, interval: str, bars: int, tries: int,
+                 adjustment: str = "splits") -> pd.DataFrame:
     res = TF_CHART[interval]
     last_err = None
     for _ in range(tries):
@@ -225,7 +227,7 @@ def _fetch_ohlcv(symbol: str, interval: str, bars: int, tries: int) -> pd.DataFr
                 ws.send(_frame("set_auth_token", ["unauthorized_user_token"]))
                 ws.send(_frame("chart_create_session", [cs, ""]))
                 ws.send(_frame("resolve_symbol", [cs, "sym_1",
-                                                  '=' + json.dumps({"symbol": symbol, "adjustment": "splits"})]))
+                                                  '=' + json.dumps({"symbol": symbol, "adjustment": adjustment})]))
                 ws.send(_frame("create_series", [cs, "s1", "s1", "sym_1", res, int(bars)]))
                 raw, t0 = "", time.time()
                 while time.time() - t0 < 25:

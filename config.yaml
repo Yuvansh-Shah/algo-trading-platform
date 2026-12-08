@@ -29,6 +29,15 @@ strategies:
   ema_trend_swing:    {enabled: false}
   hourly_macd_swing:  {enabled: false}
   crypto_supertrend:  {enabled: false}
+  # Retired 2026-12-09 on the trading-company review: no edge after costs in live results or history.
+  bb_reversion_daily:  {enabled: false}
+  tv_rating_scalper:   {enabled: false}
+  supertrend_intraday: {enabled: false}
+  # Kept off the PUBLIC cloud (repo and Pages are public): a public record of an unregistered person's
+  # stock picks or tip-channel performance is a SEBI performance-claim risk. Both run privately instead.
+  claude_analyst:     {enabled: false}
+  tg_vetted:          {enabled: false}
+  tg_systematixgroup: {enabled: false}
 
 # LIVE ORDERS - off. When enabled, bots with `live: true` also POST each order to the
 # LIVE_WEBHOOK_URL secret (e.g. a broker/bridge that accepts TradingView-style webhooks).
@@ -37,3 +46,6 @@ live:
   enabled: false
   # template: {"secret": "...", "transactionType": "{{side}}", "exchange": "{{exchange}}",
   #            "symbol": "{{symbol}}", "quantity": "{{qty}}", "orderType": "MKT"}
+
+watch:
+  analyst_since: "2026-12-01"   # first day the spare-PC analyst is expected

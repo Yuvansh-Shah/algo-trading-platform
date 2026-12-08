@@ -49,15 +49,88 @@ def fee_pct_for(strategy, market: str, cfg: dict | None = None) -> float:
     return cfg.get("fees_pct", 0.05)
 
 
+# ---------------------------------------------------------------- Zerodha fee schedule
+# Read from https://zerodha.com/charges and
+# https://support.zerodha.com/category/account-opening/charges-at-zerodha/articles/stt-etfs
+# on 9 Dec 2026 (neither page shows a revision date). Rates are fractions of turnover.
+ZERODHA = {
+    "read_on": "2026-12-09",
+    "brokerage_delivery": 0.0,
+    "brokerage_intraday_pct": 0.0003, "brokerage_intraday_cap": 20.0,   # 0.03% or Rs 20 per order
+    "exchange": {"NSE": 0.0000307, "BSE": 0.0000375},
+    "sebi": 10 / 1e7,                                                   # Rs 10 per crore
+    "gst": 0.18,                                                        # on brokerage + exchange + SEBI
+    "stamp_buy": {"delivery": 0.00015, "intraday": 0.00003},
+    "stt": {  # (buy, sell)
+        ("stock", "delivery"): (0.001, 0.001), ("stock", "intraday"): (0.0, 0.00025),
+        ("etf_equity", "delivery"): (0.0, 0.00001), ("etf_equity", "intraday"): (0.0, 0.00025),
+        ("etf_exempt", "delivery"): (0.0, 0.0), ("etf_exempt", "intraday"): (0.0, 0.0),
+    },
+    "dp_per_scrip_sold": 15.34,  # delivery sells only; Rs 3.5 CDSL + Rs 9.5 Zerodha + GST
+}
+# STT does not apply to gold, silver, liquid and gilt ETFs (Zerodha support page above).
+ETF_EXEMPT = {"GOLDBEES", "SILVERBEES", "LIQUIDBEES", "GOLDIETF", "SILVERIETF", "GOLD1", "LIQUIDCASE",
+              "GILT5YBEES", "SETFGOLD", "HDFCGOLD", "AXISGOLD"}
+ETF_EQUITY = {"NIFTYBEES", "BANKBEES", "JUNIORBEES", "NIFTYJR", "CPSEETF", "MON100", "ITBEES",
+              "PSUBNKBEES", "SETFNIF50", "NIFTYIETF", "MIDCAPETF", "MOM100"}
+
+
+def instrument_type(symbol: str) -> str:
+    """"stock", "etf_equity" (0.001% STT on sell) or "etf_exempt" (gold/silver/liquid: no STT)."""
+    t = symbol.split(":")[-1].upper()
+    if t in ETF_EXEMPT:
+        return "etf_exempt"
+    if t in ETF_EQUITY or t.endswith("BEES") or t.endswith("ETF"):
+        return "etf_equity"
+    return "stock"
+
+
+def zerodha_fee(symbol: str, side: str, value: float, intraday: bool, closes_long: bool = False) -> float:
+    """Rupee cost of one order under Zerodha's published equity schedule (slippage not included)."""
+    kind = "intraday" if intraday else "delivery"
+    exch = symbol.split(":")[0].upper()
+    z = ZERODHA
+    brok = min(value * z["brokerage_intraday_pct"], z["brokerage_intraday_cap"]) if intraday else 0.0
+    exc = value * z["exchange"].get(exch, z["exchange"]["NSE"])
+    sebi = value * z["sebi"]
+    gst = z["gst"] * (brok + exc + sebi)
+    stt_buy, stt_sell = z["stt"][(instrument_type(symbol), kind)]
+    if side == "BUY":
+        return brok + exc + sebi + gst + value * stt_buy + value * z["stamp_buy"][kind]
+    dp = z["dp_per_scrip_sold"] if (closes_long and not intraday) else 0.0
+    return brok + exc + sebi + gst + value * stt_sell + dp
+
+
 class PaperBroker:
     def __init__(self, pf: Portfolio, fees_pct: float = 0.05, slippage_pct: float = 0.02,
-                 allow_short: bool = False, trade_log: list | None = None, live=None):
+                 allow_short: bool = False, trade_log: list | None = None, live=None,
+                 fee_schedule: str | None = None, intraday: bool = False):
+        """fee_schedule=None charges a flat fees_pct per side; "zerodha" itemises Zerodha's
+        published charges per order (see ZERODHA), with `intraday` choosing MIS vs delivery."""
         self.pf = pf
         self.fees = fees_pct / 100
         self.slip = slippage_pct / 100
         self.allow_short = allow_short
         self.log = trade_log if trade_log is not None else []
         self.live = live  # optional LiveForwarder
+        if fee_schedule not in (None, "flat", "zerodha"):
+            raise ValueError(f"unknown fee_schedule {fee_schedule!r}")
+        self.schedule = fee_schedule if fee_schedule != "flat" else None
+        self.intraday = intraday
+        self.gap_stop_fills = 0  # stop exits filled at a bar open beyond the stop (gap)
+        self.blocked: dict[str, str] = {}   # sym -> reason (corporate-action / bad-data halt)
+        self.max_order_value: float | None = None
+        self.rejected: list[str] = []
+
+    def _fee(self, sym: str, delta: float, fill: float, closes_long: bool) -> float:
+        if self.schedule == "zerodha":
+            return zerodha_fee(sym, "BUY" if delta > 0 else "SELL", abs(delta) * fill, self.intraday, closes_long)
+        return abs(delta) * fill * self.fees
+
+    def _buy_rate(self, sym: str) -> float:
+        if self.schedule == "zerodha":
+            return zerodha_fee(sym, "BUY", 100_000, self.intraday) / 100_000 + 0.0002
+        return self.fees
 
     def position(self, sym: str) -> float:
         return self.pf.positions.get(sym, {}).get("qty", 0)
@@ -66,9 +139,17 @@ class PaperBroker:
               sl: float | None = None, tp: float | None = None, trail_pct: float | None = None) -> dict | None:
         if not delta or not price or math.isnan(price):
             return None
+        if sym in self.blocked:
+            self.rejected.append(f"{sym} {delta:+g} not sent: {self.blocked[sym]}")
+            return None
         pos = self.pf.positions.get(sym)
         q = pos["qty"] if pos else 0
         new_q = q + delta
+        # the cap only limits orders that increase exposure; exits are never blocked (risk review fix)
+        if self.max_order_value and abs(new_q) > abs(q) and abs(delta) * price > self.max_order_value:
+            self.rejected.append(f"{sym} {delta:+g} @ {price:g} not sent: value {abs(delta) * price:,.0f} "
+                                 f"> cap {self.max_order_value:,.0f}")
+            return None
         if new_q < 0 and not self.allow_short:
             delta, new_q = -q, 0  # clamp: can only sell what we hold
             if not delta:
@@ -78,7 +159,7 @@ class PaperBroker:
         opening = abs(new_q) > abs(q) and (q == 0 or (q > 0) == (new_q > 0))
         if opening:
             add = abs(new_q) - abs(q)
-            max_add = max(self.pf.cash, 0) / (fill * (1 + self.fees))
+            max_add = max(self.pf.cash, 0) / (fill * (1 + self._buy_rate(sym)))
             max_add = math.floor(max_add) if float(add).is_integer() else math.floor(max_add * 1e6) / 1e6
             if add > max_add:
                 add = max_add
@@ -86,9 +167,9 @@ class PaperBroker:
                 new_q = q + delta
             if not delta:
                 return None
-        fee = abs(delta) * fill * self.fees
-        pnl = 0.0
         reducing = bool(q and (q > 0) != (delta > 0))
+        fee = self._fee(sym, delta, fill, closes_long=reducing and q > 0)
+        pnl = 0.0
         if reducing:  # reducing / flipping
             closed = min(abs(delta), abs(q))
             pnl = closed * (fill - pos["avg"]) * (1 if q > 0 else -1)
@@ -144,6 +225,8 @@ class PaperBroker:
             exit_px, why = None, None
             if sl is not None and ((long and lo <= sl) or (not long and hi >= sl)):
                 exit_px, why = (min(px, sl) if long else max(px, sl)) if highs else px, "stop-loss"
+                if highs and ((long and px < sl) or (not long and px > sl)):
+                    self.gap_stop_fills += 1
             elif tp is not None and ((long and hi >= tp) or (not long and lo <= tp)):
                 exit_px, why = (tp if highs else px), "target"
             if exit_px:
