@@ -1,7 +1,7 @@
 {
   "strategy": "supertrend_intraday",
   "initial": 50000.0,
-  "cash": 2768.1335026100533,
+  "cash": 18319.74130886005,
   "positions": {
     "NSE:ICICIBANK": {
       "qty": 9,
@@ -18,20 +18,12 @@
       "tp": 1477.1565377868562,
       "trail_pct": null,
       "opened": "2026-12-08T04:30:44+00:00"
-    },
-    "NSE:KOTAKBANK": {
-      "qty": 30,
-      "avg": 525.35505,
-      "sl": 519.0028146214281,
-      "tp": 535.1943707571437,
-      "trail_pct": null,
-      "opened": "2026-12-08T05:00:53+00:00"
     }
   },
-  "realized": -885.987179999941,
-  "fees": 1112.8345173900002,
-  "trades": 143,
+  "realized": -1087.2511799999409,
+  "fees": 1120.6142111400002,
+  "trades": 144,
   "wins": 25,
-  "losses": 45,
+  "losses": 46,
   "memory": {}
 }
