@@ -254,3 +254,26 @@ def _fetch_ohlcv(symbol: str, interval: str, bars: int, tries: int) -> pd.DataFr
             last_err = e
             time.sleep((30 if "429" in str(e) else 2) + random.random() * 3)
     raise RuntimeError(f"OHLCV fetch failed for {symbol} {interval}: {last_err}")
+
+
+# ---------------------------------------------------------------- news
+
+NEWS_URL = "https://news-headlines.tradingview.com/v2/headlines"
+
+
+def news(symbol: str, limit: int = 10, days: int = 7) -> list[dict]:
+    """Latest headlines for a symbol from TradingView's public news feed (no login).
+    Returns [{"time": datetime (UTC), "source": str, "title": str}], newest first."""
+    from datetime import datetime, timedelta, timezone
+    r = requests.get(NEWS_URL, params={"client": "web", "lang": "en", "symbol": symbol},
+                     headers=HEADERS, timeout=15)
+    r.raise_for_status()
+    cutoff = datetime.now(timezone.utc) - timedelta(days=days)
+    out = []
+    for it in r.json().get("items", []):
+        t = datetime.fromtimestamp(it.get("published", 0), timezone.utc)
+        if t >= cutoff and it.get("title"):
+            out.append({"time": t, "source": it.get("source") or it.get("provider") or "", "title": it["title"]})
+        if len(out) >= limit:
+            break
+    return out

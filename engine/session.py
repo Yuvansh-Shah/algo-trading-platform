@@ -32,7 +32,7 @@ def sh(*cmd: str, check: bool = False) -> int:
 
 
 def save_state(label: str):
-    sh("git", "add", "-A", "state", "signals", "STATUS.md", "dashboard")
+    sh("git", "add", "-A", "state", "signals", "STATUS.md", "dashboard", "docs/data.json")
     if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0:
         return
     sh("git", "commit", "-q", "-m", f"engine run {label}")

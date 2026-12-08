@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trading Terminal</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+  :root { --bg:#f6f6f3; --panel:#ffffff; --ink:#18181a; --mute:#6c6c70; --line:#e3e3de; --accent:#2f5bd3;
+          --up:#14804a; --down:#c23b2e; --warn:#a86b00; --row:#fafaf7; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0f1012; --panel:#17181b; --ink:#e9e9ea; --mute:#9a9aa0;
+          --line:#2a2b30; --accent:#7c9cff; --up:#46c98b; --down:#ff7a6b; --warn:#e0a63a; --row:#1b1c20; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header { display:flex; flex-wrap:wrap; align-items:baseline; gap:8px 20px; padding:14px 16px 10px; border-bottom:1px solid var(--line); background:var(--panel); }
+  header h1 { font-size:17px; margin:0; font-weight:650; }
+  .status { color:var(--mute); font-size:13px; }
+  .dot { display:inline-block; width:8px; height:8px; border-radius:50%; margin-right:6px; vertical-align:middle; }
+  nav { display:flex; gap:2px; overflow-x:auto; padding:0 12px; background:var(--panel); border-bottom:1px solid var(--line); }
+  nav button { background:none; border:0; border-bottom:2px solid transparent; color:var(--mute); padding:10px 12px; font:inherit; cursor:pointer; white-space:nowrap; }
+  nav button.on { color:var(--ink); border-bottom-color:var(--accent); }
+  main { max-width:1280px; margin:0 auto; padding:16px; }
+  section { display:none; } section.on { display:block; }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit, minmax(170px, 1fr)); gap:10px; margin-bottom:16px; }
+  .kpi { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:12px 14px; }
+  .kpi .l { color:var(--mute); font-size:12px; } .kpi .v { font-size:22px; font-weight:600; font-variant-numeric:tabular-nums; margin-top:2px; }
+  .box { background:var(--panel); border:1px solid var(--line); border-radius:8px; overflow-x:auto; margin-bottom:16px; }
+  .box h2 { font-size:14px; margin:0; padding:12px 14px; border-bottom:1px solid var(--line); }
+  table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; }
+  th, td { padding:7px 10px; border-bottom:1px solid var(--line); text-align:left; white-space:nowrap; }
+  th { color:var(--mute); font-weight:600; font-size:12px; cursor:pointer; user-select:none; position:sticky; top:0; background:var(--panel); }
+  td.n, th.n { text-align:right; } tr:hover td { background:var(--row); }
+  .up { color:var(--up); } .down { color:var(--down); } .warn { color:var(--warn); } .mute { color:var(--mute); }
+  .wrap { white-space:normal; min-width:240px; max-width:520px; color:var(--mute); font-size:13px; }
+  .chart { height:340px; padding:10px; }
+  select, input { font:inherit; background:var(--panel); color:var(--ink); border:1px solid var(--line); border-radius:6px; padding:5px 8px; }
+  .bar { display:flex; gap:10px; align-items:center; padding:10px 14px; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+  pre { white-space:pre-wrap; margin:0; padding:12px 14px; font:13px/1.5 ui-monospace, "Cascadia Mono", Consolas, monospace; }
+  .note { color:var(--mute); font-size:13px; padding:10px 14px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Trading terminal</h1>
+  <span class="status" id="status">loading</span>
+</header>
+<nav id="tabs"></nav>
+<main>
+  <section id="overview"></section>
+  <section id="bots"></section>
+  <section id="positions"></section>
+  <section id="trades"></section>
+  <section id="telegram"></section>
+  <section id="analyst"></section>
+  <section id="health"></section>
+</main>
+<script>
+const TABS = [["overview","Overview"],["bots","Bots"],["positions","Positions"],["trades","Trades"],
+              ["telegram","Telegram desk"],["analyst","Claude analyst"],["health","System health"]];
+let D = null, chart = null, sortState = {};
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const num = (v, d = 0) => v == null || isNaN(v) ? "-" : Number(v).toLocaleString("en-IN", {minimumFractionDigits: d, maximumFractionDigits: d});
+const sg = (v, d = 2, suf = "") => v == null || isNaN(v) ? "-" : `<span class="${v >= 0 ? "up" : "down"}">${v >= 0 ? "+" : ""}${num(v, d)}${suf}</span>`;
+const when = t => t ? new Date(t).toLocaleString("en-IN", {day:"2-digit", month:"short", hour:"2-digit", minute:"2-digit"}) : "-";
+
+function tabs() {
+  const cur = location.hash.slice(1) || "overview";
+  $("tabs").innerHTML = TABS.map(([k, l]) => `<button data-k="${k}" class="${k === cur ? "on" : ""}">${l}</button>`).join("");
+  document.querySelectorAll("nav button").forEach(b => b.onclick = () => { location.hash = b.dataset.k; });
+  document.querySelectorAll("section").forEach(s => s.classList.toggle("on", s.id === cur));
+}
+window.onhashchange = () => { tabs(); if (location.hash === "#overview" || !location.hash) drawChart(); };
+
+function table(id, cols, rows) {
+  const st = sortState[id] || {k: null, asc: false};
+  if (st.k) rows = rows.slice().sort((a, b) => ((a[st.k] ?? -1e15) > (b[st.k] ?? -1e15) ? 1 : -1) * (st.asc ? 1 : -1));
+  const html = `<table><tr>${cols.map(c => `<th class="${c.n ? "n" : ""}" data-t="${id}" data-k="${c.k}">${c.h}</th>`).join("")}</tr>` +
+    rows.map(r => `<tr>${cols.map(c => `<td class="${c.n ? "n" : ""} ${c.cls || ""}">${c.f ? c.f(r) : esc(r[c.k])}</td>`).join("")}</tr>`).join("") + "</table>";
+  return html;
+}
+document.addEventListener("click", e => {
+  const th = e.target.closest("th[data-t]"); if (!th) return;
+  const st = sortState[th.dataset.t] || {}; sortState[th.dataset.t] = {k: th.dataset.k, asc: st.k === th.dataset.k ? !st.asc : false}; render();
+});
+
+function render() {
+  const active = D.board.filter(b => !b.retired), bench = D.board.find(b => b.style === "benchmark");
+  const total = active.reduce((a, b) => a + b.pnl, 0), today = active.reduce((a, b) => a + (b.today || 0), 0);
+  const ageMin = D.last_engine_run ? (Date.now() - new Date(D.last_engine_run)) / 60000 : 1e9;
+  const live = ageMin < 15 ? ["var(--up)", "engine live"] : ["var(--warn)", "engine idle (outside market hours or stalled)"];
+  $("status").innerHTML = `<span class="dot" style="background:${live[0]}"></span>${live[1]} · last run ${when(D.last_engine_run)} · data ${esc(D.updated)}`;
+
+  $("overview").innerHTML = `<div class="kpis">
+      <div class="kpi"><div class="l">Active bots</div><div class="v">${active.length}</div></div>
+      <div class="kpi"><div class="l">Combined P&amp;L (paper)</div><div class="v">${sg(total, 0)}</div></div>
+      <div class="kpi"><div class="l">Today</div><div class="v">${sg(today, 0)}</div></div>
+      <div class="kpi"><div class="l">NIFTY benchmark</div><div class="v">${bench ? sg(bench.ret, 2, "%") : "-"}</div></div>
+      <div class="kpi"><div class="l">Open positions</div><div class="v">${D.positions.length}</div></div>
+      <div class="kpi"><div class="l">Errors</div><div class="v ${Object.keys(D.errors).length ? "down" : ""}">${Object.keys(D.errors).length}</div></div>
+    </div>
+    <div class="box"><h2>Return by bot since start</h2><div class="chart"><canvas id="eq"></canvas></div></div>
+    <div class="box"><h2>Top of the leaderboard</h2>${table("ov", BOTCOLS.slice(0, 8), active.slice(0, 6))}</div>`;
+  drawChart();
+
+  $("bots").innerHTML = `<div class="box"><h2>All bots (click a column to sort)</h2>${table("bots", BOTCOLS, D.board)}</div>`;
+  $("positions").innerHTML = `<div class="box"><h2>Open positions</h2>${D.positions.length ? table("pos", [
+      {k:"bot",h:"Bot"},{k:"symbol",h:"Symbol"},{k:"qty",h:"Qty",n:1},{k:"avg",h:"Avg",n:1,f:r=>num(r.avg,2)},
+      {k:"sl",h:"Stop",n:1,f:r=>num(r.sl,2)},{k:"tp",h:"Target",n:1,f:r=>num(r.tp,2)},{k:"opened",h:"Opened",f:r=>when(r.opened)}], D.positions)
+      : '<div class="note">No open positions.</div>'}</div>`;
+  const bots = [...new Set(D.trades.map(t => t.strategy))].sort();
+  const sel = $("tbot")?.value || "";
+  const tr = D.trades.slice().reverse().filter(t => !sel || t.strategy === sel);
+  $("trades").innerHTML = `<div class="box"><div class="bar"><b>Recent fills</b><select id="tbot"><option value="">All bots</option>${bots.map(b => `<option ${b === sel ? "selected" : ""}>${esc(b)}</option>`).join("")}</select><span class="mute">${tr.length} shown</span></div>
+    ${table("tr", [{k:"time",h:"Time",f:r=>when(r.time)},{k:"strategy",h:"Bot"},{k:"side",h:"Side"},{k:"qty",h:"Qty",n:1},{k:"symbol",h:"Symbol"},
+      {k:"price",h:"Price",n:1,f:r=>num(r.price,2)},{k:"pnl",h:"P&L",n:1,f:r=>r.kind==="close"?sg(+r.pnl,0):""},{k:"reason",h:"Reason",cls:"wrap"}], tr)}</div>`;
+  $("tbot").onchange = render;
+
+  const T = D.telegram;
+  $("telegram").innerHTML = T ? `<div class="box"><h2>Channel scores: every call replayed against real prices after the post time</h2>
+      <div class="note">${esc(T.note || "")}</div>
+      ${table("tg", [{k:"rank",h:"#",n:1},{k:"channel",h:"Channel"},{k:"verdict",h:"Verdict"},{k:"closed",h:"Calls scored",n:1},
+        {k:"win_rate",h:"Win %",n:1,f:r=>num(r.win_rate,1)},{k:"avg_ret_pct",h:"Avg / call",n:1,f:r=>sg(r.avg_ret_pct,2,"%")},
+        {k:"sim_return_pct",h:"Rs 50k sim",n:1,f:r=>sg(r.sim_return_pct,1,"%")},{k:"sim_max_dd_pct",h:"Worst dip",n:1,f:r=>num(r.sim_max_dd_pct,1)+"%"},
+        {k:"late_pct",h:"Late calls",n:1,f:r=>num(r.late_pct,0)+"%"},{k:"deleted_share_pct",h:"Deleted",n:1,f:r=>num(r.deleted_share_pct,0)+"%"},
+        {k:"promo_share_pct",h:"Promo",n:1,f:r=>num(r.promo_share_pct,0)+"%"},{k:"flags",h:"Flags",cls:"wrap"}], T.channels || [])}</div>`
+    : '<div class="box"><div class="note">Telegram scores appear here after the first scoring run.</div></div>';
+
+  $("analyst").innerHTML = D.decisions.length ? D.decisions.map(d => `<div class="box"><h2>Run ${esc(d.run)}</h2><pre>${esc(d.text)}</pre></div>`).join("")
+    : '<div class="box"><div class="note">The Claude analyst has not run yet. Its decisions and reasoning appear here after each run (08:50 and 14:45 IST on the spare PC).</div></div>';
+
+  const errs = Object.entries(D.errors);
+  $("health").innerHTML = `<div class="kpis">
+      <div class="kpi"><div class="l">Last engine run</div><div class="v" style="font-size:16px">${when(D.last_engine_run)}</div></div>
+      <div class="kpi"><div class="l">Last daily summary</div><div class="v" style="font-size:16px">${esc(D.last_summary || "-")}</div></div>
+      <div class="kpi"><div class="l">Consensus snapshots</div><div class="v">${D.consensus_days}</div></div>
+    </div>
+    <div class="box"><h2>Errors</h2>${errs.length ? table("err", [{k:"bot",h:"Bot"},{k:"time",h:"When",f:r=>when(r.time)},{k:"msg",h:"Message",cls:"wrap"}],
+      errs.map(([bot, e]) => ({bot, ...e}))) : '<div class="note">No errors.</div>'}</div>
+    <div class="box"><div class="note">The engine runs every 5 minutes, 09:00 to 15:55 IST on weekdays, triggered by cron-job.org. If "last engine run" is more than 15 minutes old during market hours, check the cron-job.org job history first (a 401 means the GitHub token expired).</div></div>`;
+}
+
+const BOTCOLS = [
+  {k:"rank",h:"#",n:1},{k:"bot",h:"Bot",f:r=>`<b>${esc(r.bot)}</b>${r.retired ? ' <span class="mute">retired</span>' : ""}`},
+  {k:"style",h:"Style",f:r=>`${esc(r.style)} ${esc(r.interval)}`},{k:"ret",h:"Return",n:1,f:r=>sg(r.ret,2,"%")},
+  {k:"pnl",h:"P&L",n:1,f:r=>sg(r.pnl,0)},{k:"today",h:"Today",n:1,f:r=>sg(r.today,0)},{k:"vs_bench",h:"vs NIFTY",n:1,f:r=>sg(r.vs_bench,2,"%")},
+  {k:"trades",h:"Trades",n:1},{k:"win",h:"Win %",n:1,f:r=>num(r.win,0)},{k:"pf",h:"Profit factor",n:1,f:r=>num(r.pf,2)},
+  {k:"mdd",h:"Worst dip",n:1,f:r=>num(r.mdd,1)+"%"},{k:"open",h:"Open",n:1},{k:"description",h:"What it does",cls:"wrap"}];
+
+function drawChart() {
+  const c = $("eq"); if (!c || !D) return;
+  const init = Object.fromEntries(D.board.map(r => [r.bot, r.initial]));
+  const act = new Set(D.board.filter(b => !b.retired).map(b => b.bot));
+  const pal = ["#2f5bd3","#d4762b","#1f9d6b","#c23b2e","#7a52c7","#2b9db0","#a08a1e","#c2558f","#5b6b7a"];
+  if (chart) chart.destroy();
+  chart = new Chart(c, {type: "line", data: {datasets: Object.entries(D.series).filter(([n]) => act.has(n)).map(([n, pts], i) => ({
+      label: n, data: pts.map(([t, v]) => ({x: new Date(t).getTime(), y: 100 * (v / (init[n] || v) - 1)})),
+      borderColor: pal[i % pal.length], borderWidth: n === "nifty_buy_hold" ? 2.5 : 1.6, borderDash: n === "nifty_buy_hold" ? [6, 4] : [],
+      pointRadius: 0, tension: 0.15}))},
+    options: {maintainAspectRatio: false, parsing: false, interaction: {mode: "nearest", intersect: false},
+      scales: {x: {type: "linear", ticks: {maxTicksLimit: 8, callback: v => new Date(v).toLocaleDateString("en-IN", {day: "2-digit", month: "short"})}},
+               y: {ticks: {callback: v => v.toFixed(1) + "%"}}},
+      plugins: {legend: {labels: {boxWidth: 12}}, tooltip: {callbacks: {label: x => `${x.dataset.label}: ${x.parsed.y.toFixed(2)}%`}}}}});
+}
+
+async function load() {
+  try {
+    const r = await fetch("data.json?t=" + Date.now(), {cache: "no-store"});
+    D = await r.json(); tabs(); render();
+  } catch (e) { $("status").textContent = "could not load data.json: " + e; }
+}
+tabs(); load(); setInterval(load, 60000);
+</script>
+</body>
+</html>

@@ -141,3 +141,35 @@ def build(state: Path, root: Path):
     out.mkdir(exist_ok=True)
     (out / "index.html").write_text(html.replace("/*__DATA__*/null", json.dumps(data, default=str)),
                                     encoding="utf-8")
+    write_terminal_data(state, root, rows, trades, series, now)
+
+
+def write_terminal_data(state: Path, root: Path, rows, trades, series, now):
+    """docs/data.json feeds the monitoring terminal (docs/index.html, served by GitHub Pages)."""
+    runtime = json.loads((state / "runtime.json").read_text(encoding="utf-8")) \
+        if (state / "runtime.json").exists() else {}
+    meta = runtime.get("_meta", {})
+    positions = [{"bot": r["bot"], "symbol": s, **{k: p.get(k) for k in ("qty", "avg", "sl", "tp", "opened")}}
+                 for r in rows for s, p in r["positions"].items()]
+    decisions = []
+    ddir = root / "analyst" / "decisions"
+    if ddir.exists():
+        for f in sorted(ddir.glob("*.md"))[-12:][::-1]:
+            decisions.append({"run": f.stem, "text": f.read_text(encoding="utf-8")[:4000]})
+    tg = state / "telegram" / "leaderboard.json"
+    telegram = json.loads(tg.read_text(encoding="utf-8")) if tg.exists() else None
+    cons = sorted((state / "consensus").glob("*.csv")) if (state / "consensus").exists() else []
+    board = [{k: v for k, v in r.items() if k != "positions"} for r in rows]
+    for r in board:
+        if r.get("pf") == float("inf"):
+            r["pf"] = None
+    errors = {k: v["last_error"] for k, v in runtime.items() if isinstance(v, dict) and v.get("last_error")}
+    data = {
+        "updated": now, "last_engine_run": meta.get("last_engine_run"), "last_summary": meta.get("last_summary"),
+        "board": board, "positions": positions, "trades": trades[-500:], "series": series,
+        "errors": errors, "decisions": decisions, "telegram": telegram,
+        "consensus_days": len(cons), "consensus_latest": cons[-1].stem if cons else None,
+    }
+    docs = root / "docs"
+    docs.mkdir(exist_ok=True)
+    (docs / "data.json").write_text(json.dumps(data, default=str), encoding="utf-8")

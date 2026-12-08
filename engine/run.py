@@ -258,6 +258,14 @@ def main(argv=None):
         if lines:
             notify.send("\n".join(lines), "Daily summary", tags="bar_chart")
         meta["last_summary"] = ist.date().isoformat()
+    if ist.weekday() < 5 and (ist.hour, ist.minute) >= (15, 35):
+        try:  # broker analyst consensus snapshot, once a day (builds the history a revision bot needs)
+            from . import consensus
+            n = consensus.record()
+            if n:
+                print(f"consensus snapshot: {n} stocks")
+        except Exception as e:
+            print("consensus snapshot failed:", e)
     meta["last_engine_run"] = stamp
 
     for title, msg in messages:

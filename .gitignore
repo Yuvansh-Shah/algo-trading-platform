@@ -3,3 +3,7 @@ __pycache__/
 .venv/
 backtests/
 .claude/settings.local.json
+data/
+analyst/snapshot.md
+analyst/current_run.json
+analyst/runs/
