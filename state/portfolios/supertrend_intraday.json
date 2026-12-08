@@ -1,7 +1,7 @@
 {
   "strategy": "supertrend_intraday",
   "initial": 50000.0,
-  "cash": 33041.813277860056,
+  "cash": 18536.665328360054,
   "positions": {
     "NSE:ICICIBANK": {
       "qty": 9,
@@ -10,11 +10,19 @@
       "tp": 1689.195616383722,
       "trail_pct": null,
       "opened": "2026-12-08T04:15:34+00:00"
+    },
+    "NSE:AXISBANK": {
+      "qty": 10,
+      "avg": 1449.7899,
+      "sl": 1433.8717311065718,
+      "tp": 1477.1565377868562,
+      "trail_pct": null,
+      "opened": "2026-12-08T04:30:44+00:00"
     }
   },
   "realized": -885.987179999941,
-  "fees": 1097.70524214,
-  "trades": 141,
+  "fees": 1104.95419164,
+  "trades": 142,
   "wins": 25,
   "losses": 45,
   "memory": {}
