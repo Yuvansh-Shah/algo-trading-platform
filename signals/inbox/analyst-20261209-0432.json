@@ -1,0 +1,29 @@
+[
+  {
+    "strategy": "claude_analyst",
+    "symbol": "NSE:HCLTECH",
+    "action": "buy",
+    "pct": 22,
+    "trail_pct": 8,
+    "reason": "Brokers (Reuters/CNBC TV18 08 Dec) favor HCLTech on AI-spend IT demand; rating +0.60/+0.56, results not until 08 Jan",
+    "expires": "2026-12-09T09:55:00Z"
+  },
+  {
+    "strategy": "claude_analyst",
+    "symbol": "NSE:DRREDDY",
+    "action": "buy",
+    "pct": 22,
+    "trail_pct": 8,
+    "reason": "FDA approved two denosumab biosimilars, semaglutide supply resumed (07 Dec); rating +0.56/+0.51",
+    "expires": "2026-12-09T09:55:00Z"
+  },
+  {
+    "strategy": "claude_analyst",
+    "symbol": "NSE:CIPLA",
+    "action": "buy",
+    "pct": 22,
+    "trail_pct": 8,
+    "reason": "US launches seen lifting revenue 40 pct, analyst favors Cipla (TradingView 07 Dec); rating +0.60/+0.51",
+    "expires": "2026-12-09T09:55:00Z"
+  }
+]
