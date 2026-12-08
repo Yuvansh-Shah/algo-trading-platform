@@ -1041,3 +1041,4 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-08T04:10:25+00:00,ema_crossover,NSE:SBIN,SELL,14,1137.7724,7.96,82.28,0,close,target,
 2026-12-08T04:15:34+00:00,supertrend_intraday,NSE:ICICIBANK,BUY,9,1663.8327,7.49,-7.49,9,open,Supertrend flipped up,
 2026-12-08T04:30:44+00:00,supertrend_intraday,NSE:AXISBANK,BUY,10,1449.7899,7.25,-7.25,10,open,Supertrend flipped up,
+2026-12-08T04:45:34+00:00,ema_crossover,NSE:KOTAKBANK,BUY,31,523.9048,8.12,-8.12,31,open,"EMA9>21, RSI 57",
