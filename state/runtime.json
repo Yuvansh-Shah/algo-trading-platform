@@ -86,7 +86,7 @@
       "date": "2026-12-09",
       "start_equity": 49142.43
     },
-    "equity": 48909.27,
+    "equity": 48884.97,
     "ca_checked": "2026-12-09",
     "prev_raw_close": {
       "NSE:ICICIBANK": 1666.5,
@@ -176,7 +176,7 @@
       "date": "2026-12-09",
       "start_equity": 55970.66
     },
-    "equity": 55823.26,
+    "equity": 55799.41,
     "started": true,
     "last_bar": "2026-12-08",
     "last_run": "2026-12-08T09:40:31+00:00",
@@ -196,7 +196,7 @@
       "date": "2026-12-09",
       "start_equity": 57607.12
     },
-    "equity": 57514.96,
+    "equity": 57513.04,
     "started": true,
     "last_bar": "2026-12-09",
     "last_run": "2026-12-09T04:15:29+00:00",
@@ -277,7 +277,7 @@
       "date": "2026-12-09",
       "start_equity": 56912.32
     },
-    "equity": 56762.32,
+    "equity": 56690.52,
     "started": true,
     "last_bar": "2026-12-08",
     "last_run": "2026-12-08T09:35:25+00:00",
@@ -319,7 +319,7 @@
     "retired": true
   },
   "_meta": {
-    "last_engine_run": "2026-12-09T05:20:39+00:00",
+    "last_engine_run": "2026-12-09T05:25:25+00:00",
     "last_summary": "2026-12-08",
     "watch": {
       "date": "2026-12-09",
@@ -336,7 +336,7 @@
       "date": "2026-12-09",
       "start_equity": 58261.15
     },
-    "equity": 58157.09,
+    "equity": 58120.11,
     "started": true,
     "last_bar": "2026-12-08",
     "last_run": "2026-12-08T09:40:31+00:00",
