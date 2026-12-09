@@ -1059,3 +1059,7 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-09T05:15:29+00:00,ema_crossover,NSE:BHARTIARTL,SELL,7,2045.9907,7.16,-95.51,0,close,stop-loss,
 2026-12-09T05:20:39+00:00,ema_crossover,NSE:SBIN,SELL,14,1129.674,7.91,-91.25,0,close,stop-loss,
 2026-12-09T07:50:30+00:00,ema_crossover,NSE:ICICIBANK,SELL,9,1665.2669,7.49,-86.4,0,close,stop-loss,
+2026-12-09T09:40:39+00:00,house_core,NSE:NIFTYBEES,BUY,49,296.1692,15.96,-15.96,49,open,risk-on; sleeve BANKBEES,
+2026-12-09T09:40:39+00:00,house_core,NSE:BANKBEES,BUY,51,666.7333,37.4,-37.4,51,open,risk-on; sleeve BANKBEES,
+2026-12-09T09:40:39+00:00,house_core_sma100,NSE:NIFTYBEES,BUY,49,296.1692,15.96,-15.96,49,open,risk-on; sleeve BANKBEES,
+2026-12-09T09:40:39+00:00,house_core_sma100,NSE:BANKBEES,BUY,51,666.7333,37.4,-37.4,51,open,risk-on; sleeve BANKBEES,

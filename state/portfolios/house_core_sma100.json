@@ -1,12 +1,32 @@
 {
   "strategy": "house_core_sma100",
   "initial": 50000.0,
-  "cash": 50000.0,
-  "positions": {},
+  "cash": 1430.9415416822012,
+  "positions": {
+    "NSE:NIFTYBEES": {
+      "qty": 49,
+      "avg": 296.169222,
+      "sl": null,
+      "tp": null,
+      "trail_pct": null,
+      "opened": "2026-12-09T09:40:39+00:00"
+    },
+    "NSE:BANKBEES": {
+      "qty": 51,
+      "avg": 666.73332,
+      "sl": null,
+      "tp": null,
+      "trail_pct": null,
+      "opened": "2026-12-09T09:40:39+00:00"
+    }
+  },
   "realized": 0.0,
-  "fees": 0.0,
-  "trades": 0,
+  "fees": 53.36726031780001,
+  "trades": 2,
   "wins": 0,
   "losses": 0,
-  "memory": {}
+  "memory": {
+    "sleeve": "NSE:BANKBEES",
+    "month": "2026-12"
+  }
 }
