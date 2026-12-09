@@ -225,15 +225,18 @@ def score_equity(c: dict, posted: datetime, text: str = "") -> dict:
     t1_ = c["targets"][0] if c["targets"] else None
     if (buy and (fill > hi * 1.02 or (t1_ and fill >= t1_))) or (not buy and (fill < lo * 0.98 or (t1_ and fill <= t1_))):
         return {**base, "status": "late_skip", "fill_would_be": round(fill, 2)}
-    end = fill_t.replace(hour=15, minute=15) if h == "intraday" else sessions_after(df, fill_t, HOLD.get(h, 10))
     sl, t1 = c.get("sl"), (c["targets"][0] if c["targets"] else None)
+    if sl is not None and ((buy and fill <= sl) or (not buy and fill >= sl)):
+        # price already through the stop when the order would fill: a follower would not take it
+        return {**base, "status": "sl_skip", "fill_would_be": round(fill, 2)}
+    end = fill_t.replace(hour=15, minute=15) if h == "intraday" else sessions_after(df, fill_t, HOLD.get(h, 10))
     exit_px, why, exit_t = None, "time", None
     path = df[(df.index > fill_t) & (df.index <= end)]
     for t, b in path.iterrows():
         hit_sl = sl is not None and ((b.low <= sl) if buy else (b.high >= sl))
         hit_t = t1 is not None and ((b.high >= t1) if buy else (b.low <= t1))
-        if hit_sl:
-            exit_px, why, exit_t = sl, "sl", t
+        if hit_sl:  # a gap through the stop exits at the open, not at the stop
+            exit_px, why, exit_t = (min(sl, b.open) if buy else max(sl, b.open)), "sl", t
             break
         if hit_t:
             exit_px, why, exit_t = t1, "target", t

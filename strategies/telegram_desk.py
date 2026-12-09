@@ -68,7 +68,11 @@ class TelegramBot(Strategy):
             if not px or px != px:
                 keep.append(o)
                 continue
+            if o.get("sl") and px <= o["sl"]:  # already through the stop: the call is dead, drop it
+                continue
             ok = (px >= o["hi"] and px <= o["hi"] * 1.02) if o["mode"] == "above" else (px <= o["hi"] * 1.005)
+            if o.get("tp") and px >= o["tp"]:  # target already reached before we could enter
+                continue
             if self.vetted:
                 risk = (px - o["sl"]) / px if o.get("sl") else None
                 ok = ok and risk is not None and 0 < risk <= 0.06 and px <= o["hi"] * 1.01 and nifty_bullish(ctx)
