@@ -2,7 +2,11 @@
 export PATH="$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
 export OPENBLAS_NUM_THREADS=1
 export ENGINE_PRIVATE=1
+[ -n "${BASH_VERSION:-}" ] || { echo "common.sh must run under bash" >&2; exit 1; }
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+# Hard guard: only ever operate inside the algo-trading-platform checkout
+case "$REPO" in */algo-trading-platform) ;; *) echo "refusing: unexpected repo path $REPO" >&2; exit 1;; esac
+[ -f "$REPO/engine/run.py" ] || { echo "refusing: $REPO is not the repo" >&2; exit 1; }
 cd "$REPO"
 PY="$REPO/.venv/bin/python"
 export PATH="$REPO/.venv/bin:$PATH"  # so `python` in the analyst prompt is the venv
@@ -18,7 +22,8 @@ update_code() {
   if [ -f "$stamp" ] && [ -z "$(find "$stamp" -mmin +"$max_age_min" 2>/dev/null)" ]; then return 0; fi
   local tmp; tmp=$(mktemp -d)
   if curl -fsSL --max-time 120 https://codeload.github.com/Yuvansh-Shah/algo-trading-platform/tar.gz/refs/heads/main | tar -xz -C "$tmp"; then
-    rsync -a --delete \
+    [ -f "$tmp/algo-trading-platform-main/engine/run.py" ] || { echo "bad download"; rm -rf "$tmp"; return 1; }
+    rsync -a \
       --exclude /private/ --exclude /data/ --exclude /.venv/ --exclude /config.private.yaml \
       --exclude /analyst/runs/ --exclude /analyst/decisions/ --exclude /analyst/snapshot.md \
       --exclude /analyst/current_run.json --exclude /.tv_cache/ \
