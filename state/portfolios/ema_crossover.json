@@ -1,22 +1,12 @@
 {
   "strategy": "ema_crossover",
   "initial": 50000.0,
-  "cash": 33866.66863401506,
-  "positions": {
-    "NSE:ICICIBANK": {
-      "qty": 9,
-      "avg": 1674.03474,
-      "sl": 1666.0348902921119,
-      "tp": 1689.0302194157764,
-      "trail_pct": null,
-      "opened": "2026-12-09T04:15:31+00:00",
-      "ca_applied": []
-    }
-  },
-  "realized": 378.3255300000732,
-  "fees": 1445.3442359850017,
-  "trades": 185,
+  "cash": 48846.57685305506,
+  "positions": {},
+  "realized": 299.4147900000718,
+  "fees": 1452.8379369450017,
+  "trades": 186,
   "wins": 37,
-  "losses": 55,
+  "losses": 56,
   "memory": {}
 }
