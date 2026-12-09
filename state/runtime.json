@@ -114,8 +114,8 @@
     "style": "claude",
     "description": "Executes signals Claude writes using the TradingView MCP (claude/mcp_strategies)",
     "started": true,
-    "last_bar": "1996454",
-    "last_run": "2026-12-09T09:30:41+00:00",
+    "last_bar": "1996455",
+    "last_run": "2026-12-09T09:45:38+00:00",
     "day": {
       "date": "2026-12-09",
       "start_equity": 50000.0
@@ -176,7 +176,7 @@
       "date": "2026-12-09",
       "start_equity": 55970.66
     },
-    "equity": 55947.96,
+    "equity": 55904.61,
     "started": true,
     "last_bar": "2026-12-09",
     "last_run": "2026-12-09T09:40:32+00:00",
@@ -196,7 +196,7 @@
       "date": "2026-12-09",
       "start_equity": 57607.12
     },
-    "equity": 57572.56,
+    "equity": 57514.96,
     "started": true,
     "last_bar": "2026-12-09",
     "last_run": "2026-12-09T04:15:29+00:00",
@@ -277,7 +277,7 @@
       "date": "2026-12-09",
       "start_equity": 56912.32
     },
-    "equity": 56873.22,
+    "equity": 56857.12,
     "started": true,
     "last_bar": "2026-12-09",
     "last_run": "2026-12-09T09:35:25+00:00",
@@ -319,7 +319,7 @@
     "retired": true
   },
   "_meta": {
-    "last_engine_run": "2026-12-09T09:40:32+00:00",
+    "last_engine_run": "2026-12-09T09:45:38+00:00",
     "last_summary": "2026-12-08",
     "watch": {
       "date": "2026-12-09",
@@ -336,7 +336,7 @@
       "date": "2026-12-09",
       "start_equity": 58261.15
     },
-    "equity": 58311.89,
+    "equity": 58246.53,
     "started": true,
     "last_bar": "2026-12-09",
     "last_run": "2026-12-09T09:40:32+00:00",
@@ -385,10 +385,15 @@
       "date": "2026-12-09",
       "start_equity": 50000.0
     },
-    "equity": 49936.93,
+    "equity": 49883.47,
     "started": true,
     "last_bar": "2026-12-09",
-    "last_run": "2026-12-09T09:40:32+00:00"
+    "last_run": "2026-12-09T09:40:32+00:00",
+    "ca_checked": "2026-12-09",
+    "prev_raw_close": {
+      "NSE:NIFTYBEES": 296.29,
+      "NSE:BANKBEES": 666.01
+    }
   },
   "house_core_sma100": {
     "market": "NSE",
@@ -399,9 +404,14 @@
       "date": "2026-12-09",
       "start_equity": 50000.0
     },
-    "equity": 49936.93,
+    "equity": 49883.47,
     "started": true,
     "last_bar": "2026-12-09",
-    "last_run": "2026-12-09T09:40:32+00:00"
+    "last_run": "2026-12-09T09:40:32+00:00",
+    "ca_checked": "2026-12-09",
+    "prev_raw_close": {
+      "NSE:NIFTYBEES": 296.29,
+      "NSE:BANKBEES": 666.01
+    }
   }
 }

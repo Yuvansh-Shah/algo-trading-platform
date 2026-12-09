@@ -9,7 +9,8 @@
       "sl": null,
       "tp": null,
       "trail_pct": null,
-      "opened": "2026-12-09T09:40:39+00:00"
+      "opened": "2026-12-09T09:40:39+00:00",
+      "ca_applied": []
     },
     "NSE:BANKBEES": {
       "qty": 51,
@@ -17,7 +18,8 @@
       "sl": null,
       "tp": null,
       "trail_pct": null,
-      "opened": "2026-12-09T09:40:39+00:00"
+      "opened": "2026-12-09T09:40:39+00:00",
+      "ca_applied": []
     }
   },
   "realized": 0.0,
