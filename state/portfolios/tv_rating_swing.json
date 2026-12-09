@@ -9,7 +9,8 @@
       "sl": 1561.191,
       "tp": null,
       "trail_pct": 7,
-      "opened": "2026-10-15T09:35:26+00:00"
+      "opened": "2026-10-15T09:35:26+00:00",
+      "ca_applied": []
     },
     "NSE:DRREDDY": {
       "qty": 13,
@@ -17,7 +18,8 @@
       "sl": 1347.849,
       "tp": null,
       "trail_pct": 7,
-      "opened": "2026-10-19T09:35:24+00:00"
+      "opened": "2026-10-19T09:35:24+00:00",
+      "ca_applied": []
     },
     "NSE:EICHERMOT": {
       "qty": 2,
@@ -25,7 +27,8 @@
       "sl": 7767.36,
       "tp": null,
       "trail_pct": 7,
-      "opened": "2026-11-19T09:35:35+00:00"
+      "opened": "2026-11-19T09:35:35+00:00",
+      "ca_applied": []
     }
   },
   "realized": 631.4658,

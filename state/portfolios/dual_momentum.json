@@ -9,7 +9,8 @@
       "sl": null,
       "tp": null,
       "trail_pct": null,
-      "opened": "2026-11-02T09:40:34+00:00"
+      "opened": "2026-11-02T09:40:34+00:00",
+      "ca_applied": []
     }
   },
   "realized": 0.0,
