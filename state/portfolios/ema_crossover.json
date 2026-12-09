@@ -1,7 +1,7 @@
 {
   "strategy": "ema_crossover",
   "initial": 50000.0,
-  "cash": 18161.852620415055,
+  "cash": 3744.3659996750575,
   "positions": {
     "NSE:ICICIBANK": {
       "qty": 9,
@@ -20,11 +20,19 @@
       "trail_pct": null,
       "opened": "2026-12-09T04:15:32+00:00",
       "ca_applied": []
+    },
+    "NSE:BHARTIARTL": {
+      "qty": 7,
+      "avg": 2058.6116399999996,
+      "sl": 2047.7446741186113,
+      "tp": 2081.2106517627776,
+      "trail_pct": null,
+      "opened": "2026-12-09T04:30:40+00:00"
     }
   },
   "realized": 550.0148100000664,
-  "fees": 1423.0704095850017,
-  "trades": 182,
+  "fees": 1430.2755503250016,
+  "trades": 183,
   "wins": 37,
   "losses": 53,
   "memory": {}
