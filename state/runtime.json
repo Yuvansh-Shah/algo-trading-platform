@@ -86,7 +86,7 @@
       "date": "2026-12-10",
       "start_equity": 48846.58
     },
-    "equity": 48688.83,
+    "equity": 48678.23,
     "ca_checked": "2026-12-10",
     "prev_raw_close": {
       "NSE:HDFCBANK": 866.5,
@@ -176,7 +176,7 @@
       "date": "2026-12-10",
       "start_equity": 55770.46
     },
-    "equity": 55377.91,
+    "equity": 55354.46,
     "started": true,
     "last_bar": "2026-12-09",
     "last_run": "2026-12-09T09:40:32+00:00",
@@ -196,7 +196,7 @@
       "date": "2026-12-10",
       "start_equity": 57557.2
     },
-    "equity": 57395.92,
+    "equity": 57386.32,
     "started": true,
     "last_bar": "2026-12-10",
     "last_run": "2026-12-10T04:15:32+00:00",
@@ -277,7 +277,7 @@
       "date": "2026-12-10",
       "start_equity": 56807.42
     },
-    "equity": 56670.32,
+    "equity": 56650.52,
     "started": true,
     "last_bar": "2026-12-09",
     "last_run": "2026-12-09T09:35:25+00:00",
@@ -319,7 +319,7 @@
     "retired": true
   },
   "_meta": {
-    "last_engine_run": "2026-12-10T06:35:24+00:00",
+    "last_engine_run": "2026-12-10T06:40:31+00:00",
     "last_summary": "2026-12-09",
     "watch": {
       "date": "2026-12-10",
@@ -336,7 +336,7 @@
       "date": "2026-12-10",
       "start_equity": 58202.67
     },
-    "equity": 58281.79,
+    "equity": 58260.29,
     "started": true,
     "last_bar": "2026-12-09",
     "last_run": "2026-12-09T09:40:32+00:00",
@@ -385,7 +385,7 @@
       "date": "2026-12-10",
       "start_equity": 49868.24
     },
-    "equity": 49874.0,
+    "equity": 49858.8,
     "started": true,
     "last_bar": "2026-12-09",
     "last_run": "2026-12-09T09:40:32+00:00",
@@ -408,7 +408,7 @@
       "date": "2026-12-10",
       "start_equity": 49868.24
     },
-    "equity": 49874.0,
+    "equity": 49858.8,
     "started": true,
     "last_bar": "2026-12-09",
     "last_run": "2026-12-09T09:40:32+00:00",
