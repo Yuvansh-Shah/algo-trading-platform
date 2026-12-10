@@ -319,12 +319,10 @@
     "retired": true
   },
   "_meta": {
-    "last_engine_run": "2026-12-09T10:25:30+00:00",
+    "last_engine_run": "2026-12-10T03:30:34+00:00",
     "last_summary": "2026-12-09",
     "watch": {
-      "date": "2026-12-09",
-      "feed": "ok",
-      "analyst": "missing"
+      "date": "2026-12-10"
     }
   },
   "dual_momentum": {
