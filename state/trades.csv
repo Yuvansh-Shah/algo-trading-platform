@@ -1068,3 +1068,4 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-10T04:30:38+00:00,ema_crossover,NSE:HDFCBANK,SELL,18,864.627,7.78,-56.32,0,close,opposite EMA cross,
 2026-12-10T05:15:29+00:00,ema_crossover,NSE:SBIN,SELL,14,1134.3731,7.94,-122.12,0,close,stop-loss,
 2026-12-10T05:30:46+00:00,ema_crossover,NSE:ITC,BUY,53,302.2604,8.01,-8.01,53,open,"EMA9>21, RSI 53",
+2026-12-10T07:45:30+00:00,ema_crossover,NSE:ITC,SELL,53,301.3397,7.99,-56.78,0,close,opposite EMA cross,
