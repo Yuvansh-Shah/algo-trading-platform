@@ -1,22 +1,12 @@
 {
   "strategy": "ema_crossover",
   "initial": 50000.0,
-  "cash": 32779.05813960506,
-  "positions": {
-    "NSE:SBIN": {
-      "qty": 14,
-      "avg": 1142.52846,
-      "sl": 1135.0331381919889,
-      "tp": 1153.5337236160226,
-      "trail_pct": null,
-      "opened": "2026-12-10T04:15:35+00:00",
-      "ca_applied": []
-    }
-  },
-  "realized": 250.87977000007265,
-  "fees": 1476.4231903950017,
-  "trades": 189,
+  "cash": 48652.340648045065,
+  "positions": {},
+  "realized": 136.70445000007055,
+  "fees": 1484.3638019550017,
+  "trades": 190,
   "wins": 37,
-  "losses": 57,
+  "losses": 58,
   "memory": {}
 }
