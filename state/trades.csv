@@ -1063,3 +1063,5 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-09T09:40:39+00:00,house_core,NSE:BANKBEES,BUY,51,666.7333,37.4,-37.4,51,open,risk-on; sleeve BANKBEES,
 2026-12-09T09:40:39+00:00,house_core_sma100,NSE:NIFTYBEES,BUY,49,296.1692,15.96,-15.96,49,open,risk-on; sleeve BANKBEES,
 2026-12-09T09:40:39+00:00,house_core_sma100,NSE:BANKBEES,BUY,51,666.7333,37.4,-37.4,51,open,risk-on; sleeve BANKBEES,
+2026-12-10T04:15:33+00:00,ema_crossover,NSE:HDFCBANK,BUY,18,867.3234,7.81,-7.81,18,open,"EMA9>21, RSI 53",
+2026-12-10T04:15:35+00:00,ema_crossover,NSE:SBIN,BUY,14,1142.5285,8.0,-8.0,14,open,"EMA9>21, RSI 66",
