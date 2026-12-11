@@ -86,11 +86,11 @@
       "date": "2026-12-11",
       "start_equity": 48587.55
     },
-    "equity": 48565.47,
-    "ca_checked": "2026-12-10",
+    "equity": 48542.17,
+    "ca_checked": "2026-12-11",
     "prev_raw_close": {
-      "NSE:HDFCBANK": 866.5,
-      "NSE:SBIN": 1132.5
+      "NSE:AXISBANK": 1424.0,
+      "NSE:ITC": 301.1
     }
   },
   "ema_trend_swing": {
@@ -176,7 +176,7 @@
       "date": "2026-12-11",
       "start_equity": 54771.61
     },
-    "equity": 54852.01,
+    "equity": 54977.01,
     "started": true,
     "last_bar": "2026-12-10",
     "last_run": "2026-12-10T09:40:33+00:00",
@@ -196,7 +196,7 @@
       "date": "2026-12-11",
       "start_equity": 57177.04
     },
-    "equity": 57011.92,
+    "equity": 57036.88,
     "started": true,
     "last_bar": "2026-12-11",
     "last_run": "2026-12-11T04:15:38+00:00",
@@ -277,7 +277,7 @@
       "date": "2026-12-11",
       "start_equity": 56346.12
     },
-    "equity": 56565.92,
+    "equity": 56544.72,
     "started": true,
     "last_bar": "2026-12-10",
     "last_run": "2026-12-10T09:35:28+00:00",
@@ -319,7 +319,7 @@
     "retired": true
   },
   "_meta": {
-    "last_engine_run": "2026-12-11T04:15:38+00:00",
+    "last_engine_run": "2026-12-11T04:20:28+00:00",
     "last_summary": "2026-12-10",
     "watch": {
       "date": "2026-12-11",
@@ -336,7 +336,7 @@
       "date": "2026-12-11",
       "start_equity": 58012.61
     },
-    "equity": 57780.41,
+    "equity": 57724.51,
     "started": true,
     "last_bar": "2026-12-10",
     "last_run": "2026-12-10T09:40:33+00:00",
@@ -385,7 +385,7 @@
       "date": "2026-12-11",
       "start_equity": 49658.51
     },
-    "equity": 49478.67,
+    "equity": 49451.89,
     "started": true,
     "last_bar": "2026-12-10",
     "last_run": "2026-12-10T09:40:33+00:00",
@@ -408,7 +408,7 @@
       "date": "2026-12-11",
       "start_equity": 49658.51
     },
-    "equity": 49478.67,
+    "equity": 49451.89,
     "started": true,
     "last_bar": "2026-12-10",
     "last_run": "2026-12-10T09:40:33+00:00",
