@@ -86,7 +86,7 @@
       "date": "2026-12-11",
       "start_equity": 48587.55
     },
-    "equity": 48487.39,
+    "equity": 48463.19,
     "ca_checked": "2026-12-11",
     "prev_raw_close": {
       "NSE:AXISBANK": 1424.0,
@@ -176,7 +176,7 @@
       "date": "2026-12-11",
       "start_equity": 54771.61
     },
-    "equity": 55224.36,
+    "equity": 55200.96,
     "started": true,
     "last_bar": "2026-12-10",
     "last_run": "2026-12-10T09:40:33+00:00",
@@ -196,7 +196,7 @@
       "date": "2026-12-11",
       "start_equity": 57177.04
     },
-    "equity": 56975.44,
+    "equity": 56965.84,
     "started": true,
     "last_bar": "2026-12-11",
     "last_run": "2026-12-11T04:15:38+00:00",
@@ -277,7 +277,7 @@
       "date": "2026-12-11",
       "start_equity": 56346.12
     },
-    "equity": 56526.72,
+    "equity": 56475.82,
     "started": true,
     "last_bar": "2026-12-10",
     "last_run": "2026-12-10T09:35:28+00:00",
@@ -319,7 +319,7 @@
     "retired": true
   },
   "_meta": {
-    "last_engine_run": "2026-12-11T06:05:39+00:00",
+    "last_engine_run": "2026-12-11T06:10:27+00:00",
     "last_summary": "2026-12-10",
     "watch": {
       "date": "2026-12-11",
@@ -336,7 +336,7 @@
       "date": "2026-12-11",
       "start_equity": 58012.61
     },
-    "equity": 57679.79,
+    "equity": 57622.17,
     "started": true,
     "last_bar": "2026-12-10",
     "last_run": "2026-12-10T09:40:33+00:00",
@@ -385,7 +385,7 @@
       "date": "2026-12-11",
       "start_equity": 49658.51
     },
-    "equity": 49409.69,
+    "equity": 49368.17,
     "started": true,
     "last_bar": "2026-12-10",
     "last_run": "2026-12-10T09:40:33+00:00",
@@ -408,7 +408,7 @@
       "date": "2026-12-11",
       "start_equity": 49658.51
     },
-    "equity": 49409.69,
+    "equity": 49373.07,
     "started": true,
     "last_bar": "2026-12-10",
     "last_run": "2026-12-10T09:40:33+00:00",
