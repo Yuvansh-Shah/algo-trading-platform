@@ -1071,3 +1071,4 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-10T07:45:30+00:00,ema_crossover,NSE:ITC,SELL,53,301.3397,7.99,-56.78,0,close,opposite EMA cross,
 2026-12-11T04:15:43+00:00,ema_crossover,NSE:AXISBANK,BUY,11,1429.6859,7.86,-7.86,11,open,"EMA9>21, RSI 62",
 2026-12-11T04:15:46+00:00,ema_crossover,NSE:ITC,BUY,52,304.0608,7.91,-7.91,52,open,"EMA9>21, RSI 68",
+2026-12-11T05:20:30+00:00,ema_crossover,NSE:ITC,SELL,52,301.7396,7.85,-128.55,0,close,stop-loss,
