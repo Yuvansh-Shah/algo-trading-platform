@@ -80,11 +80,11 @@
     "style": "intraday",
     "description": "EMA 9/21 cross + RSI + VWAP, with the NIFTY trend, entries before 11:00; 1.5/3 ATR",
     "started": true,
-    "last_bar": "1996550",
-    "last_run": "2026-12-10T09:30:39+00:00",
+    "last_bar": "1996623",
+    "last_run": "2026-12-11T03:55:28+00:00",
     "day": {
-      "date": "2026-12-10",
-      "start_equity": 48846.58
+      "date": "2026-12-11",
+      "start_equity": 48587.55
     },
     "equity": 48587.55,
     "ca_checked": "2026-12-10",
@@ -114,10 +114,10 @@
     "style": "claude",
     "description": "Executes signals Claude writes using the TradingView MCP (claude/mcp_strategies)",
     "started": true,
-    "last_bar": "1996551",
-    "last_run": "2026-12-10T09:45:31+00:00",
+    "last_bar": "1996623",
+    "last_run": "2026-12-11T03:55:28+00:00",
     "day": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "start_equity": 50000.0
     },
     "equity": 50000.0
@@ -173,18 +173,18 @@
     "style": "positional",
     "description": "Hold top-3 NIFTY 50 by 3M return (above SMA50, TV rating > 0); rotate out below top 10",
     "day": {
-      "date": "2026-12-10",
-      "start_equity": 55770.46
+      "date": "2026-12-11",
+      "start_equity": 54771.61
     },
-    "equity": 55248.11,
+    "equity": 54771.61,
     "started": true,
     "last_bar": "2026-12-10",
     "last_run": "2026-12-10T09:40:33+00:00",
-    "ca_checked": "2026-12-10",
+    "ca_checked": "2026-12-11",
     "prev_raw_close": {
-      "NSE:KOTAKBANK": 518.7,
-      "NSE:HDFCBANK": 866.5,
-      "NSE:BSE": 4114.5
+      "NSE:KOTAKBANK": 510.0,
+      "NSE:HDFCBANK": 854.0,
+      "NSE:BSE": 4039.0
     }
   },
   "nifty_buy_hold": {
@@ -193,19 +193,19 @@
     "style": "benchmark",
     "description": "Benchmark - 100% NIFTY 50 ETF (NIFTYBEES), buy once and hold",
     "day": {
-      "date": "2026-12-10",
-      "start_equity": 57557.2
+      "date": "2026-12-11",
+      "start_equity": 57177.04
     },
     "equity": 57177.04,
     "started": true,
     "last_bar": "2026-12-10",
     "last_run": "2026-12-10T04:15:32+00:00",
-    "ca_checked": "2026-12-10",
+    "ca_checked": "2026-12-11",
     "prev_raw_close": {
-      "NSE:NIFTYBEES": 296.03
+      "NSE:NIFTYBEES": 294.05
     },
     "halt_alerted": {
-      "NSE:NIFTYBEES": "2026-12-10"
+      "NSE:NIFTYBEES": "2026-12-11"
     }
   },
   "orb_breakout": {
@@ -274,18 +274,18 @@
     "style": "swing",
     "description": "NIFTY 50 names rated STRONG BUY (1D) + BUY (1W) by TradingView; 7% trailing stop",
     "day": {
-      "date": "2026-12-10",
-      "start_equity": 56807.42
+      "date": "2026-12-11",
+      "start_equity": 56346.12
     },
-    "equity": 56532.72,
+    "equity": 56346.12,
     "started": true,
     "last_bar": "2026-12-10",
     "last_run": "2026-12-10T09:35:28+00:00",
-    "ca_checked": "2026-12-10",
+    "ca_checked": "2026-12-11",
     "prev_raw_close": {
-      "NSE:ICICIBANK": 1665.3,
-      "NSE:DRREDDY": 1444.0,
-      "NSE:EICHERMOT": 8229.0
+      "NSE:ICICIBANK": 1660.0,
+      "NSE:DRREDDY": 1417.0,
+      "NSE:EICHERMOT": 8252.0
     }
   },
   "vwap_pullback": {
@@ -319,11 +319,12 @@
     "retired": true
   },
   "_meta": {
-    "last_engine_run": "2026-12-11T03:50:42+00:00",
+    "last_engine_run": "2026-12-11T03:55:28+00:00",
     "last_summary": "2026-12-10",
     "watch": {
       "date": "2026-12-11",
-      "feed": "ok"
+      "feed": "ok",
+      "analyst": "missing"
     }
   },
   "dual_momentum": {
@@ -332,19 +333,19 @@
     "style": "positional",
     "description": "Monthly: hold the strongest of NIFTY / Bank NIFTY / Next 50 / Gold ETFs by 6M return, else cash",
     "day": {
-      "date": "2026-12-10",
-      "start_equity": 58202.67
+      "date": "2026-12-11",
+      "start_equity": 58012.61
     },
-    "equity": 58021.21,
+    "equity": 58012.61,
     "started": true,
     "last_bar": "2026-12-10",
     "last_run": "2026-12-10T09:40:33+00:00",
-    "ca_checked": "2026-12-10",
+    "ca_checked": "2026-12-11",
     "prev_raw_close": {
-      "NSE:BANKBEES": 665.33
+      "NSE:BANKBEES": 663.12
     },
     "halt_alerted": {
-      "NSE:BANKBEES": "2026-12-10"
+      "NSE:BANKBEES": "2026-12-11"
     }
   },
   "tg_systematixgroup": {
@@ -381,21 +382,21 @@
     "style": "positional",
     "description": "30% NIFTY ETF + 70% monthly dual-momentum ETF pick (cash in LIQUIDBEES if none is up)",
     "day": {
-      "date": "2026-12-10",
-      "start_equity": 49868.24
+      "date": "2026-12-11",
+      "start_equity": 49658.51
     },
-    "equity": 49663.61,
+    "equity": 49658.51,
     "started": true,
     "last_bar": "2026-12-10",
     "last_run": "2026-12-10T09:40:33+00:00",
-    "ca_checked": "2026-12-10",
+    "ca_checked": "2026-12-11",
     "prev_raw_close": {
-      "NSE:NIFTYBEES": 296.03,
-      "NSE:BANKBEES": 665.33
+      "NSE:NIFTYBEES": 294.05,
+      "NSE:BANKBEES": 663.12
     },
     "halt_alerted": {
-      "NSE:NIFTYBEES": "2026-12-10",
-      "NSE:BANKBEES": "2026-12-10"
+      "NSE:NIFTYBEES": "2026-12-11",
+      "NSE:BANKBEES": "2026-12-11"
     }
   },
   "house_core_sma100": {
@@ -404,21 +405,21 @@
     "style": "positional",
     "description": "house_core, but 100% LIQUIDBEES while NIFTY closes below its 100-day average (real-money candidate)",
     "day": {
-      "date": "2026-12-10",
-      "start_equity": 49868.24
+      "date": "2026-12-11",
+      "start_equity": 49658.51
     },
-    "equity": 49663.61,
+    "equity": 49658.51,
     "started": true,
     "last_bar": "2026-12-10",
     "last_run": "2026-12-10T09:40:33+00:00",
-    "ca_checked": "2026-12-10",
+    "ca_checked": "2026-12-11",
     "prev_raw_close": {
-      "NSE:NIFTYBEES": 296.03,
-      "NSE:BANKBEES": 665.33
+      "NSE:NIFTYBEES": 294.05,
+      "NSE:BANKBEES": 663.12
     },
     "halt_alerted": {
-      "NSE:NIFTYBEES": "2026-12-10",
-      "NSE:BANKBEES": "2026-12-10"
+      "NSE:NIFTYBEES": "2026-12-11",
+      "NSE:BANKBEES": "2026-12-11"
     }
   }
 }
