@@ -1,17 +1,17 @@
 # Bot leaderboard
 
-_Updated 15 Dec 2026 14:00 IST · paper trading · every bot started with ₹50,000 (crypto in USDT)_
+_Updated 15 Dec 2026 14:05 IST · paper trading · every bot started with ₹50,000 (crypto in USDT)_
 
 | # | Bot | Style | Return | P&L | Today | vs NIFTY | Trades | Win % | Profit factor | Max DD | Open | Health |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| 1 | **dual_momentum** | positional 1D | +16.39% | +8,196 | +36 | +1.27% | 0 | – | – | -3.6% | 1 | ok |
+| 1 | **dual_momentum** | positional 1D | +16.36% | +8,178 | +18 | +1.24% | 0 | – | – | -3.6% | 1 | ok |
 | 2 | **nifty_buy_hold** | benchmark 1D | +15.12% | +7,559 | +223 | +0.00% | 0 | – | – | -3.0% | 1 | ok |
-| 3 | **tv_rating_swing** | swing 1D | +13.26% | +6,632 | +177 | -1.85% | 2 | 50 | 1.86 | -3.1% | 3 | ok |
-| 4 | **momentum_rotation** | positional 1D | +12.03% | +6,016 | -575 | -3.09% | 4 | 75 | 31.83 | -4.4% | 3 | ok |
+| 3 | **tv_rating_swing** | swing 1D | +13.27% | +6,633 | +177 | -1.85% | 2 | 50 | 1.86 | -3.1% | 3 | ok |
+| 4 | **momentum_rotation** | positional 1D | +12.00% | +5,998 | -593 | -3.12% | 4 | 75 | 31.83 | -4.4% | 3 | ok |
 | 5 | **external_signals** | claude 15m | +0.00% | +0 | +0 | -15.12% | 0 | – | – | 0.0% | 0 | ok |
-| 6 | **house_core** | positional 1D | -0.24% | -120 | +94 | -15.36% | 0 | – | – | -1.3% | 2 | ok |
-| 7 | **house_core_sma100** | positional 1D | -0.24% | -120 | +94 | -15.36% | 0 | – | – | -1.3% | 2 | ok |
-| 8 | **ema_crossover** | intraday 15m | -2.63% | -1,316 | +76 | -17.75% | 101 | 40 | 0.90 | -5.0% | 1 | ok |
+| 6 | **house_core_sma100** | positional 1D | -0.28% | -141 | +73 | -15.40% | 0 | – | – | -1.3% | 2 | ok |
+| 7 | **house_core** | positional 1D | -0.29% | -146 | +68 | -15.41% | 0 | – | – | -1.3% | 2 | ok |
+| 8 | **ema_crossover** | intraday 15m | -2.62% | -1,311 | +81 | -17.74% | 101 | 40 | 0.90 | -5.0% | 1 | ok |
 | 9 | **hourly_macd_swing** | swing 1h | +2.23% | +1,115 | +0 | -12.89% | 5 | 60 | 4.63 | -0.9% | 0 | retired |
 | 10 | **gap_and_go** | intraday 15m | +1.40% | +701 | +0 | -13.72% | 10 | 80 | 2.36 | -1.2% | 0 | retired |
 | 11 | **vwap_pullback** | intraday 15m | +0.98% | +491 | +0 | -14.14% | 41 | 51 | 1.48 | -1.7% | 0 | retired |
@@ -37,8 +37,8 @@ _Updated 15 Dec 2026 14:00 IST · paper trading · every bot started with ₹50,
 | tv_rating_swing | NIFTY 50 names rated STRONG BUY (1D) + BUY (1W) by TradingView; 7% trailing stop |
 | momentum_rotation | Hold top-3 NIFTY 50 by 3M return (above SMA50, TV rating > 0); rotate out below top 10 |
 | external_signals | Executes signals Claude writes using the TradingView MCP (claude/mcp_strategies) |
-| house_core | 30% NIFTY ETF + 70% monthly dual-momentum ETF pick (cash in LIQUIDBEES if none is up) |
 | house_core_sma100 | house_core, but 100% LIQUIDBEES while NIFTY closes below its 100-day average (real-money candidate) |
+| house_core | 30% NIFTY ETF + 70% monthly dual-momentum ETF pick (cash in LIQUIDBEES if none is up) |
 | ema_crossover | EMA 9/21 cross + RSI + VWAP, with the NIFTY trend, entries before 11:00; 1.5/3 ATR |
 | hourly_macd_swing | 1h MACD crosses above signal while above EMA200; exit on cross down; 2/4 ATR |
 | gap_and_go | Gap >0.8% + first 15m candle confirms + break of its high/low, 2R |
@@ -70,10 +70,10 @@ _Updated 15 Dec 2026 14:00 IST · paper trading · every bot started with ₹50,
 | momentum_rotation | NSE:KOTAKBANK | 37 | 439.54 | 386.72 | – | 13 Oct 15:10 |
 | momentum_rotation | NSE:HDFCBANK | 21 | 849.22 | 747.16 | – | 20 Nov 15:10 |
 | momentum_rotation | NSE:BSE | 4 | 3,967.39 | 3,490.61 | – | 02 Dec 15:10 |
-| house_core | NSE:NIFTYBEES | 49 | 296.17 | – | – | 09 Dec 15:10 |
-| house_core | NSE:BANKBEES | 51 | 666.73 | – | – | 09 Dec 15:10 |
 | house_core_sma100 | NSE:NIFTYBEES | 49 | 296.17 | – | – | 09 Dec 15:10 |
 | house_core_sma100 | NSE:BANKBEES | 51 | 666.73 | – | – | 09 Dec 15:10 |
+| house_core | NSE:NIFTYBEES | 49 | 296.17 | – | – | 09 Dec 15:10 |
+| house_core | NSE:BANKBEES | 51 | 666.73 | – | – | 09 Dec 15:10 |
 | ema_crossover | NSE:TCS | 6 | 2,636.53 | 2,618.33 | 2,671.04 | 15 Dec 10:45 |
 
 ## Last 30 fills
