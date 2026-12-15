@@ -1,21 +1,12 @@
 {
   "strategy": "ema_crossover",
   "initial": 50000.0,
-  "cash": 34428.04510525507,
-  "positions": {
-    "NSE:BHARTIARTL": {
-      "qty": 7,
-      "avg": 2030.20596,
-      "sl": 2002.0804484913538,
-      "tp": 2025.239103017292,
-      "trail_pct": null,
-      "opened": "2026-12-15T04:00:50+00:00"
-    }
-  },
-  "realized": 192.70499000007453,
-  "fees": 1553.2181647450016,
-  "trades": 199,
-  "wins": 39,
+  "cash": 48696.651513115066,
+  "positions": {},
+  "realized": 257.00755000007416,
+  "fees": 1560.3560368850015,
+  "trades": 200,
+  "wins": 40,
   "losses": 60,
   "memory": {}
 }
