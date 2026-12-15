@@ -1079,3 +1079,4 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-15T04:05:32+00:00,ema_crossover,NSE:BHARTIARTL,SELL,7,2039.392,7.14,57.16,0,close,target,
 2026-12-15T04:15:36+00:00,ema_crossover,NSE:AXISBANK,BUY,10,1475.295,7.38,-7.38,10,open,"EMA9>21, RSI 70",
 2026-12-15T04:40:27+00:00,ema_crossover,NSE:AXISBANK,SELL,10,1464.907,7.32,-111.2,0,close,stop-loss,
+2026-12-15T05:15:31+00:00,ema_crossover,NSE:TCS,BUY,6,2636.5272,7.91,-7.91,6,open,"EMA9>21, RSI 58",
