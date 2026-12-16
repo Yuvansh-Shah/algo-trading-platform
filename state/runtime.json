@@ -86,7 +86,7 @@
       "date": "2026-12-16",
       "start_equity": 48578.71
     },
-    "equity": 48476.21,
+    "equity": 48493.51,
     "ca_checked": "2026-12-16",
     "prev_raw_close": {
       "NSE:KOTAKBANK": 516.2
@@ -175,7 +175,7 @@
       "date": "2026-12-16",
       "start_equity": 55738.01
     },
-    "equity": 55747.96,
+    "equity": 55768.71,
     "started": true,
     "last_bar": "2026-12-15",
     "last_run": "2026-12-15T09:40:28+00:00",
@@ -276,7 +276,7 @@
       "date": "2026-12-16",
       "start_equity": 56492.12
     },
-    "equity": 56034.42,
+    "equity": 56029.62,
     "started": true,
     "last_bar": "2026-12-15",
     "last_run": "2026-12-15T09:35:25+00:00",
@@ -318,7 +318,7 @@
     "retired": true
   },
   "_meta": {
-    "last_engine_run": "2026-12-16T07:35:24+00:00",
+    "last_engine_run": "2026-12-16T07:40:22+00:00",
     "last_summary": "2026-12-15",
     "watch": {
       "date": "2026-12-16",
@@ -336,7 +336,7 @@
       "date": "2026-12-16",
       "start_equity": 58187.19
     },
-    "equity": 57288.49,
+    "equity": 57291.07,
     "started": true,
     "last_bar": "2026-12-15",
     "last_run": "2026-12-15T09:40:28+00:00",
@@ -385,7 +385,7 @@
       "date": "2026-12-16",
       "start_equity": 49848.28
     },
-    "equity": 49201.65,
+    "equity": 49204.65,
     "started": true,
     "last_bar": "2026-12-15",
     "last_run": "2026-12-15T09:40:28+00:00",
@@ -408,7 +408,7 @@
       "date": "2026-12-16",
       "start_equity": 49848.28
     },
-    "equity": 49201.65,
+    "equity": 49204.65,
     "started": true,
     "last_bar": "2026-12-15",
     "last_run": "2026-12-15T09:40:28+00:00",
