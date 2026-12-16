@@ -1,7 +1,7 @@
 {
   "strategy": "ema_crossover",
   "initial": 50000.0,
-  "cash": 33006.81748949507,
+  "cash": 17127.508162675073,
   "positions": {
     "NSE:KOTAKBANK": {
       "qty": 30,
@@ -11,11 +11,19 @@
       "trail_pct": null,
       "opened": "2026-12-16T04:45:35+00:00",
       "ca_applied": []
+    },
+    "NSE:ITC": {
+      "qty": 53,
+      "avg": 299.45988,
+      "sl": 298.1571695938077,
+      "tp": 302.0356608123846,
+      "trail_pct": null,
+      "opened": "2026-12-16T05:00:43+00:00"
     }
   },
   "realized": 169.59619000007547,
-  "fees": 1598.6665005050015,
-  "trades": 205,
+  "fees": 1606.6021873250015,
+  "trades": 206,
   "wins": 41,
   "losses": 61,
   "memory": {}
