@@ -1084,3 +1084,4 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-16T04:45:35+00:00,ema_crossover,NSE:KOTAKBANK,BUY,30,518.8037,7.78,-7.78,30,open,"EMA9>21, RSI 59",
 2026-12-16T05:00:43+00:00,ema_crossover,NSE:ITC,BUY,53,299.4599,7.94,-7.94,53,open,"EMA9>21, RSI 55",
 2026-12-16T07:45:25+00:00,ema_crossover,NSE:ITC,SELL,53,298.7902,7.92,-43.41,0,close,opposite EMA cross,
+2026-12-16T09:00:47+00:00,ema_crossover,NSE:KOTAKBANK,SELL,30,516.7466,7.75,-69.46,0,close,opposite EMA cross,
