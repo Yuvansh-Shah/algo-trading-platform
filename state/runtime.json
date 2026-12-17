@@ -175,10 +175,10 @@
       "date": "2026-12-17",
       "start_equity": 55861.56
     },
-    "equity": 55575.51,
+    "equity": 55561.22,
     "started": true,
-    "last_bar": "2026-12-16",
-    "last_run": "2026-12-16T09:40:33+00:00",
+    "last_bar": "2026-12-17",
+    "last_run": "2026-12-17T09:40:23+00:00",
     "ca_checked": "2026-12-17",
     "prev_raw_close": {
       "NSE:KOTAKBANK": 517.0,
@@ -195,7 +195,7 @@
       "date": "2026-12-17",
       "start_equity": 57025.36
     },
-    "equity": 56881.36,
+    "equity": 56906.32,
     "started": true,
     "last_bar": "2026-12-17",
     "last_run": "2026-12-17T04:15:29+00:00",
@@ -276,7 +276,7 @@
       "date": "2026-12-17",
       "start_equity": 55957.62
     },
-    "equity": 56445.72,
+    "equity": 56473.02,
     "started": true,
     "last_bar": "2026-12-17",
     "last_run": "2026-12-17T09:35:24+00:00",
@@ -318,7 +318,7 @@
     "retired": true
   },
   "_meta": {
-    "last_engine_run": "2026-12-17T09:35:24+00:00",
+    "last_engine_run": "2026-12-17T09:40:23+00:00",
     "last_summary": "2026-12-16",
     "watch": {
       "date": "2026-12-17",
@@ -336,10 +336,10 @@
       "date": "2026-12-17",
       "start_equity": 57309.99
     },
-    "equity": 57547.35,
+    "equity": 57553.37,
     "started": true,
-    "last_bar": "2026-12-16",
-    "last_run": "2026-12-16T09:40:33+00:00",
+    "last_bar": "2026-12-17",
+    "last_run": "2026-12-17T09:40:23+00:00",
     "ca_checked": "2026-12-17",
     "prev_raw_close": {
       "NSE:BANKBEES": 654.95
@@ -385,10 +385,10 @@
       "date": "2026-12-17",
       "start_equity": 49203.13
     },
-    "equity": 49307.14,
+    "equity": 49317.08,
     "started": true,
-    "last_bar": "2026-12-16",
-    "last_run": "2026-12-16T09:40:33+00:00",
+    "last_bar": "2026-12-17",
+    "last_run": "2026-12-17T09:40:23+00:00",
     "ca_checked": "2026-12-17",
     "prev_raw_close": {
       "NSE:NIFTYBEES": 293.26,
@@ -408,10 +408,10 @@
       "date": "2026-12-17",
       "start_equity": 49203.13
     },
-    "equity": 49307.14,
+    "equity": 49317.08,
     "started": true,
-    "last_bar": "2026-12-16",
-    "last_run": "2026-12-16T09:40:33+00:00",
+    "last_bar": "2026-12-17",
+    "last_run": "2026-12-17T09:40:23+00:00",
     "ca_checked": "2026-12-17",
     "prev_raw_close": {
       "NSE:NIFTYBEES": 293.26,
