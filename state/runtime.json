@@ -318,11 +318,12 @@
     "retired": true
   },
   "_meta": {
-    "last_engine_run": "2026-12-18T03:40:32+00:00",
+    "last_engine_run": "2026-12-18T03:45:34+00:00",
     "last_summary": "2026-12-17",
     "watch": {
       "date": "2026-12-18",
-      "calendar": "sent"
+      "calendar": "sent",
+      "feed": "ok"
     }
   },
   "dual_momentum": {
