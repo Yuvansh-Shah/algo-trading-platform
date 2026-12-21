@@ -1089,3 +1089,4 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-17T09:40:25+00:00,momentum_rotation,NSE:ETERNAL,BUY,43,410.4321,19.41,-19.41,43,open,3M perf +24.9%,
 2026-12-18T05:15:47+00:00,ema_crossover,NSE:HDFCBANK,BUY,18,874.3748,7.87,-7.87,18,open,"EMA9>21, RSI 52",
 2026-12-18T09:45:32+00:00,ema_crossover,NSE:HDFCBANK,SELL,18,881.1237,7.93,113.55,0,close,intraday square-off,
+2026-12-21T03:55:29+00:00,tv_rating_swing,NSE:DRREDDY,SELL,13,1344.731,19.23,1318.25,0,close,stop-loss,

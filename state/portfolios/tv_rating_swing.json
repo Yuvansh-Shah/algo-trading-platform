@@ -1,7 +1,7 @@
 {
   "strategy": "tv_rating_swing",
   "initial": 50000.0,
-  "cash": 1713.3195655400032,
+  "cash": 19175.592912240005,
   "positions": {
     "NSE:ICICIBANK": {
       "qty": 12,
@@ -10,15 +10,6 @@
       "tp": null,
       "trail_pct": 7,
       "opened": "2026-10-15T09:35:26+00:00",
-      "ca_applied": []
-    },
-    "NSE:DRREDDY": {
-      "qty": 13,
-      "avg": 1241.8483199999998,
-      "sl": 1347.849,
-      "tp": null,
-      "trail_pct": 7,
-      "opened": "2026-10-19T09:35:24+00:00",
       "ca_applied": []
     },
     "NSE:EICHERMOT": {
@@ -31,10 +22,10 @@
       "ca_applied": []
     }
   },
-  "realized": 631.4658,
-  "fees": 77.17999446,
-  "trades": 7,
-  "wins": 1,
+  "realized": 1968.940640000002,
+  "fees": 96.40964776000001,
+  "trades": 8,
+  "wins": 2,
   "losses": 1,
   "memory": {}
 }
