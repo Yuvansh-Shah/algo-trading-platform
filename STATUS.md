@@ -1,16 +1,16 @@
 # Bot leaderboard
 
-_Updated 21 Dec 2026 13:35 IST · paper trading · every bot started with ₹50,000 (crypto in USDT)_
+_Updated 21 Dec 2026 13:40 IST · paper trading · every bot started with ₹50,000 (crypto in USDT)_
 
 | # | Bot | Style | Return | P&L | Today | vs NIFTY | Trades | Win % | Profit factor | Max DD | Open | Health |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| 1 | **dual_momentum** | positional 1D | +14.46% | +7,231 | -255 | +0.86% | 0 | – | – | -3.6% | 1 | ok |
+| 1 | **dual_momentum** | positional 1D | +14.40% | +7,202 | -285 | +0.80% | 0 | – | – | -3.6% | 1 | ok |
 | 2 | **nifty_buy_hold** | benchmark 1D | +13.61% | +6,803 | -50 | +0.00% | 0 | – | – | -3.0% | 1 | ok |
-| 3 | **tv_rating_swing** | swing 1D | +11.03% | +5,514 | -367 | -2.58% | 3 | 67 | 3.74 | -3.1% | 2 | ok |
-| 4 | **momentum_rotation** | positional 1D | +10.47% | +5,237 | -165 | -3.13% | 5 | 60 | 15.06 | -4.4% | 3 | ok |
+| 3 | **tv_rating_swing** | swing 1D | +10.96% | +5,478 | -402 | -2.65% | 3 | 67 | 3.74 | -3.1% | 2 | ok |
+| 4 | **momentum_rotation** | positional 1D | +10.41% | +5,206 | -196 | -3.19% | 5 | 60 | 15.06 | -4.4% | 3 | ok |
 | 5 | **external_signals** | claude 15m | +0.00% | +0 | +0 | -13.61% | 0 | – | – | 0.0% | 0 | ok |
-| 6 | **house_core** | positional 1D | -1.80% | -901 | -164 | -15.41% | 0 | – | – | -2.5% | 2 | ok |
-| 7 | **house_core_sma100** | positional 1D | -1.80% | -901 | -164 | -15.41% | 0 | – | – | -2.5% | 2 | ok |
+| 6 | **house_core** | positional 1D | -1.84% | -918 | -182 | -15.44% | 0 | – | – | -2.5% | 2 | ok |
+| 7 | **house_core_sma100** | positional 1D | -1.84% | -918 | -182 | -15.44% | 0 | – | – | -2.5% | 2 | ok |
 | 8 | **ema_crossover** | intraday 15m | -3.06% | -1,530 | -86 | -16.67% | 106 | 40 | 0.89 | -5.1% | 0 | ok |
 | 9 | **hourly_macd_swing** | swing 1h | +2.23% | +1,115 | +0 | -11.38% | 5 | 60 | 4.63 | -0.9% | 0 | retired |
 | 10 | **gap_and_go** | intraday 15m | +1.40% | +701 | +0 | -12.20% | 10 | 80 | 2.36 | -1.2% | 0 | retired |
