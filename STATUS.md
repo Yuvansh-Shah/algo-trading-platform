@@ -1,16 +1,16 @@
 # Bot leaderboard
 
-_Updated 21 Dec 2026 15:20 IST · paper trading · every bot started with ₹50,000 (crypto in USDT)_
+_Updated 21 Dec 2026 15:25 IST · paper trading · every bot started with ₹50,000 (crypto in USDT)_
 
 | # | Bot | Style | Return | P&L | Today | vs NIFTY | Trades | Win % | Profit factor | Max DD | Open | Health |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| 1 | **dual_momentum** | positional 1D | +14.17% | +7,086 | -400 | +0.68% | 0 | – | – | -3.6% | 1 | ok |
+| 1 | **dual_momentum** | positional 1D | +14.16% | +7,082 | -404 | +0.67% | 0 | – | – | -3.6% | 1 | ok |
 | 2 | **nifty_buy_hold** | benchmark 1D | +13.49% | +6,745 | -108 | +0.00% | 0 | – | – | -3.0% | 1 | ok |
-| 3 | **tv_rating_swing** | swing 1D | +10.93% | +5,464 | -416 | -2.56% | 3 | 67 | 3.74 | -3.1% | 2 | ok |
-| 4 | **momentum_rotation** | positional 1D | +10.44% | +5,220 | -182 | -3.05% | 5 | 60 | 15.06 | -4.4% | 3 | ok |
+| 3 | **tv_rating_swing** | swing 1D | +10.92% | +5,462 | -418 | -2.57% | 3 | 67 | 3.74 | -3.1% | 2 | ok |
+| 4 | **momentum_rotation** | positional 1D | +10.41% | +5,205 | -197 | -3.08% | 5 | 60 | 15.06 | -4.4% | 3 | ok |
 | 5 | **external_signals** | claude 15m | +0.00% | +0 | +0 | -13.49% | 0 | – | – | 0.0% | 0 | ok |
-| 6 | **house_core** | positional 1D | -2.00% | -1,001 | -265 | -15.49% | 0 | – | – | -2.5% | 2 | ok |
-| 7 | **house_core_sma100** | positional 1D | -2.00% | -1,001 | -265 | -15.49% | 0 | – | – | -2.5% | 2 | ok |
+| 6 | **house_core** | positional 1D | -2.01% | -1,004 | -267 | -15.50% | 0 | – | – | -2.5% | 2 | ok |
+| 7 | **house_core_sma100** | positional 1D | -2.01% | -1,004 | -267 | -15.50% | 0 | – | – | -2.5% | 2 | ok |
 | 8 | **ema_crossover** | intraday 15m | -3.06% | -1,530 | -86 | -16.55% | 106 | 40 | 0.89 | -5.1% | 0 | ok |
 | 9 | **hourly_macd_swing** | swing 1h | +2.23% | +1,115 | +0 | -11.26% | 5 | 60 | 4.63 | -0.9% | 0 | retired |
 | 10 | **gap_and_go** | intraday 15m | +1.40% | +701 | +0 | -12.09% | 10 | 80 | 2.36 | -1.2% | 0 | retired |
