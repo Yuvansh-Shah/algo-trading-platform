@@ -1,23 +1,23 @@
 # Bot leaderboard
 
-_Updated 21 Dec 2026 13:30 IST · paper trading · every bot started with ₹50,000 (crypto in USDT)_
+_Updated 21 Dec 2026 13:35 IST · paper trading · every bot started with ₹50,000 (crypto in USDT)_
 
 | # | Bot | Style | Return | P&L | Today | vs NIFTY | Trades | Win % | Profit factor | Max DD | Open | Health |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| 1 | **dual_momentum** | positional 1D | +14.50% | +7,251 | -236 | +0.89% | 0 | – | – | -3.6% | 1 | ok |
-| 2 | **nifty_buy_hold** | benchmark 1D | +13.61% | +6,805 | -48 | +0.00% | 0 | – | – | -3.0% | 1 | ok |
-| 3 | **tv_rating_swing** | swing 1D | +11.04% | +5,521 | -359 | -2.57% | 3 | 67 | 3.74 | -3.1% | 2 | ok |
-| 4 | **momentum_rotation** | positional 1D | +10.53% | +5,267 | -134 | -3.07% | 5 | 60 | 15.06 | -4.4% | 3 | ok |
+| 1 | **dual_momentum** | positional 1D | +14.46% | +7,231 | -255 | +0.86% | 0 | – | – | -3.6% | 1 | ok |
+| 2 | **nifty_buy_hold** | benchmark 1D | +13.61% | +6,803 | -50 | +0.00% | 0 | – | – | -3.0% | 1 | ok |
+| 3 | **tv_rating_swing** | swing 1D | +11.03% | +5,514 | -367 | -2.58% | 3 | 67 | 3.74 | -3.1% | 2 | ok |
+| 4 | **momentum_rotation** | positional 1D | +10.47% | +5,237 | -165 | -3.13% | 5 | 60 | 15.06 | -4.4% | 3 | ok |
 | 5 | **external_signals** | claude 15m | +0.00% | +0 | +0 | -13.61% | 0 | – | – | 0.0% | 0 | ok |
-| 6 | **house_core** | positional 1D | -1.78% | -888 | -152 | -15.39% | 0 | – | – | -2.5% | 2 | ok |
-| 7 | **house_core_sma100** | positional 1D | -1.78% | -888 | -152 | -15.39% | 0 | – | – | -2.5% | 2 | ok |
+| 6 | **house_core** | positional 1D | -1.80% | -901 | -164 | -15.41% | 0 | – | – | -2.5% | 2 | ok |
+| 7 | **house_core_sma100** | positional 1D | -1.80% | -901 | -164 | -15.41% | 0 | – | – | -2.5% | 2 | ok |
 | 8 | **ema_crossover** | intraday 15m | -3.06% | -1,530 | -86 | -16.67% | 106 | 40 | 0.89 | -5.1% | 0 | ok |
 | 9 | **hourly_macd_swing** | swing 1h | +2.23% | +1,115 | +0 | -11.38% | 5 | 60 | 4.63 | -0.9% | 0 | retired |
-| 10 | **gap_and_go** | intraday 15m | +1.40% | +701 | +0 | -12.21% | 10 | 80 | 2.36 | -1.2% | 0 | retired |
-| 11 | **vwap_pullback** | intraday 15m | +0.98% | +491 | +0 | -12.63% | 41 | 51 | 1.48 | -1.7% | 0 | retired |
+| 10 | **gap_and_go** | intraday 15m | +1.40% | +701 | +0 | -12.20% | 10 | 80 | 2.36 | -1.2% | 0 | retired |
+| 11 | **vwap_pullback** | intraday 15m | +0.98% | +491 | +0 | -12.62% | 41 | 51 | 1.48 | -1.7% | 0 | retired |
 | 12 | **donchian_turtle** | swing 1D | +0.79% | +395 | +0 | -12.82% | 3 | 67 | 2.04 | -2.5% | 0 | retired |
 | 13 | **orb_breakout** | intraday 15m | +0.54% | +272 | +0 | -13.06% | 15 | 60 | 1.51 | -1.5% | 0 | retired |
-| 14 | **bb_reversion_daily** | swing 1D | +0.47% | +236 | +0 | -13.14% | 1 | 100 | ∞ | -1.5% | 0 | retired |
+| 14 | **bb_reversion_daily** | swing 1D | +0.47% | +236 | +0 | -13.13% | 1 | 100 | ∞ | -1.5% | 0 | retired |
 | 15 | **connors_rsi2** | swing 1D | +0.00% | +0 | +0 | -13.61% | 0 | – | – | 0.0% | 0 | retired |
 | 16 | **ema_trend_swing** | swing 1D | +0.00% | +0 | +0 | -13.61% | 0 | – | – | 0.0% | 0 | retired |
 | 17 | **vwap_reversion** | intraday 15m | -0.33% | -166 | +0 | -13.94% | 35 | 57 | 1.09 | -1.3% | 0 | retired |
@@ -26,7 +26,7 @@ _Updated 21 Dec 2026 13:30 IST · paper trading · every bot started with ₹50,
 | 20 | **rsi2_scalper** | scalp 15m | -1.53% | -765 | +0 | -15.14% | 35 | 49 | 0.61 | -1.5% | 0 | retired |
 | 21 | **tv_rating_scalper** | intraday 15m | -2.79% | -1,397 | +0 | -16.40% | 154 | 41 | 0.98 | -6.4% | 0 | retired |
 | 22 | **supertrend_intraday** | intraday 15m | -4.76% | -2,378 | +0 | -18.36% | 73 | 34 | 0.67 | -6.8% | 0 | retired |
-| 23 | **crypto_supertrend** | crypto 1h | -8.03% | -4,014 | +0 | -21.64% | 13 | 15 | 0.05 | -8.1% | 0 | retired |
+| 23 | **crypto_supertrend** | crypto 1h | -8.03% | -4,014 | +0 | -21.63% | 13 | 15 | 0.05 | -8.1% | 0 | retired |
 
 <details><summary>What each bot does</summary>
 
