@@ -1,22 +1,12 @@
 {
   "strategy": "ema_crossover",
   "initial": 50000.0,
-  "cash": 33449.832535370064,
-  "positions": {
-    "NSE:TCS": {
-      "qty": 6,
-      "avg": 2516.4031800000002,
-      "sl": 2499.325265151063,
-      "tp": 2547.8494696978746,
-      "trail_pct": null,
-      "opened": "2026-12-21T05:15:33+00:00",
-      "ca_applied": []
-    }
-  },
-  "realized": 193.87164000007243,
-  "fees": 1645.6200246300016,
-  "trades": 211,
+  "cash": 48469.91261843006,
+  "positions": {},
+  "realized": 123.04644000006948,
+  "fees": 1653.1338215700016,
+  "trades": 212,
   "wins": 42,
-  "losses": 63,
+  "losses": 64,
   "memory": {}
 }
