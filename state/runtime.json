@@ -80,13 +80,13 @@
     "style": "intraday",
     "description": "EMA 9/21 cross + RSI + VWAP, with the NIFTY trend, entries before 11:00; 1.5/3 ATR",
     "started": true,
-    "last_bar": "1997683",
-    "last_run": "2026-12-22T04:45:26+00:00",
+    "last_bar": "1997684",
+    "last_run": "2026-12-22T05:00:37+00:00",
     "day": {
       "date": "2026-12-22",
       "start_equity": 48469.91
     },
-    "equity": 48486.52,
+    "equity": 48482.6,
     "ca_checked": "2026-12-22",
     "prev_raw_close": {
       "NSE:BHARTIARTL": 2016.9,
@@ -114,8 +114,8 @@
     "style": "claude",
     "description": "Executes signals Claude writes using the TradingView MCP (claude/mcp_strategies)",
     "started": true,
-    "last_bar": "1997683",
-    "last_run": "2026-12-22T04:45:26+00:00",
+    "last_bar": "1997684",
+    "last_run": "2026-12-22T05:00:37+00:00",
     "day": {
       "date": "2026-12-22",
       "start_equity": 50000.0
@@ -176,7 +176,7 @@
       "date": "2026-12-22",
       "start_equity": 55035.22
     },
-    "equity": 54770.87,
+    "equity": 54737.52,
     "started": true,
     "last_bar": "2026-12-21",
     "last_run": "2026-12-21T09:40:30+00:00",
@@ -196,7 +196,7 @@
       "date": "2026-12-22",
       "start_equity": 56731.6
     },
-    "equity": 56503.12,
+    "equity": 56482.0,
     "started": true,
     "last_bar": "2026-12-22",
     "last_run": "2026-12-22T04:15:56+00:00",
@@ -277,7 +277,7 @@
       "date": "2026-12-22",
       "start_equity": 55414.79
     },
-    "equity": 55321.39,
+    "equity": 55306.19,
     "started": true,
     "last_bar": "2026-12-21",
     "last_run": "2026-12-21T09:35:32+00:00",
@@ -318,7 +318,7 @@
     "retired": true
   },
   "_meta": {
-    "last_engine_run": "2026-12-22T04:55:32+00:00",
+    "last_engine_run": "2026-12-22T05:00:37+00:00",
     "last_summary": "2026-12-21",
     "watch": {
       "date": "2026-12-22",
@@ -336,7 +336,7 @@
       "date": "2026-12-22",
       "start_equity": 57046.83
     },
-    "equity": 56639.19,
+    "equity": 56647.79,
     "started": true,
     "last_bar": "2026-12-21",
     "last_run": "2026-12-21T09:40:30+00:00",
@@ -385,7 +385,7 @@
       "date": "2026-12-22",
       "start_equity": 48972.1
     },
-    "equity": 48672.05,
+    "equity": 48671.76,
     "started": true,
     "last_bar": "2026-12-21",
     "last_run": "2026-12-21T09:40:30+00:00",
@@ -408,7 +408,7 @@
       "date": "2026-12-22",
       "start_equity": 48972.1
     },
-    "equity": 48664.4,
+    "equity": 48671.76,
     "started": true,
     "last_bar": "2026-12-21",
     "last_run": "2026-12-21T09:40:30+00:00",
