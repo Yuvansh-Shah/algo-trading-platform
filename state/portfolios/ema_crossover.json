@@ -1,22 +1,12 @@
 {
   "strategy": "ema_crossover",
   "initial": 50000.0,
-  "cash": 64371.46030101508,
-  "positions": {
-    "NSE:ITC": {
-      "qty": -53,
-      "avg": 300.78983000000005,
-      "sl": 302.3917872467713,
-      "tp": 298.36642550645746,
-      "trail_pct": null,
-      "opened": "2026-12-22T04:16:02+00:00",
-      "ca_applied": []
-    }
-  },
-  "realized": 135.80576000007437,
-  "fees": 1706.2064489850015,
-  "trades": 219,
+  "cash": 48412.59531624508,
+  "positions": {},
+  "realized": 126.77721000007818,
+  "fees": 1714.1818937550015,
+  "trades": 220,
   "wins": 43,
-  "losses": 66,
+  "losses": 67,
   "memory": {}
 }

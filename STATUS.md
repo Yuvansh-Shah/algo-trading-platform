@@ -1,32 +1,32 @@
 # Bot leaderboard
 
-_Updated 22 Dec 2026 15:10 IST · paper trading · every bot started with ₹50,000 (crypto in USDT)_
+_Updated 22 Dec 2026 15:15 IST · paper trading · every bot started with ₹50,000 (crypto in USDT)_
 
 | # | Bot | Style | Return | P&L | Today | vs NIFTY | Trades | Win % | Profit factor | Max DD | Open | Health |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| 1 | **dual_momentum** | positional 1D | +13.72% | +6,862 | -185 | +0.77% | 0 | – | – | -4.9% | 1 | ok |
-| 2 | **nifty_buy_hold** | benchmark 1D | +12.95% | +6,476 | -255 | +0.00% | 0 | – | – | -3.3% | 1 | ok |
-| 3 | **tv_rating_swing** | swing 1D | +10.91% | +5,454 | +39 | -2.05% | 3 | 67 | 3.74 | -3.5% | 2 | ok |
-| 4 | **momentum_rotation** | positional 1D | +9.58% | +4,789 | -246 | -3.37% | 5 | 60 | 15.06 | -4.4% | 3 | ok |
-| 5 | **external_signals** | claude 15m | +0.00% | +0 | +0 | -12.95% | 0 | – | – | 0.0% | 0 | ok |
-| 6 | **house_core** | positional 1D | -2.41% | -1,203 | -175 | -15.36% | 0 | – | – | -3.8% | 2 | ok |
-| 7 | **house_core_sma100** | positional 1D | -2.41% | -1,203 | -175 | -15.36% | 0 | – | – | -3.8% | 2 | ok |
-| 8 | **ema_crossover** | intraday 15m | -3.14% | -1,571 | -41 | -16.09% | 109 | 39 | 0.89 | -5.1% | 1 | ok |
-| 9 | **hourly_macd_swing** | swing 1h | +2.23% | +1,115 | +0 | -10.72% | 5 | 60 | 4.63 | -0.9% | 0 | retired |
-| 10 | **gap_and_go** | intraday 15m | +1.40% | +701 | +0 | -11.55% | 10 | 80 | 2.36 | -1.2% | 0 | retired |
-| 11 | **vwap_pullback** | intraday 15m | +0.98% | +491 | +0 | -11.97% | 41 | 51 | 1.48 | -1.7% | 0 | retired |
-| 12 | **donchian_turtle** | swing 1D | +0.79% | +395 | +0 | -12.16% | 3 | 67 | 2.04 | -2.5% | 0 | retired |
-| 13 | **orb_breakout** | intraday 15m | +0.54% | +272 | +0 | -12.41% | 15 | 60 | 1.51 | -1.5% | 0 | retired |
-| 14 | **bb_reversion_daily** | swing 1D | +0.47% | +236 | +0 | -12.48% | 1 | 100 | ∞ | -1.5% | 0 | retired |
-| 15 | **connors_rsi2** | swing 1D | +0.00% | +0 | +0 | -12.95% | 0 | – | – | 0.0% | 0 | retired |
-| 16 | **ema_trend_swing** | swing 1D | +0.00% | +0 | +0 | -12.95% | 0 | – | – | 0.0% | 0 | retired |
-| 17 | **vwap_reversion** | intraday 15m | -0.33% | -166 | +0 | -13.28% | 35 | 57 | 1.09 | -1.3% | 0 | retired |
-| 18 | **bb_squeeze** | intraday 15m | -0.98% | -492 | +0 | -13.94% | 20 | 40 | 0.68 | -1.4% | 0 | retired |
-| 19 | **macd_adx** | intraday 15m | -1.02% | -512 | +0 | -13.98% | 22 | 32 | 0.71 | -1.4% | 0 | retired |
-| 20 | **rsi2_scalper** | scalp 15m | -1.53% | -765 | +0 | -14.48% | 35 | 49 | 0.61 | -1.5% | 0 | retired |
-| 21 | **tv_rating_scalper** | intraday 15m | -2.79% | -1,397 | +0 | -15.75% | 154 | 41 | 0.98 | -6.4% | 0 | retired |
-| 22 | **supertrend_intraday** | intraday 15m | -4.76% | -2,378 | +0 | -17.71% | 73 | 34 | 0.67 | -6.8% | 0 | retired |
-| 23 | **crypto_supertrend** | crypto 1h | -8.03% | -4,014 | +0 | -20.98% | 13 | 15 | 0.05 | -8.1% | 0 | retired |
+| 1 | **dual_momentum** | positional 1D | +13.84% | +6,920 | -127 | +0.87% | 0 | – | – | -4.9% | 1 | ok |
+| 2 | **nifty_buy_hold** | benchmark 1D | +12.97% | +6,486 | -246 | +0.00% | 0 | – | – | -3.3% | 1 | ok |
+| 3 | **tv_rating_swing** | swing 1D | +10.91% | +5,453 | +38 | -2.07% | 3 | 67 | 3.74 | -3.5% | 2 | ok |
+| 4 | **momentum_rotation** | positional 1D | +9.54% | +4,768 | -267 | -3.44% | 5 | 60 | 15.06 | -4.4% | 3 | ok |
+| 5 | **external_signals** | claude 15m | +0.00% | +0 | +0 | -12.97% | 0 | – | – | 0.0% | 0 | ok |
+| 6 | **house_core** | positional 1D | -2.33% | -1,166 | -138 | -15.30% | 0 | – | – | -3.8% | 2 | ok |
+| 7 | **house_core_sma100** | positional 1D | -2.33% | -1,166 | -138 | -15.30% | 0 | – | – | -3.8% | 2 | ok |
+| 8 | **ema_crossover** | intraday 15m | -3.17% | -1,587 | -57 | -16.15% | 110 | 39 | 0.89 | -5.1% | 0 | ok |
+| 9 | **hourly_macd_swing** | swing 1h | +2.23% | +1,115 | +0 | -10.74% | 5 | 60 | 4.63 | -0.9% | 0 | retired |
+| 10 | **gap_and_go** | intraday 15m | +1.40% | +701 | +0 | -11.57% | 10 | 80 | 2.36 | -1.2% | 0 | retired |
+| 11 | **vwap_pullback** | intraday 15m | +0.98% | +491 | +0 | -11.99% | 41 | 51 | 1.48 | -1.7% | 0 | retired |
+| 12 | **donchian_turtle** | swing 1D | +0.79% | +395 | +0 | -12.18% | 3 | 67 | 2.04 | -2.5% | 0 | retired |
+| 13 | **orb_breakout** | intraday 15m | +0.54% | +272 | +0 | -12.43% | 15 | 60 | 1.51 | -1.5% | 0 | retired |
+| 14 | **bb_reversion_daily** | swing 1D | +0.47% | +236 | +0 | -12.50% | 1 | 100 | ∞ | -1.5% | 0 | retired |
+| 15 | **connors_rsi2** | swing 1D | +0.00% | +0 | +0 | -12.97% | 0 | – | – | 0.0% | 0 | retired |
+| 16 | **ema_trend_swing** | swing 1D | +0.00% | +0 | +0 | -12.97% | 0 | – | – | 0.0% | 0 | retired |
+| 17 | **vwap_reversion** | intraday 15m | -0.33% | -166 | +0 | -13.30% | 35 | 57 | 1.09 | -1.3% | 0 | retired |
+| 18 | **bb_squeeze** | intraday 15m | -0.98% | -492 | +0 | -13.96% | 20 | 40 | 0.68 | -1.4% | 0 | retired |
+| 19 | **macd_adx** | intraday 15m | -1.02% | -512 | +0 | -13.99% | 22 | 32 | 0.71 | -1.4% | 0 | retired |
+| 20 | **rsi2_scalper** | scalp 15m | -1.53% | -765 | +0 | -14.50% | 35 | 49 | 0.61 | -1.5% | 0 | retired |
+| 21 | **tv_rating_scalper** | intraday 15m | -2.79% | -1,397 | +0 | -15.77% | 154 | 41 | 0.98 | -6.4% | 0 | retired |
+| 22 | **supertrend_intraday** | intraday 15m | -4.76% | -2,378 | +0 | -17.73% | 73 | 34 | 0.67 | -6.8% | 0 | retired |
+| 23 | **crypto_supertrend** | crypto 1h | -8.03% | -4,014 | +0 | -21.00% | 13 | 15 | 0.05 | -8.1% | 0 | retired |
 
 <details><summary>What each bot does</summary>
 
@@ -73,12 +73,12 @@ _Updated 22 Dec 2026 15:10 IST · paper trading · every bot started with ₹50,
 | house_core | NSE:BANKBEES | 51 | 666.73 | – | – | 09 Dec 15:10 |
 | house_core_sma100 | NSE:NIFTYBEES | 49 | 296.17 | – | – | 09 Dec 15:10 |
 | house_core_sma100 | NSE:BANKBEES | 51 | 666.73 | – | – | 09 Dec 15:10 |
-| ema_crossover | NSE:ITC | -53 | 300.79 | 302.39 | 298.37 | 22 Dec 09:46 |
 
 ## Last 30 fills
 
 | Time (IST) | Bot | Side | Qty | Symbol | Price | P&L | Reason |
 |---|---|---|---:|---|---:|---:|---|
+| 22 Dec 15:15 | ema_crossover | BUY | 53 | NSE:ITC | 300.96 | -17 | intraday square-off |
 | 22 Dec 12:15 | ema_crossover | BUY | 14 | NSE:INFY | 1,115.32 | -66 | opposite EMA cross |
 | 22 Dec 11:35 | ema_crossover | BUY | 7 | NSE:BHARTIARTL | 1,983.10 | +115 | target |
 | 22 Dec 10:45 | ema_crossover | SELL | 14 | NSE:INFY | 1,111.18 |  | EMA9<21, RSI 49 |
@@ -108,4 +108,3 @@ _Updated 22 Dec 2026 15:10 IST · paper trading · every bot started with ₹50,
 | 11 Dec 13:00 | ema_crossover | SELL | 11 | NSE:AXISBANK | 1,446.31 | +175 | target |
 | 11 Dec 10:50 | ema_crossover | SELL | 52 | NSE:ITC | 301.74 | -129 | stop-loss |
 | 11 Dec 09:45 | ema_crossover | BUY | 52 | NSE:ITC | 304.06 |  | EMA9>21, RSI 68 |
-| 11 Dec 09:45 | ema_crossover | BUY | 11 | NSE:AXISBANK | 1,429.69 |  | EMA9>21, RSI 62 |
