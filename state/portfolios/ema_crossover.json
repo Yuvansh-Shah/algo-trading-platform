@@ -1,7 +1,7 @@
 {
   "strategy": "ema_crossover",
   "initial": 50000.0,
-  "cash": 78400.29966856507,
+  "cash": 93940.61538368507,
   "positions": {
     "NSE:BHARTIARTL": {
       "qty": -7,
@@ -20,11 +20,19 @@
       "trail_pct": null,
       "opened": "2026-12-22T04:16:02+00:00",
       "ca_applied": []
+    },
+    "NSE:INFY": {
+      "qty": -14,
+      "avg": 1110.57784,
+      "sl": 1117.7142109189804,
+      "tp": 1096.971578162039,
+      "trail_pct": null,
+      "opened": "2026-12-22T04:30:40+00:00"
     }
   },
   "realized": 123.04644000006948,
-  "fees": 1668.1065014350015,
-  "trades": 214,
+  "fees": 1675.8805463150015,
+  "trades": 215,
   "wins": 42,
   "losses": 64,
   "memory": {}
