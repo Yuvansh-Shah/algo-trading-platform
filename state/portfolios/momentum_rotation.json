@@ -1,17 +1,8 @@
 {
   "strategy": "momentum_rotation",
   "initial": 50000.0,
-  "cash": 327.07358586200644,
+  "cash": 1980.0544898400076,
   "positions": {
-    "NSE:KOTAKBANK": {
-      "qty": 37,
-      "avg": 439.53789,
-      "sl": 386.716,
-      "tp": null,
-      "trail_pct": null,
-      "opened": "2026-10-13T09:40:34+00:00",
-      "ca_applied": []
-    },
     "NSE:HDFCBANK": {
       "qty": 21,
       "avg": 849.2198099999999,
@@ -29,12 +20,20 @@
       "trail_pct": null,
       "opened": "2026-12-17T09:40:25+00:00",
       "ca_applied": []
+    },
+    "NSE:BSE": {
+      "qty": 4,
+      "avg": 4299.8598,
+      "sl": 3783.12,
+      "tp": null,
+      "trail_pct": null,
+      "opened": "2026-12-23T09:40:28+00:00"
     }
   },
-  "realized": 2282.2797300000043,
-  "fees": 210.10919413800002,
-  "trades": 13,
-  "wins": 3,
+  "realized": 4911.498620000006,
+  "fees": 249.80991016000002,
+  "trades": 15,
+  "wins": 4,
   "losses": 2,
   "memory": {}
 }

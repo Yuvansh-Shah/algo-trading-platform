@@ -1106,3 +1106,5 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-23T06:30:32+00:00,ema_crossover,NSE:ICICIBANK,BUY,9,1627.0253,7.32,-122.06,0,close,stop-loss,
 2026-12-23T07:45:40+00:00,ema_crossover,NSE:RELIANCE,BUY,13,1228.3456,7.98,-66.36,0,close,opposite EMA cross,
 2026-12-23T09:35:48+00:00,tv_rating_swing,NSE:TITAN,BUY,3,4849.9698,16.0,-16.0,3,open,"TV STRONG BUY +0.56, RSI 58",
+2026-12-23T09:40:28+00:00,momentum_rotation,NSE:KOTAKBANK,SELL,37,510.5979,20.78,2608.44,0,close,dropped out of top 10 momentum,
+2026-12-23T09:40:28+00:00,momentum_rotation,NSE:BSE,BUY,4,4299.8598,18.92,-18.92,4,open,3M perf +32.9%,
