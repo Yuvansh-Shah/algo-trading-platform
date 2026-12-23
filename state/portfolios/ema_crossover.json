@@ -1,22 +1,12 @@
 {
   "strategy": "ema_crossover",
   "initial": 50000.0,
-  "cash": 63711.50226149509,
-  "positions": {
-    "NSE:INFY": {
-      "qty": -14,
-      "avg": 1107.8783799999999,
-      "sl": 1116.2379895159913,
-      "tp": 1093.324020968017,
-      "trail_pct": null,
-      "opened": "2026-12-23T04:45:33+00:00",
-      "ca_applied": []
-    }
-  },
-  "realized": -46.33284999991997,
-  "fees": 1752.4622085050016,
-  "trades": 225,
-  "wins": 43,
+  "cash": 48253.087396735085,
+  "positions": {},
+  "realized": 13.274950000078434,
+  "fees": 1760.1875532650017,
+  "trades": 226,
+  "wins": 44,
   "losses": 69,
   "memory": {}
 }
