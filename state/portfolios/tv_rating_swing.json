@@ -1,7 +1,7 @@
 {
   "strategy": "tv_rating_swing",
   "initial": 50000.0,
-  "cash": 19175.592912240005,
+  "cash": 4609.678611900004,
   "positions": {
     "NSE:ICICIBANK": {
       "qty": 12,
@@ -20,11 +20,19 @@
       "trail_pct": 7,
       "opened": "2026-11-19T09:35:35+00:00",
       "ca_applied": []
+    },
+    "NSE:TITAN": {
+      "qty": 3,
+      "avg": 4849.9698,
+      "sl": null,
+      "tp": null,
+      "trail_pct": 7,
+      "opened": "2026-12-23T09:35:48+00:00"
     }
   },
   "realized": 1968.940640000002,
-  "fees": 96.40964776000001,
-  "trades": 8,
+  "fees": 112.41454810000002,
+  "trades": 9,
   "wins": 2,
   "losses": 1,
   "memory": {}

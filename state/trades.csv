@@ -1105,3 +1105,4 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-23T05:15:31+00:00,ema_crossover,NSE:ICICIBANK,SELL,9,1614.2771,7.26,-7.26,-9,open,"EMA9<21, RSI 38",
 2026-12-23T06:30:32+00:00,ema_crossover,NSE:ICICIBANK,BUY,9,1627.0253,7.32,-122.06,0,close,stop-loss,
 2026-12-23T07:45:40+00:00,ema_crossover,NSE:RELIANCE,BUY,13,1228.3456,7.98,-66.36,0,close,opposite EMA cross,
+2026-12-23T09:35:48+00:00,tv_rating_swing,NSE:TITAN,BUY,3,4849.9698,16.0,-16.0,3,open,"TV STRONG BUY +0.56, RSI 58",
