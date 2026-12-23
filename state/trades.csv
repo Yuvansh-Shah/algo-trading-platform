@@ -1100,3 +1100,4 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-22T06:05:46+00:00,ema_crossover,NSE:BHARTIARTL,BUY,7,1983.0965,6.94,114.88,0,close,target,
 2026-12-22T06:45:33+00:00,ema_crossover,NSE:INFY,BUY,14,1115.323,7.81,-65.84,0,close,opposite EMA cross,
 2026-12-22T09:45:31+00:00,ema_crossover,NSE:ITC,BUY,53,300.9602,7.98,-17.0,0,close,intraday square-off,
+2026-12-23T04:45:33+00:00,ema_crossover,NSE:INFY,SELL,14,1107.8784,7.76,-7.76,-14,open,"EMA9<21, RSI 46",
