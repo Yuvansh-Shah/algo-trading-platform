@@ -86,7 +86,7 @@
       "date": "2026-12-23",
       "start_equity": 48412.6
     },
-    "equity": 48434.43,
+    "equity": 48428.43,
     "ca_checked": "2026-12-23",
     "prev_raw_close": {
       "NSE:INFY": 1118.1
@@ -175,7 +175,7 @@
       "date": "2026-12-23",
       "start_equity": 54490.32
     },
-    "equity": 54526.67,
+    "equity": 54544.67,
     "started": true,
     "last_bar": "2026-12-22",
     "last_run": "2026-12-22T09:40:33+00:00",
@@ -195,7 +195,7 @@
       "date": "2026-12-23",
       "start_equity": 56485.84
     },
-    "equity": 56324.56,
+    "equity": 56313.04,
     "started": true,
     "last_bar": "2026-12-23",
     "last_run": "2026-12-23T04:15:29+00:00",
@@ -276,7 +276,7 @@
       "date": "2026-12-23",
       "start_equity": 55221.79
     },
-    "equity": 55311.79,
+    "equity": 55260.79,
     "started": true,
     "last_bar": "2026-12-22",
     "last_run": "2026-12-22T09:35:28+00:00",
@@ -317,7 +317,7 @@
     "retired": true
   },
   "_meta": {
-    "last_engine_run": "2026-12-23T05:50:32+00:00",
+    "last_engine_run": "2026-12-23T05:55:29+00:00",
     "last_summary": "2026-12-22",
     "watch": {
       "date": "2026-12-23",
@@ -335,7 +335,7 @@
       "date": "2026-12-23",
       "start_equity": 56887.73
     },
-    "equity": 56580.71,
+    "equity": 56566.09,
     "started": true,
     "last_bar": "2026-12-22",
     "last_run": "2026-12-22T09:40:33+00:00",
@@ -384,7 +384,7 @@
       "date": "2026-12-23",
       "start_equity": 48815.03
     },
-    "equity": 48591.8,
+    "equity": 48580.19,
     "started": true,
     "last_bar": "2026-12-22",
     "last_run": "2026-12-22T09:40:33+00:00",
@@ -407,7 +407,7 @@
       "date": "2026-12-23",
       "start_equity": 48815.03
     },
-    "equity": 48591.8,
+    "equity": 48580.19,
     "started": true,
     "last_bar": "2026-12-22",
     "last_run": "2026-12-22T09:40:33+00:00",
