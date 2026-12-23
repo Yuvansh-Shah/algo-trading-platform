@@ -1,7 +1,7 @@
 {
   "strategy": "ema_crossover",
   "initial": 50000.0,
-  "cash": 79687.97956802508,
+  "cash": 63711.50226149509,
   "positions": {
     "NSE:INFY": {
       "qty": -14,
@@ -11,20 +11,12 @@
       "trail_pct": null,
       "opened": "2026-12-23T04:45:33+00:00",
       "ca_applied": []
-    },
-    "NSE:RELIANCE": {
-      "qty": -13,
-      "avg": 1223.85518,
-      "sl": 1230.1185786870208,
-      "tp": 1211.7628426259582,
-      "trail_pct": null,
-      "opened": "2026-12-23T05:15:29+00:00"
     }
   },
-  "realized": 12.042870000077528,
-  "fees": 1744.4779619750016,
-  "trades": 224,
+  "realized": -46.33284999991997,
+  "fees": 1752.4622085050016,
+  "trades": 225,
   "wins": 43,
-  "losses": 68,
+  "losses": 69,
   "memory": {}
 }
