@@ -1,17 +1,17 @@
 # Bot leaderboard
 
-_Updated 24 Dec 2026 13:20 IST · paper trading · every bot started with ₹50,000 (crypto in USDT)_
+_Updated 24 Dec 2026 13:25 IST · paper trading · every bot started with ₹50,000 (crypto in USDT)_
 
 | # | Bot | Style | Return | P&L | Today | vs NIFTY | Trades | Win % | Profit factor | Max DD | Open | Health |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| 1 | **dual_momentum** | positional 1D | +14.44% | +7,221 | +222 | +1.95% | 0 | – | – | -4.9% | 1 | ok |
+| 1 | **dual_momentum** | positional 1D | +14.49% | +7,247 | +249 | +2.00% | 0 | – | – | -4.9% | 1 | ok |
 | 2 | **nifty_buy_hold** | benchmark 1D | +12.49% | +6,246 | -227 | +0.00% | 0 | – | – | -3.3% | 1 | ok |
-| 3 | **tv_rating_swing** | swing 1D | +10.72% | +5,358 | -126 | -1.78% | 3 | 67 | 3.74 | -3.5% | 3 | ok |
-| 4 | **momentum_rotation** | positional 1D | +9.09% | +4,543 | -367 | -3.41% | 6 | 67 | 31.80 | -4.4% | 3 | ok |
+| 3 | **tv_rating_swing** | swing 1D | +10.76% | +5,379 | -104 | -1.73% | 3 | 67 | 3.74 | -3.5% | 3 | ok |
+| 4 | **momentum_rotation** | positional 1D | +9.20% | +4,602 | -308 | -3.29% | 6 | 67 | 31.80 | -4.4% | 3 | ok |
 | 5 | **external_signals** | claude 15m | +0.00% | +0 | +0 | -12.49% | 0 | – | – | 0.0% | 0 | ok |
-| 6 | **house_core_sma100** | positional 1D | -2.10% | -1,049 | +74 | -14.59% | 0 | – | – | -3.8% | 2 | ok |
-| 7 | **house_core** | positional 1D | -2.11% | -1,054 | +69 | -14.60% | 0 | – | – | -3.8% | 2 | ok |
-| 8 | **ema_crossover** | intraday 15m | -2.68% | -1,341 | +416 | -15.17% | 115 | 40 | 0.92 | -5.5% | 1 | ok |
+| 6 | **house_core** | positional 1D | -2.07% | -1,033 | +90 | -14.56% | 0 | – | – | -3.8% | 2 | ok |
+| 7 | **house_core_sma100** | positional 1D | -2.07% | -1,033 | +90 | -14.56% | 0 | – | – | -3.8% | 2 | ok |
+| 8 | **ema_crossover** | intraday 15m | -2.67% | -1,336 | +422 | -15.16% | 115 | 40 | 0.92 | -5.5% | 1 | ok |
 | 9 | **hourly_macd_swing** | swing 1h | +2.23% | +1,115 | +0 | -10.26% | 5 | 60 | 4.63 | -0.9% | 0 | retired |
 | 10 | **gap_and_go** | intraday 15m | +1.40% | +701 | +0 | -11.09% | 10 | 80 | 2.36 | -1.2% | 0 | retired |
 | 11 | **vwap_pullback** | intraday 15m | +0.98% | +491 | +0 | -11.51% | 41 | 51 | 1.48 | -1.7% | 0 | retired |
@@ -37,8 +37,8 @@ _Updated 24 Dec 2026 13:20 IST · paper trading · every bot started with ₹50,
 | tv_rating_swing | NIFTY 50 names rated STRONG BUY (1D) + BUY (1W) by TradingView; 7% trailing stop |
 | momentum_rotation | Hold top-3 NIFTY 50 by 3M return (above SMA50, TV rating > 0); rotate out below top 10 |
 | external_signals | Executes signals Claude writes using the TradingView MCP (claude/mcp_strategies) |
-| house_core_sma100 | house_core, but 100% LIQUIDBEES while NIFTY closes below its 100-day average (real-money candidate) |
 | house_core | 30% NIFTY ETF + 70% monthly dual-momentum ETF pick (cash in LIQUIDBEES if none is up) |
+| house_core_sma100 | house_core, but 100% LIQUIDBEES while NIFTY closes below its 100-day average (real-money candidate) |
 | ema_crossover | EMA 9/21 cross + RSI + VWAP, with the NIFTY trend, entries before 11:00; 1.5/3 ATR |
 | hourly_macd_swing | 1h MACD crosses above signal while above EMA200; exit on cross down; 2/4 ATR |
 | gap_and_go | Gap >0.8% + first 15m candle confirms + break of its high/low, 2R |
@@ -70,10 +70,10 @@ _Updated 24 Dec 2026 13:20 IST · paper trading · every bot started with ₹50,
 | momentum_rotation | NSE:HDFCBANK | 21 | 849.22 | 747.16 | – | 20 Nov 15:10 |
 | momentum_rotation | NSE:ETERNAL | 43 | 410.43 | 361.11 | – | 17 Dec 15:10 |
 | momentum_rotation | NSE:BSE | 4 | 4,299.86 | 3,783.12 | – | 23 Dec 15:10 |
-| house_core_sma100 | NSE:NIFTYBEES | 49 | 296.17 | – | – | 09 Dec 15:10 |
-| house_core_sma100 | NSE:BANKBEES | 51 | 666.73 | – | – | 09 Dec 15:10 |
 | house_core | NSE:NIFTYBEES | 49 | 296.17 | – | – | 09 Dec 15:10 |
 | house_core | NSE:BANKBEES | 51 | 666.73 | – | – | 09 Dec 15:10 |
+| house_core_sma100 | NSE:NIFTYBEES | 49 | 296.17 | – | – | 09 Dec 15:10 |
+| house_core_sma100 | NSE:BANKBEES | 51 | 666.73 | – | – | 09 Dec 15:10 |
 | ema_crossover | NSE:ITC | -52 | 300.79 | 302.63 | 296.84 | 24 Dec 09:45 |
 
 ## Last 30 fills
