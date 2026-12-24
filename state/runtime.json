@@ -86,7 +86,7 @@
       "date": "2026-12-24",
       "start_equity": 48242.53
     },
-    "equity": 48708.31,
+    "equity": 48703.11,
     "ca_checked": "2026-12-24",
     "prev_raw_close": {
       "NSE:SUNPHARMA": 2154.0
@@ -175,7 +175,7 @@
       "date": "2026-12-24",
       "start_equity": 54910.55
     },
-    "equity": 54532.9,
+    "equity": 54556.0,
     "started": true,
     "last_bar": "2026-12-23",
     "last_run": "2026-12-23T09:40:26+00:00",
@@ -276,7 +276,7 @@
       "date": "2026-12-24",
       "start_equity": 55483.38
     },
-    "equity": 55297.88,
+    "equity": 55319.08,
     "started": true,
     "last_bar": "2026-12-23",
     "last_run": "2026-12-23T09:35:46+00:00",
@@ -318,7 +318,7 @@
     "retired": true
   },
   "_meta": {
-    "last_engine_run": "2026-12-24T08:30:35+00:00",
+    "last_engine_run": "2026-12-24T08:35:28+00:00",
     "last_summary": "2026-12-23",
     "watch": {
       "date": "2026-12-24",
@@ -336,7 +336,7 @@
       "date": "2026-12-24",
       "start_equity": 56998.67
     },
-    "equity": 57137.99,
+    "equity": 57184.43,
     "started": true,
     "last_bar": "2026-12-23",
     "last_run": "2026-12-23T09:40:26+00:00",
@@ -385,7 +385,7 @@
       "date": "2026-12-24",
       "start_equity": 48877.39
     },
-    "equity": 48887.49,
+    "equity": 48915.03,
     "started": true,
     "last_bar": "2026-12-23",
     "last_run": "2026-12-23T09:40:26+00:00",
@@ -408,7 +408,7 @@
       "date": "2026-12-24",
       "start_equity": 48877.39
     },
-    "equity": 48887.49,
+    "equity": 48915.03,
     "started": true,
     "last_bar": "2026-12-23",
     "last_run": "2026-12-23T09:40:26+00:00",
