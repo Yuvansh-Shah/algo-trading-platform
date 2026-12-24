@@ -1110,3 +1110,5 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-23T09:40:28+00:00,momentum_rotation,NSE:BSE,BUY,4,4299.8598,18.92,-18.92,4,open,3M perf +32.9%,
 2026-12-23T09:45:28+00:00,ema_crossover,NSE:INFY,BUY,14,1103.6207,7.73,51.88,0,close,intraday square-off,
 2026-12-24T03:55:35+00:00,ema_crossover,NSE:SUNPHARMA,SELL,7,2153.5692,7.54,-7.54,-7,open,"EMA9<21, RSI 45",
+2026-12-24T04:15:35+00:00,ema_crossover,NSE:BHARTIARTL,SELL,8,1958.8082,7.84,-7.84,-8,open,"EMA9<21, RSI 32",
+2026-12-24T04:15:35+00:00,ema_crossover,NSE:ITC,SELL,52,300.7898,7.82,-7.82,-52,open,"EMA9<21, RSI 38",
