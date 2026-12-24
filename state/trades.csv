@@ -1112,3 +1112,4 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-24T03:55:35+00:00,ema_crossover,NSE:SUNPHARMA,SELL,7,2153.5692,7.54,-7.54,-7,open,"EMA9<21, RSI 45",
 2026-12-24T04:15:35+00:00,ema_crossover,NSE:BHARTIARTL,SELL,8,1958.8082,7.84,-7.84,-8,open,"EMA9<21, RSI 32",
 2026-12-24T04:15:35+00:00,ema_crossover,NSE:ITC,SELL,52,300.7898,7.82,-7.82,-52,open,"EMA9<21, RSI 38",
+2026-12-24T06:05:32+00:00,ema_crossover,NSE:BHARTIARTL,BUY,8,1934.9869,7.74,182.83,0,close,target,
