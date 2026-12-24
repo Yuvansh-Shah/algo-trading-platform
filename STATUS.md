@@ -1,32 +1,32 @@
 # Bot leaderboard
 
-_Updated 24 Dec 2026 09:20 IST · paper trading · every bot started with ₹50,000 (crypto in USDT)_
+_Updated 24 Dec 2026 09:25 IST · paper trading · every bot started with ₹50,000 (crypto in USDT)_
 
 | # | Bot | Style | Return | P&L | Today | vs NIFTY | Trades | Win % | Profit factor | Max DD | Open | Health |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| 1 | **dual_momentum** | positional 1D | +13.88% | +6,938 | +50 | +0.94% | 0 | – | – | -4.9% | 1 | ok |
-| 2 | **nifty_buy_hold** | benchmark 1D | +12.94% | +6,469 | -17 | +0.00% | 0 | – | – | -3.3% | 1 | ok |
-| 3 | **tv_rating_swing** | swing 1D | +10.73% | +5,363 | +141 | -2.21% | 3 | 67 | 3.74 | -3.5% | 3 | ok |
-| 4 | **momentum_rotation** | positional 1D | +9.82% | +4,908 | +417 | -3.12% | 6 | 67 | 31.80 | -4.4% | 3 | ok |
+| 1 | **dual_momentum** | positional 1D | +14.00% | +6,999 | +0 | +1.05% | 0 | – | – | -4.9% | 1 | ok |
+| 2 | **nifty_buy_hold** | benchmark 1D | +12.94% | +6,472 | +0 | +0.00% | 0 | – | – | -3.3% | 1 | ok |
+| 3 | **tv_rating_swing** | swing 1D | +10.97% | +5,483 | +0 | -1.98% | 3 | 67 | 3.74 | -3.5% | 3 | ok |
+| 4 | **momentum_rotation** | positional 1D | +9.82% | +4,911 | +0 | -3.12% | 6 | 67 | 31.80 | -4.4% | 3 | ok |
 | 5 | **external_signals** | claude 15m | +0.00% | +0 | +0 | -12.94% | 0 | – | – | 0.0% | 0 | ok |
-| 6 | **house_core** | positional 1D | -2.32% | -1,160 | +25 | -15.26% | 0 | – | – | -3.8% | 2 | ok |
-| 7 | **house_core_sma100** | positional 1D | -2.32% | -1,160 | +25 | -15.26% | 0 | – | – | -3.8% | 2 | ok |
-| 8 | **ema_crossover** | intraday 15m | -3.49% | -1,747 | -160 | -16.43% | 113 | 39 | 0.87 | -5.5% | 0 | ok |
-| 9 | **hourly_macd_swing** | swing 1h | +2.23% | +1,115 | +0 | -10.71% | 5 | 60 | 4.63 | -0.9% | 0 | retired |
+| 6 | **house_core** | positional 1D | -2.25% | -1,123 | +0 | -15.19% | 0 | – | – | -3.8% | 2 | ok |
+| 7 | **house_core_sma100** | positional 1D | -2.25% | -1,123 | +0 | -15.19% | 0 | – | – | -3.8% | 2 | ok |
+| 8 | **ema_crossover** | intraday 15m | -3.51% | -1,757 | +0 | -16.46% | 113 | 39 | 0.87 | -5.5% | 1 | ok |
+| 9 | **hourly_macd_swing** | swing 1h | +2.23% | +1,115 | +0 | -10.72% | 5 | 60 | 4.63 | -0.9% | 0 | retired |
 | 10 | **gap_and_go** | intraday 15m | +1.40% | +701 | +0 | -11.54% | 10 | 80 | 2.36 | -1.2% | 0 | retired |
 | 11 | **vwap_pullback** | intraday 15m | +0.98% | +491 | +0 | -11.96% | 41 | 51 | 1.48 | -1.7% | 0 | retired |
 | 12 | **donchian_turtle** | swing 1D | +0.79% | +395 | +0 | -12.15% | 3 | 67 | 2.04 | -2.5% | 0 | retired |
-| 13 | **orb_breakout** | intraday 15m | +0.54% | +272 | +0 | -12.39% | 15 | 60 | 1.51 | -1.5% | 0 | retired |
+| 13 | **orb_breakout** | intraday 15m | +0.54% | +272 | +0 | -12.40% | 15 | 60 | 1.51 | -1.5% | 0 | retired |
 | 14 | **bb_reversion_daily** | swing 1D | +0.47% | +236 | +0 | -12.47% | 1 | 100 | ∞ | -1.5% | 0 | retired |
 | 15 | **connors_rsi2** | swing 1D | +0.00% | +0 | +0 | -12.94% | 0 | – | – | 0.0% | 0 | retired |
 | 16 | **ema_trend_swing** | swing 1D | +0.00% | +0 | +0 | -12.94% | 0 | – | – | 0.0% | 0 | retired |
-| 17 | **vwap_reversion** | intraday 15m | -0.33% | -166 | +0 | -13.27% | 35 | 57 | 1.09 | -1.3% | 0 | retired |
-| 18 | **bb_squeeze** | intraday 15m | -0.98% | -492 | +0 | -13.92% | 20 | 40 | 0.68 | -1.4% | 0 | retired |
-| 19 | **macd_adx** | intraday 15m | -1.02% | -512 | +0 | -13.96% | 22 | 32 | 0.71 | -1.4% | 0 | retired |
-| 20 | **rsi2_scalper** | scalp 15m | -1.53% | -765 | +0 | -14.47% | 35 | 49 | 0.61 | -1.5% | 0 | retired |
-| 21 | **tv_rating_scalper** | intraday 15m | -2.79% | -1,397 | +0 | -15.73% | 154 | 41 | 0.98 | -6.4% | 0 | retired |
-| 22 | **supertrend_intraday** | intraday 15m | -4.76% | -2,378 | +0 | -17.69% | 73 | 34 | 0.67 | -6.8% | 0 | retired |
-| 23 | **crypto_supertrend** | crypto 1h | -8.03% | -4,014 | +0 | -20.96% | 13 | 15 | 0.05 | -8.1% | 0 | retired |
+| 17 | **vwap_reversion** | intraday 15m | -0.33% | -166 | +0 | -13.28% | 35 | 57 | 1.09 | -1.3% | 0 | retired |
+| 18 | **bb_squeeze** | intraday 15m | -0.98% | -492 | +0 | -13.93% | 20 | 40 | 0.68 | -1.4% | 0 | retired |
+| 19 | **macd_adx** | intraday 15m | -1.02% | -512 | +0 | -13.97% | 22 | 32 | 0.71 | -1.4% | 0 | retired |
+| 20 | **rsi2_scalper** | scalp 15m | -1.53% | -765 | +0 | -14.48% | 35 | 49 | 0.61 | -1.5% | 0 | retired |
+| 21 | **tv_rating_scalper** | intraday 15m | -2.79% | -1,397 | +0 | -15.74% | 154 | 41 | 0.98 | -6.4% | 0 | retired |
+| 22 | **supertrend_intraday** | intraday 15m | -4.76% | -2,378 | +0 | -17.70% | 73 | 34 | 0.67 | -6.8% | 0 | retired |
+| 23 | **crypto_supertrend** | crypto 1h | -8.03% | -4,014 | +0 | -20.97% | 13 | 15 | 0.05 | -8.1% | 0 | retired |
 
 <details><summary>What each bot does</summary>
 
@@ -74,11 +74,13 @@ _Updated 24 Dec 2026 09:20 IST · paper trading · every bot started with ₹50,
 | house_core | NSE:BANKBEES | 51 | 666.73 | – | – | 09 Dec 15:10 |
 | house_core_sma100 | NSE:NIFTYBEES | 49 | 296.17 | – | – | 09 Dec 15:10 |
 | house_core_sma100 | NSE:BANKBEES | 51 | 666.73 | – | – | 09 Dec 15:10 |
+| ema_crossover | NSE:SUNPHARMA | -7 | 2,153.57 | 2,159.63 | 2,137.35 | 24 Dec 09:25 |
 
 ## Last 30 fills
 
 | Time (IST) | Bot | Side | Qty | Symbol | Price | P&L | Reason |
 |---|---|---|---:|---|---:|---:|---|
+| 24 Dec 09:25 | ema_crossover | SELL | 7 | NSE:SUNPHARMA | 2,153.57 |  | EMA9<21, RSI 45 |
 | 23 Dec 15:15 | ema_crossover | BUY | 14 | NSE:INFY | 1,103.62 | +52 | intraday square-off |
 | 23 Dec 15:10 | momentum_rotation | BUY | 4 | NSE:BSE | 4,299.86 |  | 3M perf +32.9% |
 | 23 Dec 15:10 | momentum_rotation | SELL | 37 | NSE:KOTAKBANK | 510.60 | +2,608 | dropped out of top 10 momentum |
@@ -108,4 +110,3 @@ _Updated 24 Dec 2026 09:20 IST · paper trading · every bot started with ₹50,
 | 16 Dec 10:30 | ema_crossover | BUY | 53 | NSE:ITC | 299.46 |  | EMA9>21, RSI 55 |
 | 16 Dec 10:15 | ema_crossover | BUY | 30 | NSE:KOTAKBANK | 518.80 |  | EMA9>21, RSI 59 |
 | 15 Dec 15:15 | ema_crossover | SELL | 6 | NSE:TCS | 2,639.27 | +9 | intraday square-off |
-| 15 Dec 10:45 | ema_crossover | BUY | 6 | NSE:TCS | 2,636.53 |  | EMA9>21, RSI 58 |
