@@ -1117,3 +1117,4 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-24T08:45:31+00:00,ema_crossover,NSE:ITC,BUY,52,296.7093,7.71,204.47,0,close,target,
 2026-12-28T03:55:27+00:00,ema_crossover,NSE:HDFCBANK,SELL,18,859.828,7.74,-7.74,-18,open,"EMA9<21, RSI 40",
 2026-12-28T04:15:32+00:00,ema_crossover,NSE:ICICIBANK,SELL,9,1625.3749,7.31,-7.31,-9,open,"EMA9<21, RSI 39",
+2026-12-28T05:00:56+00:00,ema_crossover,NSE:SBIN,SELL,14,1088.2823,7.62,-7.62,-14,open,"EMA9<21, RSI 45",
