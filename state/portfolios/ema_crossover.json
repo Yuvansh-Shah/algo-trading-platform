@@ -1,7 +1,7 @@
 {
   "strategy": "ema_crossover",
   "initial": 50000.0,
-  "cash": 64203.08065927509,
+  "cash": 78824.1402124051,
   "positions": {
     "NSE:HDFCBANK": {
       "qty": -18,
@@ -11,11 +11,19 @@
       "trail_pct": null,
       "opened": "2026-12-28T03:55:27+00:00",
       "ca_applied": []
+    },
+    "NSE:ICICIBANK": {
+      "qty": -9,
+      "avg": 1625.3748600000001,
+      "sl": 1633.2011206856507,
+      "tp": 1611.8977586286985,
+      "trail_pct": null,
+      "opened": "2026-12-28T04:15:32+00:00"
     }
   },
   "realized": 540.2257100000838,
-  "fees": 1814.0490507250017,
-  "trades": 233,
+  "fees": 1821.3632375950017,
+  "trades": 234,
   "wins": 47,
   "losses": 69,
   "memory": {}
