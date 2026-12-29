@@ -1,11 +1,20 @@
 {
   "strategy": "ema_crossover",
   "initial": 50000.0,
-  "cash": 48505.70945481511,
-  "positions": {},
+  "cash": 64497.5089551151,
+  "positions": {
+    "NSE:RELIANCE": {
+      "qty": -13,
+      "avg": 1230.7538,
+      "sl": 1231.949038119894,
+      "tp": 1220.701923760212,
+      "trail_pct": null,
+      "opened": "2026-12-29T03:55:29+00:00"
+    }
+  },
   "realized": 357.4526700000854,
-  "fees": 1851.7432151850016,
-  "trades": 238,
+  "fees": 1859.7431148850017,
+  "trades": 239,
   "wins": 47,
   "losses": 72,
   "memory": {}
