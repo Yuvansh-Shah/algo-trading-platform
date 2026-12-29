@@ -1,17 +1,8 @@
 {
   "strategy": "momentum_rotation",
   "initial": 50000.0,
-  "cash": 1980.0544898400076,
+  "cash": 3317.3139188250134,
   "positions": {
-    "NSE:HDFCBANK": {
-      "qty": 21,
-      "avg": 849.2198099999999,
-      "sl": 747.164,
-      "tp": null,
-      "trail_pct": null,
-      "opened": "2026-11-20T09:40:32+00:00",
-      "ca_applied": []
-    },
     "NSE:ETERNAL": {
       "qty": 43,
       "avg": 410.43207,
@@ -29,12 +20,20 @@
       "trail_pct": null,
       "opened": "2026-12-23T09:40:28+00:00",
       "ca_applied": []
+    },
+    "NSE:ICICIBANK": {
+      "qty": 10,
+      "avg": 1642.42842,
+      "sl": 1445.048,
+      "tp": null,
+      "trail_pct": null,
+      "opened": "2026-12-29T09:40:30+00:00"
     }
   },
-  "realized": 4911.498620000006,
-  "fees": 249.80991016000002,
-  "trades": 15,
+  "realized": 4877.072060000008,
+  "fees": 287.455731175,
+  "trades": 17,
   "wins": 4,
-  "losses": 2,
+  "losses": 3,
   "memory": {}
 }
