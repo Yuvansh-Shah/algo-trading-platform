@@ -1122,3 +1122,4 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-28T05:05:43+00:00,ema_crossover,NSE:SBIN,BUY,14,1093.9187,7.66,-86.57,0,close,stop-loss,
 2026-12-28T05:45:43+00:00,ema_crossover,NSE:HDFCBANK,BUY,18,861.0222,7.75,-29.24,0,close,stop-loss,
 2026-12-29T03:55:29+00:00,ema_crossover,NSE:RELIANCE,SELL,13,1230.7538,8.0,-8.0,-13,open,"EMA9<21, RSI 48",
+2026-12-29T04:30:38+00:00,ema_crossover,NSE:INFY,SELL,14,1084.583,7.59,-7.59,-14,open,"EMA9<21, RSI 46",
