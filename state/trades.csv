@@ -1125,3 +1125,4 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-29T04:30:38+00:00,ema_crossover,NSE:INFY,SELL,14,1084.583,7.59,-7.59,-14,open,"EMA9<21, RSI 46",
 2026-12-29T05:15:35+00:00,ema_crossover,NSE:SBIN,SELL,14,1090.3819,7.63,-7.63,-14,open,"EMA9<21, RSI 39",
 2026-12-29T05:50:32+00:00,ema_crossover,NSE:RELIANCE,BUY,13,1219.5439,7.93,137.8,0,close,target,
+2026-12-29T07:15:30+00:00,ema_crossover,NSE:SBIN,BUY,14,1081.2162,7.57,120.75,0,close,target,
