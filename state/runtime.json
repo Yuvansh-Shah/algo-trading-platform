@@ -175,10 +175,10 @@
       "date": "2026-12-30",
       "start_equity": 54282.46
     },
-    "equity": 53564.26,
+    "equity": 53495.33,
     "started": true,
-    "last_bar": "2026-12-29",
-    "last_run": "2026-12-29T09:40:28+00:00",
+    "last_bar": "2026-12-30",
+    "last_run": "2026-12-30T09:40:33+00:00",
     "ca_checked": "2026-12-30",
     "prev_raw_close": {
       "NSE:ETERNAL": 412.35,
@@ -276,7 +276,7 @@
       "date": "2026-12-30",
       "start_equity": 55501.68
     },
-    "equity": 55355.18,
+    "equity": 55360.48,
     "started": true,
     "last_bar": "2026-12-30",
     "last_run": "2026-12-30T09:35:27+00:00",
@@ -318,7 +318,7 @@
     "retired": true
   },
   "_meta": {
-    "last_engine_run": "2026-12-30T09:35:27+00:00",
+    "last_engine_run": "2026-12-30T09:40:33+00:00",
     "last_summary": "2026-12-29",
     "watch": {
       "date": "2026-12-30",
@@ -336,10 +336,10 @@
       "date": "2026-12-30",
       "start_equity": 56818.93
     },
-    "equity": 56830.11,
+    "equity": 56824.95,
     "started": true,
-    "last_bar": "2026-12-29",
-    "last_run": "2026-12-29T09:40:28+00:00",
+    "last_bar": "2026-12-30",
+    "last_run": "2026-12-30T09:40:33+00:00",
     "ca_checked": "2026-12-30",
     "prev_raw_close": {
       "NSE:BANKBEES": 649.24
@@ -385,10 +385,10 @@
       "date": "2026-12-30",
       "start_equity": 48621.84
     },
-    "equity": 48577.51,
+    "equity": 48573.47,
     "started": true,
-    "last_bar": "2026-12-29",
-    "last_run": "2026-12-29T09:40:28+00:00",
+    "last_bar": "2026-12-30",
+    "last_run": "2026-12-30T09:40:33+00:00",
     "ca_checked": "2026-12-30",
     "prev_raw_close": {
       "NSE:NIFTYBEES": 287.34,
@@ -408,10 +408,10 @@
       "date": "2026-12-30",
       "start_equity": 48621.84
     },
-    "equity": 48577.51,
+    "equity": 48574.45,
     "started": true,
-    "last_bar": "2026-12-29",
-    "last_run": "2026-12-29T09:40:28+00:00",
+    "last_bar": "2026-12-30",
+    "last_run": "2026-12-30T09:40:33+00:00",
     "ca_checked": "2026-12-30",
     "prev_raw_close": {
       "NSE:NIFTYBEES": 287.34,

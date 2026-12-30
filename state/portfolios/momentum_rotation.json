@@ -1,7 +1,7 @@
 {
   "strategy": "momentum_rotation",
   "initial": 50000.0,
-  "cash": 3317.3139188250134,
+  "cash": 1454.9348881930164,
   "positions": {
     "NSE:ETERNAL": {
       "qty": 43,
@@ -12,29 +12,27 @@
       "opened": "2026-12-17T09:40:25+00:00",
       "ca_applied": []
     },
-    "NSE:BSE": {
-      "qty": 4,
-      "avg": 4299.8598,
-      "sl": 3783.12,
+    "NSE:TRENT": {
+      "qty": 5,
+      "avg": 3317.1632999999997,
+      "sl": 2918.52,
       "tp": null,
       "trail_pct": null,
-      "opened": "2026-12-23T09:40:28+00:00",
-      "ca_applied": []
+      "opened": "2026-12-30T09:40:35+00:00"
     },
-    "NSE:ICICIBANK": {
-      "qty": 10,
-      "avg": 1642.42842,
-      "sl": 1445.048,
+    "NSE:KOTAKBANK": {
+      "qty": 34,
+      "avg": 520.15401,
+      "sl": 457.64399999999995,
       "tp": null,
       "trail_pct": null,
-      "opened": "2026-12-29T09:40:30+00:00",
-      "ca_applied": []
+      "opened": "2026-12-30T09:40:35+00:00"
     }
   },
-  "realized": 4877.072060000008,
-  "fees": 287.455731175,
-  "trades": 17,
+  "realized": 3735.450940000009,
+  "fees": 360.88420180699995,
+  "trades": 21,
   "wins": 4,
-  "losses": 3,
+  "losses": 5,
   "memory": {}
 }

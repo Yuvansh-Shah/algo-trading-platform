@@ -1,17 +1,17 @@
 # Bot leaderboard
 
-_Updated 30 Dec 2026 15:05 IST · paper trading · every bot started with ₹50,000 (crypto in USDT)_
+_Updated 30 Dec 2026 15:10 IST · paper trading · every bot started with ₹50,000 (crypto in USDT)_
 
 | # | Bot | Style | Return | P&L | Today | vs NIFTY | Trades | Win % | Profit factor | Max DD | Open | Health |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| 1 | **dual_momentum** | positional 1D | +13.66% | +6,830 | +11 | +2.28% | 0 | – | – | -4.9% | 1 | ok |
+| 1 | **dual_momentum** | positional 1D | +13.65% | +6,825 | +6 | +2.27% | 0 | – | – | -4.9% | 1 | ok |
 | 2 | **nifty_buy_hold** | benchmark 1D | +11.38% | +5,689 | -200 | +0.00% | 0 | – | – | -4.1% | 1 | ok |
-| 3 | **tv_rating_swing** | swing 1D | +10.71% | +5,355 | -146 | -0.67% | 3 | 67 | 3.74 | -4.0% | 3 | ok |
-| 4 | **momentum_rotation** | positional 1D | +7.13% | +3,564 | -718 | -4.25% | 7 | 57 | 23.61 | -5.5% | 3 | ok |
+| 3 | **tv_rating_swing** | swing 1D | +10.72% | +5,360 | -141 | -0.66% | 3 | 67 | 3.74 | -4.0% | 3 | ok |
+| 4 | **momentum_rotation** | positional 1D | +6.99% | +3,495 | -787 | -4.39% | 9 | 44 | 3.57 | -5.5% | 3 | ok |
 | 5 | **external_signals** | claude 15m | +0.00% | +0 | +0 | -11.38% | 0 | – | – | 0.0% | 0 | ok |
 | 6 | **ema_crossover** | intraday 15m | -2.39% | -1,194 | +0 | -13.77% | 122 | 41 | 0.96 | -5.5% | 0 | ok |
-| 7 | **house_core** | positional 1D | -2.84% | -1,422 | -44 | -14.22% | 0 | – | – | -3.8% | 2 | ok |
-| 8 | **house_core_sma100** | positional 1D | -2.84% | -1,422 | -44 | -14.22% | 0 | – | – | -3.8% | 2 | ok |
+| 7 | **house_core_sma100** | positional 1D | -2.85% | -1,426 | -47 | -14.23% | 0 | – | – | -3.8% | 2 | ok |
+| 8 | **house_core** | positional 1D | -2.85% | -1,427 | -48 | -14.23% | 0 | – | – | -3.8% | 2 | ok |
 | 9 | **hourly_macd_swing** | swing 1h | +2.23% | +1,115 | +0 | -9.15% | 5 | 60 | 4.63 | -0.9% | 0 | retired |
 | 10 | **gap_and_go** | intraday 15m | +1.40% | +701 | +0 | -9.98% | 10 | 80 | 2.36 | -1.2% | 0 | retired |
 | 11 | **vwap_pullback** | intraday 15m | +0.98% | +491 | +0 | -10.40% | 41 | 51 | 1.48 | -1.7% | 0 | retired |
@@ -38,8 +38,8 @@ _Updated 30 Dec 2026 15:05 IST · paper trading · every bot started with ₹50,
 | momentum_rotation | Hold top-3 NIFTY 50 by 3M return (above SMA50, TV rating > 0); rotate out below top 10 |
 | external_signals | Executes signals Claude writes using the TradingView MCP (claude/mcp_strategies) |
 | ema_crossover | EMA 9/21 cross + RSI + VWAP, with the NIFTY trend, entries before 11:00; 1.5/3 ATR |
-| house_core | 30% NIFTY ETF + 70% monthly dual-momentum ETF pick (cash in LIQUIDBEES if none is up) |
 | house_core_sma100 | house_core, but 100% LIQUIDBEES while NIFTY closes below its 100-day average (real-money candidate) |
+| house_core | 30% NIFTY ETF + 70% monthly dual-momentum ETF pick (cash in LIQUIDBEES if none is up) |
 | hourly_macd_swing | 1h MACD crosses above signal while above EMA200; exit on cross down; 2/4 ATR |
 | gap_and_go | Gap >0.8% + first 15m candle confirms + break of its high/low, 2R |
 | vwap_pullback | Trend (EMA20>EMA50) + pullback that holds VWAP, 1 ATR stop, 2R target |
@@ -68,17 +68,21 @@ _Updated 30 Dec 2026 15:05 IST · paper trading · every bot started with ₹50,
 | tv_rating_swing | NSE:EICHERMOT | 2 | 8,044.61 | 7,926.85 | – | 19 Nov 15:05 |
 | tv_rating_swing | NSE:TITAN | 3 | 4,849.97 | 4,522.31 | – | 23 Dec 15:05 |
 | momentum_rotation | NSE:ETERNAL | 43 | 410.43 | 361.11 | – | 17 Dec 15:10 |
-| momentum_rotation | NSE:BSE | 4 | 4,299.86 | 3,783.12 | – | 23 Dec 15:10 |
-| momentum_rotation | NSE:ICICIBANK | 10 | 1,642.43 | 1,445.05 | – | 29 Dec 15:10 |
-| house_core | NSE:NIFTYBEES | 49 | 296.17 | – | – | 09 Dec 15:10 |
-| house_core | NSE:BANKBEES | 51 | 666.73 | – | – | 09 Dec 15:10 |
+| momentum_rotation | NSE:TRENT | 5 | 3,317.16 | 2,918.52 | – | 30 Dec 15:10 |
+| momentum_rotation | NSE:KOTAKBANK | 34 | 520.15 | 457.64 | – | 30 Dec 15:10 |
 | house_core_sma100 | NSE:NIFTYBEES | 49 | 296.17 | – | – | 09 Dec 15:10 |
 | house_core_sma100 | NSE:BANKBEES | 51 | 666.73 | – | – | 09 Dec 15:10 |
+| house_core | NSE:NIFTYBEES | 49 | 296.17 | – | – | 09 Dec 15:10 |
+| house_core | NSE:BANKBEES | 51 | 666.73 | – | – | 09 Dec 15:10 |
 
 ## Last 30 fills
 
 | Time (IST) | Bot | Side | Qty | Symbol | Price | P&L | Reason |
 |---|---|---|---:|---|---:|---:|---|
+| 30 Dec 15:10 | momentum_rotation | BUY | 34 | NSE:KOTAKBANK | 520.15 |  | 3M perf +22.1% |
+| 30 Dec 15:10 | momentum_rotation | BUY | 5 | NSE:TRENT | 3,317.16 |  | 3M perf +26.8% |
+| 30 Dec 15:10 | momentum_rotation | SELL | 10 | NSE:ICICIBANK | 1,632.17 | -120 | dropped out of top 10 momentum |
+| 30 Dec 15:10 | momentum_rotation | SELL | 4 | NSE:BSE | 4,040.09 | -1,057 | dropped out of top 10 momentum |
 | 29 Dec 15:15 | ema_crossover | BUY | 14 | NSE:INFY | 1,079.42 | +65 | intraday square-off |
 | 29 Dec 15:10 | momentum_rotation | BUY | 10 | NSE:ICICIBANK | 1,642.43 |  | 3M perf +26.8% |
 | 29 Dec 15:10 | momentum_rotation | SELL | 21 | NSE:HDFCBANK | 847.58 | -54 | dropped out of top 10 momentum |
@@ -105,7 +109,3 @@ _Updated 30 Dec 2026 15:05 IST · paper trading · every bot started with ₹50,
 | 23 Dec 15:05 | tv_rating_swing | BUY | 3 | NSE:TITAN | 4,849.97 |  | TV STRONG BUY +0.56, RSI 58 |
 | 23 Dec 13:15 | ema_crossover | BUY | 13 | NSE:RELIANCE | 1,228.35 | -66 | opposite EMA cross |
 | 23 Dec 12:00 | ema_crossover | BUY | 9 | NSE:ICICIBANK | 1,627.03 | -122 | stop-loss |
-| 23 Dec 10:45 | ema_crossover | SELL | 9 | NSE:ICICIBANK | 1,614.28 |  | EMA9<21, RSI 38 |
-| 23 Dec 10:45 | ema_crossover | SELL | 13 | NSE:RELIANCE | 1,223.86 |  | EMA9<21, RSI 43 |
-| 23 Dec 10:15 | ema_crossover | SELL | 14 | NSE:INFY | 1,107.88 |  | EMA9<21, RSI 46 |
-| 22 Dec 15:15 | ema_crossover | BUY | 53 | NSE:ITC | 300.96 | -17 | intraday square-off |
