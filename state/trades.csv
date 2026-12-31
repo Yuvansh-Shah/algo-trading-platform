@@ -1133,3 +1133,4 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-30T09:40:35+00:00,momentum_rotation,NSE:ICICIBANK,SELL,10,1632.1735,17.95,-120.5,0,close,dropped out of top 10 momentum,
 2026-12-30T09:40:35+00:00,momentum_rotation,NSE:TRENT,BUY,5,3317.1633,18.24,-18.24,5,open,3M perf +26.8%,
 2026-12-30T09:40:35+00:00,momentum_rotation,NSE:KOTAKBANK,BUY,34,520.154,19.45,-19.45,34,open,3M perf +22.1%,
+2026-12-31T04:45:34+00:00,ema_crossover,NSE:SUNPHARMA,SELL,7,2143.4712,7.5,-7.5,-7,open,"EMA9<21, RSI 42",
