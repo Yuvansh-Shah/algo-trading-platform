@@ -18,7 +18,8 @@
       "sl": 2918.52,
       "tp": null,
       "trail_pct": null,
-      "opened": "2026-12-30T09:40:35+00:00"
+      "opened": "2026-12-30T09:40:35+00:00",
+      "ca_applied": []
     },
     "NSE:KOTAKBANK": {
       "qty": 34,
@@ -26,7 +27,8 @@
       "sl": 457.64399999999995,
       "tp": null,
       "trail_pct": null,
-      "opened": "2026-12-30T09:40:35+00:00"
+      "opened": "2026-12-30T09:40:35+00:00",
+      "ca_applied": []
     }
   },
   "realized": 3735.450940000009,
