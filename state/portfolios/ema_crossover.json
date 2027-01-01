@@ -1,11 +1,20 @@
 {
   "strategy": "ema_crossover",
   "initial": 50000.0,
-  "cash": 49013.87291419511,
-  "positions": {},
+  "cash": 63912.737895125116,
+  "positions": {
+    "NSE:SUNPHARMA": {
+      "qty": -7,
+      "avg": 2129.47402,
+      "sl": 2140.979477276489,
+      "tp": 2105.3410454470218,
+      "trail_pct": null,
+      "opened": "2027-01-01T04:30:52+00:00"
+    }
+  },
   "realized": 926.7850700000854,
-  "fees": 1912.9121558050017,
-  "trades": 246,
+  "fees": 1920.3653148750018,
+  "trades": 247,
   "wins": 51,
   "losses": 72,
   "memory": {}
