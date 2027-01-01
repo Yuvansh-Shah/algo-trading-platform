@@ -1,17 +1,17 @@
 # Bot leaderboard
 
-_Updated 01 Jan 2027 10:55 IST · paper trading · every bot started with ₹50,000 (crypto in USDT)_
+_Updated 01 Jan 2027 11:00 IST · paper trading · every bot started with ₹50,000 (crypto in USDT)_
 
 | # | Bot | Style | Return | P&L | Today | vs NIFTY | Trades | Win % | Profit factor | Max DD | Open | Health |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| 1 | **dual_momentum** | positional 1D | +14.08% | +7,038 | +80 | +1.76% | 0 | – | – | -4.9% | 1 | ok |
+| 1 | **dual_momentum** | positional 1D | +14.04% | +7,018 | +59 | +1.72% | 0 | – | – | -4.9% | 1 | ok |
 | 2 | **nifty_buy_hold** | benchmark 1D | +12.32% | +6,159 | +132 | +0.00% | 0 | – | – | -4.2% | 1 | ok |
-| 3 | **tv_rating_swing** | swing 1D | +10.66% | +5,332 | +184 | -1.65% | 4 | 50 | 2.29 | -4.0% | 3 | ok |
-| 4 | **momentum_rotation** | positional 1D | +7.34% | +3,669 | +97 | -4.98% | 9 | 44 | 3.57 | -6.7% | 3 | ok |
+| 3 | **tv_rating_swing** | swing 1D | +10.74% | +5,372 | +224 | -1.58% | 4 | 50 | 2.29 | -4.0% | 3 | ok |
+| 4 | **momentum_rotation** | positional 1D | +7.32% | +3,660 | +88 | -5.00% | 9 | 44 | 3.57 | -6.7% | 3 | ok |
 | 5 | **external_signals** | claude 15m | +0.00% | +0 | +0 | -12.32% | 0 | – | – | 0.0% | 0 | ok |
-| 6 | **ema_crossover** | intraday 15m | -2.17% | -1,087 | -101 | -14.49% | 123 | 41 | 1.00 | -5.5% | 2 | ok |
-| 7 | **house_core** | positional 1D | -2.36% | -1,179 | +81 | -14.68% | 0 | – | – | -3.8% | 2 | ok |
-| 8 | **house_core_sma100** | positional 1D | -2.36% | -1,179 | +81 | -14.68% | 0 | – | – | -3.8% | 2 | ok |
+| 6 | **ema_crossover** | intraday 15m | -2.23% | -1,114 | -127 | -14.55% | 124 | 41 | 0.98 | -5.5% | 2 | ok |
+| 7 | **house_core** | positional 1D | -2.38% | -1,191 | +69 | -14.70% | 0 | – | – | -3.8% | 2 | ok |
+| 8 | **house_core_sma100** | positional 1D | -2.38% | -1,191 | +69 | -14.70% | 0 | – | – | -3.8% | 2 | ok |
 | 9 | **hourly_macd_swing** | swing 1h | +2.23% | +1,115 | +0 | -10.09% | 5 | 60 | 4.63 | -0.9% | 0 | retired |
 | 10 | **gap_and_go** | intraday 15m | +1.40% | +701 | +0 | -10.92% | 10 | 80 | 2.36 | -1.2% | 0 | retired |
 | 11 | **vwap_pullback** | intraday 15m | +0.98% | +491 | +0 | -11.34% | 41 | 51 | 1.48 | -1.7% | 0 | retired |
@@ -70,8 +70,8 @@ _Updated 01 Jan 2027 10:55 IST · paper trading · every bot started with ₹50,
 | momentum_rotation | NSE:ETERNAL | 43 | 410.43 | 361.11 | – | 17 Dec 15:10 |
 | momentum_rotation | NSE:TRENT | 5 | 3,317.16 | 2,918.52 | – | 30 Dec 15:10 |
 | momentum_rotation | NSE:KOTAKBANK | 34 | 520.15 | 457.64 | – | 30 Dec 15:10 |
-| ema_crossover | NSE:SUNPHARMA | -7 | 2,129.47 | 2,140.98 | 2,105.34 | 01 Jan 10:00 |
 | ema_crossover | NSE:SBIN | -15 | 1,072.89 | 1,078.39 | 1,061.93 | 01 Jan 10:30 |
+| ema_crossover | NSE:HDFCBANK | -19 | 840.28 | 844.15 | 833.06 | 01 Jan 11:00 |
 | house_core | NSE:NIFTYBEES | 49 | 296.17 | – | – | 09 Dec 15:10 |
 | house_core | NSE:BANKBEES | 51 | 666.73 | – | – | 09 Dec 15:10 |
 | house_core_sma100 | NSE:NIFTYBEES | 49 | 296.17 | – | – | 09 Dec 15:10 |
@@ -81,6 +81,8 @@ _Updated 01 Jan 2027 10:55 IST · paper trading · every bot started with ₹50,
 
 | Time (IST) | Bot | Side | Qty | Symbol | Price | P&L | Reason |
 |---|---|---|---:|---|---:|---:|---|
+| 01 Jan 11:00 | ema_crossover | SELL | 19 | NSE:HDFCBANK | 840.28 |  | EMA9<21, RSI 46 |
+| 01 Jan 11:00 | ema_crossover | BUY | 7 | NSE:SUNPHARMA | 2,142.13 | -96 | stop-loss |
 | 01 Jan 10:30 | ema_crossover | SELL | 15 | NSE:SBIN | 1,072.89 |  | EMA9<21, RSI 41 |
 | 01 Jan 10:00 | ema_crossover | SELL | 7 | NSE:SUNPHARMA | 2,129.47 |  | EMA9<21, RSI 44 |
 | 31 Dec 15:05 | tv_rating_swing | BUY | 5 | NSE:TRENT | 3,355.97 |  | TV STRONG BUY +0.65, RSI 63 |
@@ -109,5 +111,3 @@ _Updated 01 Jan 2027 10:55 IST · paper trading · every bot started with ₹50,
 | 24 Dec 12:40 | ema_crossover | BUY | 7 | NSE:SUNPHARMA | 2,135.83 | +117 | target |
 | 24 Dec 11:35 | ema_crossover | BUY | 8 | NSE:BHARTIARTL | 1,934.99 | +183 | target |
 | 24 Dec 09:45 | ema_crossover | SELL | 52 | NSE:ITC | 300.79 |  | EMA9<21, RSI 38 |
-| 24 Dec 09:45 | ema_crossover | SELL | 8 | NSE:BHARTIARTL | 1,958.81 |  | EMA9<21, RSI 32 |
-| 24 Dec 09:25 | ema_crossover | SELL | 7 | NSE:SUNPHARMA | 2,153.57 |  | EMA9<21, RSI 45 |
