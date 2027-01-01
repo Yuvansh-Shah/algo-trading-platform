@@ -1141,3 +1141,4 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2027-01-01T05:00:49+00:00,ema_crossover,NSE:SBIN,SELL,15,1072.8854,8.05,-8.05,-15,open,"EMA9<21, RSI 41",
 2027-01-01T05:30:30+00:00,ema_crossover,NSE:SUNPHARMA,BUY,7,2142.1283,7.5,-96.08,0,close,stop-loss,
 2027-01-01T05:30:32+00:00,ema_crossover,NSE:HDFCBANK,SELL,19,840.2819,7.98,-7.98,-19,open,"EMA9<21, RSI 46",
+2027-01-01T06:15:30+00:00,ema_crossover,NSE:HDFCBANK,BUY,19,842.7185,8.01,-54.3,0,close,opposite EMA cross,
