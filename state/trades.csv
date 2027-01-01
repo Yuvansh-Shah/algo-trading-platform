@@ -1138,3 +1138,4 @@ time,strategy,symbol,side,qty,price,fee,pnl,position_after,kind,reason,live
 2026-12-31T09:35:41+00:00,tv_rating_swing,NSE:TITAN,SELL,3,4706.7585,15.53,-445.17,0,close,TV rating turned SELL (-0.34),
 2026-12-31T09:35:41+00:00,tv_rating_swing,NSE:TRENT,BUY,5,3355.9711,18.46,-18.46,5,open,"TV STRONG BUY +0.65, RSI 63",
 2027-01-01T04:30:52+00:00,ema_crossover,NSE:SUNPHARMA,SELL,7,2129.474,7.45,-7.45,-7,open,"EMA9<21, RSI 44",
+2027-01-01T05:00:49+00:00,ema_crossover,NSE:SBIN,SELL,15,1072.8854,8.05,-8.05,-15,open,"EMA9<21, RSI 41",
