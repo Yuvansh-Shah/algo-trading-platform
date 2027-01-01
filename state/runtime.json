@@ -86,7 +86,7 @@
       "date": "2027-01-01",
       "start_equity": 49013.87
     },
-    "equity": 48883.29,
+    "equity": 48875.79,
     "ca_checked": "2027-01-01",
     "prev_raw_close": {
       "NSE:SUNPHARMA": 2136.0
@@ -175,10 +175,10 @@
       "date": "2027-01-01",
       "start_equity": 53571.93
     },
-    "equity": 54060.68,
+    "equity": 54056.08,
     "started": true,
-    "last_bar": "2026-12-31",
-    "last_run": "2026-12-31T09:40:29+00:00",
+    "last_bar": "2027-01-01",
+    "last_run": "2027-01-01T09:40:25+00:00",
     "ca_checked": "2027-01-01",
     "prev_raw_close": {
       "NSE:ETERNAL": 417.0,
@@ -276,7 +276,7 @@
       "date": "2027-01-01",
       "start_equity": 55148.11
     },
-    "equity": 56228.11,
+    "equity": 56267.71,
     "started": true,
     "last_bar": "2027-01-01",
     "last_run": "2027-01-01T09:35:38+00:00",
@@ -318,7 +318,7 @@
     "retired": true
   },
   "_meta": {
-    "last_engine_run": "2027-01-01T09:35:38+00:00",
+    "last_engine_run": "2027-01-01T09:40:25+00:00",
     "last_summary": "2026-12-31",
     "watch": {
       "date": "2027-01-01",
@@ -335,10 +335,10 @@
       "date": "2027-01-01",
       "start_equity": 56958.25
     },
-    "equity": 56970.29,
+    "equity": 57029.63,
     "started": true,
-    "last_bar": "2026-12-31",
-    "last_run": "2026-12-31T09:40:29+00:00",
+    "last_bar": "2027-01-01",
+    "last_run": "2027-01-01T09:40:25+00:00",
     "ca_checked": "2027-01-01",
     "prev_raw_close": {
       "NSE:BANKBEES": 650.86
@@ -384,10 +384,10 @@
       "date": "2027-01-01",
       "start_equity": 48739.74
     },
-    "equity": 48795.88,
+    "equity": 48831.07,
     "started": true,
-    "last_bar": "2026-12-31",
-    "last_run": "2026-12-31T09:40:29+00:00",
+    "last_bar": "2027-01-01",
+    "last_run": "2027-01-01T09:40:25+00:00",
     "ca_checked": "2027-01-01",
     "prev_raw_close": {
       "NSE:NIFTYBEES": 288.06,
@@ -407,10 +407,10 @@
       "date": "2027-01-01",
       "start_equity": 48739.74
     },
-    "equity": 48795.88,
+    "equity": 48831.07,
     "started": true,
-    "last_bar": "2026-12-31",
-    "last_run": "2026-12-31T09:40:29+00:00",
+    "last_bar": "2027-01-01",
+    "last_run": "2027-01-01T09:40:25+00:00",
     "ca_checked": "2027-01-01",
     "prev_raw_close": {
       "NSE:NIFTYBEES": 288.06,
